@@ -1,0 +1,1034 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City
+ORD5558,C1229,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-05-18,UPI,Shipped,  Mumbai
+ORD5057,C1130,Kurta,Clothing,1,899,899,2026-05-08,UPI,Delivered,Mumbai
+ORD5840,C1063,Hoodie,Clothing,1,1199,1199,2026-04-20,UPI,Shipped,Mumbai
+ORD5458,C1235,Non-stick Pan,Home & Kitchen,1,799,799,2026-03-05,Credit Card,Delivered,Bengaluru
+ORD5796,C1209,Python Basics,Books,2,599,1198,2026-06-30,UPI,Delivered,bengaluru
+ORD5556,C1136,Smart Watch,Electronics,1,3499,3499,2026-03-25,UPI,Delivered,Delhi
+ORD5632,C1146,Running Shoes,Clothing,1,2499,2499,08/06/2026,Net Banking,Delivered,nagpur
+ORD5787,C1007,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-04-22,Cash on Delivery,Cancelled,Mumbai
+ORD5963,C1189,Kurta,Clothing,2,899,1798,26/03/2026,Net Banking,Delivered,Mumbai
+ORD5832,C1240,Power Bank 10000mAh,Electronics,3,999,2997,06/03/2026,Debit Card,Delivered,Mumbai
+ORD5794,C1048,Bedsheet Set,Home & Kitchen,4,1099,4396,2026-04-28,Cash on Delivery,Delivered,Bengaluru
+ORD5330,C1231,Power Bank 10000mAh,Electronics,2,999,1998,2026-03-27,Net Banking,Delivered,Nagpur
+ORD5563,C1231,Bluetooth Speaker,books,2,2299,4598,13/04/2026,Debit Card,Delivered,Nagpur
+ORD5145,C1094,Novel Bestseller,Books,1,399,399,27-May-2026,UPI,Delivered,Pune
+ORD5916,C1020,Notebook Pack,Books,2,199,398,2026-02-28,Debit Card,Returned,Pune
+ORD5740,C1245,Running Shoes,Clothing,1,2499,2499,07/04/2026,UPI,Delivered,Bengaluru
+ORD5949,C1268,Data Science Handbook,Books,1,899,899,09/06/2026,Net Banking,Delivered,Nagpur
+ORD5180,C1249,Hair Oil,Beauty,3,299,897,2026-06-11,Cash on Delivery,Delivered,Nagpur
+ORD5702,C1136,Hoodie,Book,4,1199,4796,05/05/2026,Credit Card,Delivered,Kolkata
+ORD5671,C1234,Smart Watch,Electronics,4,3499,13996,2026-05-23,Cash on Delivery,Returned,Pune
+ORD5227,C1190,Non-stick Pan,Home & Kitchen,1,799,799,2026-06-30,UPI,Delivered,Nagpur
+ORD5004,C1214,LED Lamp,Home & Kitchen,1,599,599,31/02/2026,UPI,Delivered,Mumbai
+ORD5147,C1264,Novel Bestseller,Books,3,399,1197,08-May-2026,Net Banking,Delivered,Bengaluru
+ORD5960,C1013,Kurta,Clothing,2,899,1798,21/03/2026,UPI,Delivered,Kolkata
+ORD5873,C1099,Novel Bestseller,Books,2,399,798,2026-04-11,UPI,Delivered,
+ORD5357,C1070,Perfume,Beauty,1,1299,1299,04-Jun-2026,Debit Card,,Mumbai
+ORD5194,C1168,USB-C Cable,Electronics,1,299,299,2026-04-17,Cash on Delivery,Delivered,Kolkata
+ORD5921,C1179,USB-C Cable,Electronics,2,299,598,2026-04-15,Credit Card,Delivered,
+ORD5606,C1118,Hair Oil,Beauty,2,299,598,07-Mar-2026,UPI,Delivered,Bengaluru
+ORD5649,C1060,Data Science Handbook,Books,3,899,2697,01-May-2026,UPI,Delivered,Delhi
+ORD5058,C1101,LED Lamp,Home & Kitchen,1,599,599,04-Apr-2026,Credit Card,Delivered,Chennai
+ORD5661,C1136,Smart Watch,Electronics,1,3499,3499,2026-02-10,Cash on Delivery,Delivered,Bengaluru
+ORD5190,C1070,Perfume,Beauty,1,1299,1299,2026-05-01,UPI,Delivered,Jaipur
+ORD5065,C1209,Smart Watch,Electronics,1,3499,3499,2026-03-21,Debit Card,Delivered,Pune
+ORD5099,C1082,Notebook Pack,Books,1,199,199,2026-04-01,Debit Card,Delivered,Ahmedabad
+ORD5645,C1183,Moisturizer,books,1,449,449,06/03/2026,Cash on Delivery,Shipped,Nagpur
+ORD5083,C1232,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-30,UPI,Delivered,Ahmedabad
+ORD5721,C1235,Face Wash,Beauty,1,249,249,2026-02-26,Cash on Delivery,Returned,Bengaluru
+ORD5429,C1136,Novel Bestseller,Books,1,399,399,25/02/2026,Net Banking,Returned,Mumbai
+ORD5293,C1112,USB-C Cable,Electronics,1,299,299,2026-03-26,Debit Card,Delivered,Ahmedabad
+ORD5502,C1182,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-05-26,Debit Card,Delivered,Pune
+ORD5073,C1151,Data Science Handbook,Books,2,899,1798,2026-04-14,Debit Card,Delivered,Hyderabad
+ORD5121,C1063,Water Bottle,Home & Kitchen,2,349,698,12/05/2026,Cash on Delivery,Delivered,Bengaluru
+ORD5128,C1170,Water Bottle,Home & Kitchen,5,349,1745,2026-04-16,UPI,Delivered,Mumbai
+ORD5730,C1211,Hoodie,Clothing,2,1199,2398,30-Mar-2026,Credit Card,Delivered,Pune
+ORD5710,C1223,Python Basics,Books,4,,2396,23/05/2026,Credit Card,Delivered,Delhi
+ORD5243,C1136,Mixer Grinder,Home & Kitchen,3,3199,9597,2026-05-12,Cash on Delivery,Shipped,Chennai
+ORD5742,C1235,Python Basics,Books,3,599,1797,2026-03-29,Credit Card,Delivered,Bengaluru
+ORD5454,C1294,Kurta,Clothing,,899,1798,2026-06-25,UPI,Delivered,Chennai
+ORD5461,C1104,Data Science Handbook,Books,4,899,3596,2026-02-27,Debit Card,Delivered,Mumbai
+ORD5358,C1224,Hoodie,Clothing,2,1199,2398,2026-06-30,UPI,Delivered,Hyderabad
+ORD5478,C1091,Power Bank 10000mAh,Electronics,3,999,2997,2026-04-10,Credit Card,Returned,Bengaluru
+ORD5985,C1220,Face Wash,Beauty,1,249,249,26-Apr-2026,Credit Card,Delivered,Mumbai
+ORD5821,C1136,Hair Oil,Beauty,3,299,897,2026-04-20,UPI,Delivered,Bengaluru
+ORD5390,C1139,Running Shoes,Clothing,5,2499,12495,24-May-2026,UPI,Delivered,Mumbai
+ORD5264,C1136,Python Basics,Books,2,599,1198,2026-03-05,Credit Card,Cancelled,Pune
+ORD5157,C1233,Non-stick Pan,Home & Kitchen,1,799,799,06-May-2026,Credit Card,Delivered,Bengaluru
+ORD5829,C1255,Notebook Pack,Books,1,199,199,2026-02-23,UPI,Delivered,Delhi
+ORD5193,C1030,Novel Bestseller,Books,1,399,399,2026-05-11,UPI,Returned,Bangalore
+ORD5904,C1299,Face Wash,Beauty,5,249,1245,30/06/2026,UPI,returned,Chennai
+ORD5546,C1066,Notebook Pack,Books,2,199,398,2026-02-20,UPI,DELIVERED,Kolkata
+ORD5856,C1270,Running Shoes,Clothing,1,2499,2499,2026-05-20,Debit Card,Delivered,Bengaluru
+ORD5324,C1260,Python Basics,Books,2,599,1198,2026-02-26,Cash on Delivery,Returned,Bengaluru
+ORD5249,C1076,Notebook Pack,Books,1,199,199,27-Apr-2026,Net Banking,Delivered,
+ORD5232,C1136,USB-C Cable,Electronics,1,299,299,2026-02-26,UPI,Delivered,Ahmedabad
+ORD5958,C1120,Moisturizer,Beauty,1,449,449,2026-02-11,UPI,Delivered,Jaipur
+ORD5865,C1182,Bedsheet Set,Home & Kitchen,2,1099,2198,2026-06-30,UPI,Cancelled,Jaipur
+ORD5893,C1065,Face Wash,Beauty,2,249,498,2026-03-20,Net Banking,Returned,Jaipur
+ORD5612,C1258,Power Bank 10000mAh,Electronics,1,999,999,01-May-2026,Credit Card,Delivered,Mumbai
+ORD5678,C1106,Running Shoes,Clothing,1,2499,2499,10-Mar-2026,UPI,Pending,Hyderabad
+ORD5791,C1173,Power Bank 10000mAh,Electronics,1,999,999,2026-06-30,UPI,Delivered,Nagpur
+ORD5499,C1128,Power Bank 10000mAh,Electronics,1,999,999,2026-05-19,Debit Card,Delivered,Bengaluru
+ORD5741,C1042,Data Science Handbook,Books,3,899,2697,2026-04-05,Cash on Delivery,delivered,PUNE
+ORD5867,C1063,Face Wash,Beauty,1,249,249,2026-03-18,Credit Card,Shipped,
+ORD5687,C1054,USB-C Cable,Electronics,4,299,1196,2026-03-26,Credit Card,Delivered,Hyderabad
+ORD5448,C1007,Non-stick Pan,Home & Kitchen,5,799,3995,2026-06-28,Debit Card,Delivered,Delhi
+ORD5640,C1136,LED Lamp,Home & Kitchen,1,599,599,20/05/2026,Cash on Delivery,Pending,Nagpur
+ORD5360,C1096,Denim Jeans,Clothing,2,1299,2598,2026-02-05,UPI,Delivered,Kolkata
+ORD5918,C1091,Face Wash,Beauty,1,249,249,2026-05-06,UPI,Shipped,Pune
+ORD5637,C1180,LED Lamp,Home & Kitchen,2,599,1198,2026-03-24,,Delivered,Ahmedabad
+ORD5681,C1239,Python Basics,Books,1,599,599,11/04/2026,Debit Card,Returned,  Mumbai
+ORD5087,C1287,Non-stick Pan,Home & Kitchen,1,799,799,2026-04-16,Credit Card,Delivered,Ahmedabad
+ORD5123,C1063,Running Shoes,Clothing,2,2499,4998,29/06/2026,Credit Card,Delivered,Mumbai
+ORD5610,C1199,Smart Watch,Electronics,2,3499,6998,2026-04-13,UPI,Cancelled,Delhi
+ORD5465,C1200,Bedsheet Set,home & kitchen,1,1099,1099,23-Apr-2026,Cash on Delivery,Delivered,Hyderabad
+ORD5617,C1054,Running Shoes,Clothing,1,2499,2499,2026-06-12,Credit Card,Delivered,Mumbai
+ORD5081,C1158,Data Science Handbook,Books,1,899,899,2026-04-25,UPI,Pending,Chennai
+ORD5644,C1129,Bluetooth Speaker,Electronics,5,2299,11495,03/03/2026,Debit Card,Delivered,Pune
+ORD5623,C1232,Denim Jeans,Clothing,1,1299,1299,2026-04-01,Debit Card,Shipped,Bengaluru
+ORD5888,C1153,Bedsheet Set,Home & Kitchen,2,1099,2198,2026-03-27,Cash on Delivery,Shipped,Chennai
+ORD5085,C1102,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-06-10,Credit Card,Delivered,Mumbai
+ORD5716,C1153,Kurta,Clothing,1,899,899,2026-02-28,,Cancelled,Chennai
+ORD5863,C1185,Wireless Earbuds,Electronics,1,1499,1499,2026-04-13,UPI,Delivered,Mumbai
+ORD5790,C1136,USB-C Cable,Electronics,1,299,299,2026-04-19,Cash on Delivery,Delivered,Chennai
+ORD5468,C1199,Hair Oil,Beauty,1,299,299,2026-03-19,Debit Card,SHIPPED,Bengaluru
+ORD5301,C1023,Perfume,Beauty,4,1299,5196,2026-04-04,UPI,Delivered,Nagpur
+ORD5573,C1136,Perfume,electronics,1,1299,1299,07-Apr-2026,UPI,Delivered,Mumbai
+ORD5506,C1136,Non-stick Pan,Home & Kitchen,5,799,3995,25-Mar-2026,,Delivered,Hyderabad
+ORD5633,C1168,Running Shoes,Clothing,1,2499,2499,2026-05-11,Credit Card,Delivered,Nagpur
+ORD5466,C1155,Bedsheet Set,Home & Kitchen,2,1099,2198,24-Mar-2026,UPI,Delivered,Ahmedabad
+ORD5496,C1155,Denim Jeans,Clothing,2,1299,2598,2026-03-14,Credit Card,Delivered,Chennai
+ORD5785,C1094,Cotton T-Shirt,Clothing,2,499,998,27-Jan-2026,Credit Card,Delivered,Delhi
+ORD5290,C1143,Hair Oil,Beauty,2,299,598,2026-05-18,UPI,Delivered,Ahmedabad
+ORD5028,C1242,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-02-11,Cash on Delivery,Delivered,Mumbai
+ORD5518,C1021,Cotton T-Shirt,Clothing,2,499,998,2026-03-15,Net Banking,Delivered,Mumbai
+ORD5027,C1014,Denim Jeans,Clothing,1,1299,1299,2026-05-14,UPI,Delivered,Pune
+ORD5048,C1166,LED Lamp,Home & Kitchen,,599,599,2026-03-30,Net Banking,Cancelled,Bengaluru
+ORD5629,C1132,Notebook Pack,Books,1,199,199,2026-06-30,Credit Card,Cancelled,Mumbai
+ORD5942,C1230,USB-C Cable,Electronics,2,299,598,2026-03-08,Debit Card,Shipped,Bengaluru
+ORD5238,C1280,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-29,Debit Card,Delivered,Hyderabad
+ORD5689,C1040,Python Basics,Books,1,599,599,19-Mar-2026,Debit Card,Delivered,Kolkata
+ORD5030,C1153,Moisturizer,Beauty,2,449,898,2026-04-09,UPI,Shipped,  Mumbai
+ORD5246,C1077,Non-stick Pan,Home & Kitchen,1,799,799,2026-04-02,Cash on Delivery,Returned,Pune
+ORD5477,C1155,Face Wash,Beauty,2,249,498,2026-03-15,Cash on Delivery,Delivered,Delhi
+ORD5381,C1214,Notebook Pack,Books,1,199,199,2026-04-23,Cash on Delivery,,Mumbai
+ORD5859,C1146,Face Wash,Beauty,2,249,498,,Credit Card,Delivered,Hyderabad
+ORD5528,C1022,LED Lamp,Home & Kitchen,2,599,1198,2026-05-22,Credit Card,Delivered,Delhi
+ORD5826,C1060,LED Lamp,Home & Kitchen,2,599,1198,2026-03-08,UPI,shipped,Delhi
+ORD5061,C1182,Wireless Earbuds,Electronics,1,1499,1499,2026-05-21,UPI,Delivered,Bengaluru
+ORD5469,C1066,Face Wash,Beauty,2,249,498,2026-02-26,UPI,Pending,Delhi
+ORD5833,C1251,Moisturizer,Beauty,1,449,449,2026-04-11,Credit Card,Delivered,Mumbai
+ORD5197,C1202,Perfume,Beauty,3,1299,3897,2026-03-24,Net Banking,Delivered,Pune
+ORD5247,C1054,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-15,UPI,Delivered,Bengaluru
+ORD5905,C1132,Water Bottle,Home & Kitchen,1,349,349,2026-04-04,UPI,Delivered,Bengaluru
+ORD5415,C1063,Water Bottle,Home & Kitchen,1,349,349,2026-02-02,UPI,Delivered,Pune
+ORD5189,C1074,Notebook Pack,Books,4,199,796,2026-03-22,Cash on Delivery,Delivered,Hyderabad
+ORD5051,C1270,Perfume,Beauty,,1299,5196,2026-02-14,Credit Card,Delivered,Hyderabad
+ORD5798,,Python Basics,Books,1,599,599,2026-06-30,UPI,Cancelled,Bengaluru
+ORD5431,C1145,Hair Oil,Beauty,2,299,598,2026-04-03,Net Banking,Returned,Mumbai
+ORD5266,C1230,Wireless Earbuds,Electronics,,1499,1499,2026-05-20,Credit Card,cancelled,Nagpur
+ORD5635,C1203,LED Lamp,Home & Kitchen,1,599,599,24/01/2026,Debit Card,Delivered,Chennai
+ORD5239,C1153,Hair Oil,Beauty,1,299,748.0,2026-04-25,UPI,Pending,Bengaluru
+ORD5010,C1136,Smart Watch,Electronics,2,3499,6998,2026-03-12,UPI,Delivered,Hyderabad
+ORD5303,C1128,Notebook Pack,Books,1,199,199,2026-03-11,Net Banking,Delivered,Ahmedabad
+ORD5909,C1235,Python Basics,Books,2,599,1198,04/03/2026,Net Banking,,Delhi
+ORD5804,C1208,Data Science Handbook,Books,-2,899,899,2026-06-02,Cash on Delivery,Delivered,Jaipur
+ORD5270,C1244,Data Science Handbook,Books,2,899,1798,2026-05-28,UPI,Delivered,Nagpur
+ORD5694,C1000,Hoodie,Clothing,1,1199,1199,2026-06-09,Net Banking,Delivered,Bengaluru
+ORD5092,C1136,Face Wash,Beauty,5,249,1245,2026-04-02,UPI,Delivered,Bengaluru
+ORD5263,C1007,Cotton T-Shirt,Clothing,2,499,998,28/05/2026,Debit Card,Shipped,Nagpur
+ORD5103,C1294,Perfume,Beauty,4,1299,5196,2026-05-08,Debit Card,Delivered,Hyderabad
+ORD5703,C1175,Power Bank 10000mAh,Electronics,2,999,1998,2026-03-28,Credit Card,Returned,Bengaluru
+ORD5362,C1186,Smart Watch,Electronics,2,3499,6998,2026-04-11,UPI,DELIVERED,Hyderabad
+ORD5650,C1022,Cotton T-Shirt,Clothing,1,499,499,2026-04-03,UPI,shipped,  Mumbai
+ORD5155,C1138,Power Bank 10000mAh,Electronics,2,999,1998,26-Mar-2026,Credit Card,Delivered,Delhi
+ORD5400,C1146,Bedsheet Set,Home & Kitchen,3,1099,3297,21-Apr-2026,UPI,Delivered,Pune
+ORD5336,C1063,Smart Watch,Electronics,1,3499,3499,2026-03-06,Credit Card,Returned,Nagpur
+ORD5488,C1132,Power Bank 10000mAh,Electronics,5,999,4995,2026-06-30,UPI,Cancelled,Mumbai
+ORD5591,C1194,Water Bottle,Home & Kitchen,2,349,698,14/03/2026,Credit Card,Returned,Mumbai
+ORD5456,C1027,Denim Jeans,Clothing,4,1299,5196,01/05/2026,Credit Card,Deliverd,Hyderabad
+ORD5505,C1287,Perfume,Beauty,3,1299,3897,2026-03-10,Cash on Delivery,Delivered,Kolkata
+ORD5440,C1038,Perfume,Beauty,2,1299,2598,2026-04-02,Net Banking,Delivered,Delhi
+ORD5586,C1177,Face Wash,Beauty,1,249,249,2026-03-26,Credit Card,Delivered,Ahmedabad
+ORD5638,C1013,Wireless Earbuds,Electronics,4,1499,5996,05/06/2026,Credit Card,Delivered,Pune
+ORD5713,C1061,Bluetooth Speaker,Electronics,1,2299,2299,30/06/2026,Credit Card,Shipped,Delhi
+ORD5797,C1209,Notebook Pack,Books,2,199,398,16-Apr-2026,Credit Card,Delivered,Bengaluru
+ORD5763,C1126,Smart Watch,Electronics,3,3499,10497,15/04/2026,UPI,Delivered,Delhi
+ORD5091,C1275,Hoodie,Clothing,3,1199,3597,2026-05-01,Credit Card,Delivered,Bengaluru
+ORD5288,C1038,Bluetooth Speaker,Electronics,4,2299,9196,12/04/2026,UPI,Delivered,Pune
+ORD5144,C1054,Kurta,Clothing,3,899,2697,2026-04-28,Credit Card,Delivered,Bengaluru
+ORD5592,C1136,Bedsheet Set,Home & Kitchen,2,1099,2198,2026-04-19,UPI,Cancelled,Delhi
+ORD5584,C1265,Bluetooth Speaker,books,3,2299,6897,19-May-2026,Credit Card,Delivered,Pune
+ORD5349,C1238,Kurta,Clothing,1,899,899,02-Feb-2026,UPI,Delivered,Pune
+ORD5817,C1219,Hair Oil,Beauty,2,299,598,2026-05-31,Net Banking,Delivered,Kolkata
+ORD5235,C1120,Kurta,Clothing,1,899,899,13-May-2026,UPI,Pending,Bengaluru
+ORD5529,C1136,Python Basics,Books,2,599,1198,2026-04-27,Debit Card,Delivered,  Mumbai
+ORD5930,C1011,Notebook Pack,Books,5,199,995,2026-02-23,UPI,Delivered,Ahmedabad
+ORD5854,C1153,Face Wash,Beauty,1,249,249,2026-02-13,Credit Card,Delivered,Nagpur
+ORD5475,C1152,Data Science Handbook,Books,1,899,899,2026-03-15,,Delivered,Bengaluru
+ORD5550,C1010,Running Shoes,Clothing,1,2499,2499,2026-04-16,Cash on Delivery,Shipped,Delhi
+ORD5449,C1005,Bluetooth Speaker,Electronics,1,2299,2299,2026-03-14,,Shipped,Kolkata
+ORD5211,C1168,Denim Jeans,Clothing,1,1299,1299,2026-05-14,UPI,Delivered,  Mumbai
+ORD5086,C1233,Denim Jeans,Clothing,1,1299,1299,2026-03-11,Credit Card,Delivered,Delhi
+ORD5676,C1158,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-18,Debit Card,Delivered,Mumbai
+ORD5359,C1031,Data Science Handbook,Books,1,899,899,2026-05-17,UPI,cancelled,bengaluru
+ORD5101,C1125,Hair Oil,Beauty,1,299,299,2026-03-24,Cash on Delivery,Pending,Bengaluru
+ORD5199,C1129,Smart Watch,Electronics,2,3499,6998,2026-03-05,UPI,Delivered,Mumbai
+ORD5039,C1290,Notebook Pack,clothing,3,199,597,29/04/2026,Cash on Delivery,Delivered,Kolkata
+ORD5980,C1040,Denim Jeans,Clothing,2,1299,2598,15-Mar-2026,Credit Card,Pending,Delhi
+ORD5175,C1063,Python Basics,Books,2,599,1198,2026-01-31,Credit Card,Delivered,Delhi
+ORD5016,C1014,Novel Bestseller,Home and Kitchen,3,399,1197,2026-02-20,Cash on Delivery,returned,Hyderabad
+ORD5534,C1149,USB-C Cable,Electronics,1,299,299,2026-04-22,Cash on Delivery,Returned,Mumbai
+ORD5752,C1054,USB-C Cable,Electronics,1,299,299,2026-04-11,Debit Card,Returned,Delhi
+ORD5312,C1140,Kurta,Clothing,1,899,899,22-Apr-2026,Cash on Delivery,Delivered,Nagpur
+ORD5844,C1148,Wireless Earbuds,Electronics,3,1499,4497,2026-06-30,Credit Card,Delivered,
+ORD5983,C1250,Bluetooth Speaker,Electronics,3,2299,7291.0,18-Mar-2026,UPI,Cancelled,Pune
+ORD5177,C1063,Notebook Pack,home & kitchen,3,199,597,2026-06-08,UPI,Shipped,Delhi
+ORD5136,C1292,Face Wash,Beauty,3,249,747,2026-02-05,Net Banking,Cancelled,Mumbai
+ORD5080,C1256,Python Basics,Books,1,599,599,03/04/2026,Net Banking,Delivered,Jaipur
+ORD5126,C1153,Mixer Grinder,Home & Kitchen,3,3199,9597,2026-04-11,Net Banking,Delivered,Delhi
+ORD5118,C1086,Notebook Pack,Books,1,199,199,2026-03-01,Debit Card,Delivered,Delhi
+ORD5104,,Hoodie,Clothing,1,1199,1199,2026-02-23,UPI,Delivered,Bengaluru
+ORD5509,C1071,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-05-09,Credit Card,Delivered,Delhi
+ORD5370,C1228,Wireless Earbuds,Electronics,5,,7495,2026-02-24,,Delivered,Pune
+ORD5321,C1158,Face Wash,Beauty,4,249,996,2026-04-12,UPI,Delivered,Mumbai
+ORD5287,C1012,Kurta,Clothing,2,899,1798,01-Apr-2026,UPI,Cancelled,Mumbai
+ORD5095,C1195,Bluetooth Speaker,Electronics,-1,2299,4598,2026-05-11,UPI,Returned,Ahmedabad
+ORD5304,C1007,Water Bottle,Home & Kitchen,2,349,698,20/05/2026,UPI,Delivered,Bangalore
+ORD5192,C1167,Denim Jeans,Clothing,,1299,5196,2026-03-21,UPI,Delivered,Kolkata
+ORD5549,C1293,Water Bottle,Home & Kitchen,2,349,698,29/04/2026,Debit Card,Deliverd,Bengaluru
+ORD5269,C1060,Non-stick Pan,Home & Kitchen,1,799,799,30/05/2026,UPI,Cancelled,Hyderabad
+ORD5108,C1062,LED Lamp,Home & Kitchen,2,599,1198,23-Feb-2026,Credit Card,Delivered,Delhi
+ORD5401,,Novel Bestseller,electronics,1,399,399,2026-06-30,Cash on Delivery,Canceled,Pune
+ORD5524,C1081,LED Lamp,Home & Kitchen,1,599,599,2026-02-24,Cash on Delivery,Returned,Delhi
+ORD5216,C1177,LED Lamp,Home & Kitchen,2,599,1198,2026-06-02,UPI,Delivered,Mumbai
+ORD5328,C1063,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-20,Debit Card,Delivered,Delhi
+ORD5124,C1014,Wireless Earbuds,Electronics,,1499,4497,2026-03-17,UPI,Delivered,  Mumbai
+ORD5717,C1294,Notebook Pack,Books,2,199,398,2026-04-09,Debit Card,Delivered,Mumbai
+ORD5806,C1061,Bedsheet Set,Home & Kitchen,4,1099,4396,2026-03-31,Cash on Delivery,Delivered,Mumbai
+ORD5041,C1008,Notebook Pack,Books,2,199,398,2026-03-26,Cash on Delivery,Shipped,Delhi
+ORD5874,C1176,Cotton T-Shirt,Clothing,1,499,499,2026-06-07,Net Banking,Delivered,Delhi
+ORD5005,C1235,Notebook Pack,Books,3,199,597,30/06/2026,Net Banking,delivered,Mumbai
+ORD5064,C1129,Bluetooth Speaker,Electronics,3,2299,6897,2026-05-03,UPI,,
+ORD5046,C1249,Hair Oil,Beauty,1,0,299,2026-01-30,UPI,Shipped,Pune
+ORD5045,C1006,Denim Jeans,Clothing,1,1299,1299,2026-04-24,Credit Card,Cancelled,Kolkata
+ORD5782,C1054,Power Bank 10000mAh,Electronics,1,999,999,2026-05-11,Debit Card,Delivered,Pune
+ORD5850,C1244,Smart Watch,Electronics,2,3499,6998,30/06/2026,Debit Card,Delivered,Pune
+ORD5924,C1226,LED Lamp,Home & Kitchen,1,599,599,2026-06-14,UPI,Delivered,PUNE
+ORD5003,C1218,Python Basics,Books,2,599,1198,2026-04-15,UPI,Cancelled,Bengaluru
+ORD5339,C1158,Water Bottle,Home & Kitchen,1,349,349,2026-05-30,Net Banking,Delivered,Nagpur
+ORD5255,C1256,Hair Oil,Beauty,1,299,299,06-Mar-2026,UPI,Delivered,Pune
+ORD5803,C1151,Cotton T-Shirt,Clothing,1,499,499,2026-03-12,UPI,Delivered,Kolkata
+ORD5447,C1138,LED Lamp,Home & Kitchen,2,599,1198,26-Mar-2026,UPI,Delivered,Mumbai
+ORD5712,C1151,Novel Bestseller,Books,3,399,1197,2026-05-09,Net Banking,Delivered,Bengaluru
+ORD5314,C1102,Running Shoes,Clothing,1,2499,2499,2026-03-14,Cash on Delivery,Delivered,PUNE
+ORD5195,C1103,Moisturizer,Beauty,2,449,898,21/02/2026,Credit Card,Delivered,Mumbai
+ORD5643,C1099,Perfume,ELECTRONICS,1,1299,1299,2026-06-15,Credit Card,Delivered,Delhi
+ORD5532,C1015,Moisturizer,Beauty,3,449,1347,08/05/2026,UPI,Returned,Nagpur
+ORD5667,C1195,Moisturizer,Beauty,1,449,449,2026-04-30,Cash on Delivery,Delivered,Pune
+ORD5913,C1141,Running Shoes,Clothing,2,2499,4998,2026-04-19,Cash on Delivery,Delivered,Jaipur
+ORD5457,C1275,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-18,UPI,Deliverd,Jaipur
+ORD5966,C1241,Hair Oil,Beauty,1,299,299,30/06/2026,Cash on Delivery,Delivered,Kolkata
+ORD5630,C1177,LED Lamp,Home & Kitchen,1,599,599,2026-03-17,UPI,Deliverd,Mumbai
+ORD5751,C1011,Cotton T-Shirt,Clothing,2,499,998,22/04/2026,Credit Card,Delivered,Jaipur
+ORD5350,C1255,Moisturizer,Beauty,1,449,449,18-May-2026,,Delivered,Mumbai
+ORD5626,C1172,Hoodie,Clothing,2,1199,2398,2026-06-14,UPI,Delivered,Chennai
+ORD5555,C1136,Non-stick Pan,Home & Kitchen,1,799,799,21/04/2026,Credit Card,Pending,Kolkata
+ORD5354,C1255,LED Lamp,Home & Kitchen,2,599,1198,2026-03-24,Debit Card,Cancelled,Mumbai
+ORD5880,C1174,Data Science Handbook,Books,2,899,1798,2026-02-23,UPI,Shipped,Hyderabad
+ORD5164,C1120,Denim Jeans,Clothing,1,1299,1299,27/04/2026,UPI,DELIVERED,Pune
+ORD5815,C1140,Face Wash,Beauty,3,249,747,2026-03-11,UPI,Delivered,Bengaluru
+ORD5822,C1232,Perfume,Beauty,1,1299,1299,2026-06-15,UPI,Returned,Nagpur
+ORD5578,C1255,Water Bottle,Home & Kitchen,1,349,349,2026-05-20,UPI,SHIPPED,bengaluru
+ORD5651,C1115,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-05-04,UPI,Pending,Pune
+ORD5078,C1079,Face Wash,Beauty,1,249,249,10/04/2026,UPI,Pending,Delhi
+ORD5109,C1151,Non-stick Pan,Home & Kitchen,2,799,1598,2026-03-18,UPI,,Hyderabad
+ORD5201,C1022,Perfume,books,2,1299,2598,2026-03-03,Credit Card,shipped,Delhi
+ORD5536,C1012,LED Lamp,Home & Kitchen,1,599,599,2026-06-28,Cash on Delivery,Delivered,Ahmedabad
+ORD5111,C1223,Hoodie,Clothing,,1199,3597,2026-06-18,Cash on Delivery,Cancelled,Delhi
+ORD5143,C1091,Bluetooth Speaker,Electronic,5,2299,11495,27-Apr-2026,,Pending,Nagpur
+ORD5708,C1183,Bluetooth Speaker,Electronics,3,2299,6897,01/05/2026,UPI,Shipped,Mumbai
+ORD5206,C1296,Denim Jeans,Clothing,1,1299,1299,2026-03-25,Credit Card,Delivered,Kolkata
+ORD5925,C1048,Moisturizer,Beauty,2,449,898,2026-06-02,Net Banking,Shipped,
+ORD5995,C1171,Hair Oil,Beauty,4,,1196,2026-04-01,Debit Card,,Mumbai
+ORD5452,C1186,Hoodie,Clothing,3,1199,3597,2026-06-11,Credit Card,Delivered,Delhi
+ORD5683,C1188,LED Lamp,Home & Kitchen,4,599,2461.0,2026-05-08,UPI,Delivered,Nagpur
+ORD5102,C1155,Running Shoes,Clothing,4,2499,9996,14-May-2026,Credit Card,Delivered,Pune
+ORD5624,C1214,Data Science Handbook,Books,1,899,899,2026-05-08,UPI,Delivered,Delhi
+ORD5680,C1217,Bluetooth Speaker,Electronics,1,2299,2299,2026-04-18,UPI,Delivered,Mumbai
+ORD5814,C1063,Moisturizer,Beauty,4,449,1796,2026-06-30,UPI,Delivered,Delhi
+ORD5539,C1213,Running Shoes,Clothing,1,2499,2499,2026-03-04,,Delivered,Kolkata
+ORD5774,C1180,Face Wash,Beauty,1,249,249,2026-06-30,,Delivered,Pune
+ORD5842,C1289,Water Bottle,Home & Kitchen,2,349,698,31/02/2026,,Delivered,Pune
+ORD5697,C1035,Denim Jeans,Clothing,1,1299,1299,2026-06-01,UPI,Delivered,Ahmedabad
+ORD5548,C1270,Denim Jeans,Clothing,1,1299,1299,2026-03-25,UPI,Returned,Pune
+ORD5761,C1121,Bedsheet Set,Home & Kitchen,5,1099,5495,2026-03-22,UPI,Shipped,Mumbai
+ORD5811,C1195,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-03-07,Cash on Delivery,Cancelled,Mumbai
+ORD5903,C1064,Perfume,Beauty,4,1299,5196,09-Apr-2026,Debit Card,Cancelled,Pune
+ORD5214,C1136,Power Bank 10000mAh,Electronics,5,999,4995,12/02/2026,UPI,Shipped,
+ORD5137,C1136,Notebook Pack,Books,4,199,796,06-Feb-2026,Credit Card,Delivered,delhi 
+ORD5877,C1235,Python Basics,Books,1,599,599,2026-05-14,Credit Card,Delivered,Delhi
+ORD5411,C1049,Data Science Handbook,Books,2,899,1798,2026-02-10,Credit Card,Delivered,Nagpur
+ORD5666,C1103,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-03-08,Cash on Delivery,Delivered,Mumbai
+ORD5134,C1221,Face Wash,Beauty,2,249,498,29-Apr-2026,Cash on Delivery,Delivered,Delhi
+ORD5723,C1141,Denim Jeans,Clothing,1,1299,1299,2026-06-30,UPI,Shipped,
+ORD5439,C1244,Bluetooth Speaker,Electronics,2,2299,4598,2026-03-30,Debit Card,Pending,Delhi
+ORD5410,C1269,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-05-27,Cash on Delivery,Cancelled,Delhi
+ORD5146,C1242,USB-C Cable,Electronics,1,299,299,2026-06-15,Net Banking,Delivered,Ahmedabad
+ORD5615,C1173,Python Basics,Books,5,599,2995,2026-03-20,Cash on Delivery,Delivered,Bengaluru
+ORD5542,C1054,Bluetooth Speaker,Electronics,1,2299,2299,17-Jun-2026,Cash on Delivery,Delivered,Hyderabad
+ORD5237,C1102,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-05-05,UPI,cancelled,Delhi
+ORD5537,C1155,Hair Oil,Beauty,1,299,299,2026-06-07,Debit Card,Delivered,Jaipur
+ORD5724,C1105,Face Wash,Beauty,4,249,996,2026-06-30,Debit Card,Cancelled,Kolkata
+ORD5387,C1040,Data Science Handbook,Books,2,899,1798,2026-03-20,,Delivered,Mumbai
+ORD5409,C1022,Bluetooth Speaker,Electronics,1,2299,2299,17/03/2026,UPI,Pending,Bengaluru
+ORD5669,C1193,Face Wash,Beauty,1,249,249,30-Apr-2026,Debit Card,Delivered,Kolkata
+ORD5587,C1199,Cotton T-Shirt,Clothing,1,499,499,2026-03-06,UPI,,Mumbai
+ORD5105,C1058,Denim Jeans,Clothing,1,1299,1299,,UPI,Delivered,Pune
+ORD5163,C1238,Mixer Grinder,Home & Kitchen,1,3199,3199,27/04/2026,Credit Card,Delivered,Chennai
+ORD5546,C1066,Running Shoes,books,1,2499,2499,2026-02-20,UPI,DELIVERED,Kolkata
+ORD5598,C1155,Moisturizer,Beauty,1,449,449,2026-06-05,Credit Card,Delivered,Pune
+ORD5127,C1060,Wireless Earbuds,Electronics,-2,1499,5996,2026-05-08,Net Banking,Delivered,PUNE
+ORD5956,C1195,Hair Oil,Beauty,2,299,598,2026-04-15,UPI,Delivered,Nagpur
+ORD5868,C1129,Kurta,Clothing,5,899,4495,19/02/2026,UPI,Delivered,Mumbai
+ORD5722,C1292,Mixer Grinder,Home & Kitchen,1,3199,3266.0,17-Mar-2026,UPI,Shipped,Hyderabad
+ORD5574,C1061,Hair Oil,Beauty,1,299,299,2026-06-26,UPI,Delivered,Nagpur
+ORD5049,C1110,Face Wash,Beauty,4,249,996,2026-06-30,UPI,Delivered,Mumbai
+ORD5919,C1136,Smart Watch,Electronics,3,3499,10497,2026-06-30,Cash on Delivery,Delivered,Bengaluru
+ORD5416,C1101,USB-C Cable,Electronics,1,299,299,2026-04-26,Cash on Delivery,Delivered,Delhi
+ORD5031,C1053,USB-C Cable,Electronics,2,299,598,2026-03-10,Credit Card,Pending,PUNE
+ORD5347,C1171,Wireless Earbuds,Electronics,1,1499,1499,21-Feb-2026,UPI,Delivered,nagpur
+ORD5552,C1007,Python Basics,Books,4,599,2396,2026-04-05,Credit Card,Delivered,Delhi
+ORD5333,C1013,Denim Jeans,Clothing,4,1299,5196,2026-04-27,Net Banking,Delivered,Bangalore
+ORD5639,C1136,Face Wash,Beauty,2,249,498,2026-05-02,UPI,Delivered,Ahmedabad
+ORD5112,C1054,Kurta,Clothing,1,,899,2026-04-16,Credit Card,Delivered,Nagpur
+ORD5781,C1054,Power Bank 10000mAh,Electronics,1,999,999,2026-04-06,Credit Card,Delivered,Jaipur
+ORD5132,C1074,Data Science Handbook,Books,1,899,899,26/03/2026,Cash on Delivery,Pending,Bengaluru
+ORD5997,C1235,Perfume,Beauty,1,1299,1299,2026-06-30,UPI,Delivered,Chennai
+ORD5729,C1209,Bedsheet Set,Home & Kitchen,,1099,2198,2026-04-05,Cash on Delivery,Shipped,PUNE
+ORD5737,C1242,Moisturizer,Beauty,2,449,898,2026-03-22,Debit Card,Delivered,Mumbai
+ORD5554,C1085,Kurta,Clothing,1,899,899,04-May-2026,,Pending,Chennai
+ORD5819,C1253,Moisturizer,Beauty,1,449,449,10-Apr-2026,Debit Card,Delivered,nagpur
+ORD5812,C1051,Python Basics,Books,1,599,599,2026-05-02,Credit Card,Delivered,Mumbai
+ORD5261,C1131,Python Basics,ELECTRONICS,1,599,599,2026-06-30,UPI,Delivered,bengaluru
+ORD5294,C1183,Mixer Grinder,Home & Kitchen,4,3199,12796,10/05/2026,Debit Card,Delivered,Bengaluru
+ORD5209,C1101,Water Bottle,Home & Kitchen,1,349,349,29/06/2026,UPI,Delivered,Mumbai
+ORD5450,C1054,Bluetooth Speaker,Electronics,2,2299,4598,2026-06-12,UPI,Delivered,Delhi
+ORD5881,C1292,Perfume,Beauty,-2,1299,2598,08-Apr-2026,UPI,Shipped,Bengaluru
+ORD5371,C1072,Hair Oil,Beauty,1,299,299,2026-05-05,Debit Card,Delivered,Bengaluru
+ORD5386,C1205,Bluetooth Speaker,Electronics,1,2299,2299,2026-05-23,UPI,Cancelled,Bengaluru
+ORD5159,,Hoodie,Clothing,2,,2398,2026-02-26,Debit Card,Cancelled,Mumbai
+ORD5443,C1063,Running Shoes,Clothing,1,2499,2499,01-Mar-2026,,Cancelled,Mumbai
+ORD5668,C1089,Data Science Handbook,Books,1,899,899,2026-06-12,UPI,Delivered,Hyderabad
+ORD5097,C1045,Python Basics,Books,1,599,599,2026-03-27,UPI,Delivered,Bengaluru
+ORD5954,C1063,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-12,Credit Card,Pending,Hyderabad
+ORD5446,C1257,Novel Bestseller,Books,1,399,399,13/03/2026,UPI,Returned,Pune
+ORD5279,C1038,Notebook Pack,Books,1,199,199,2026-05-04,UPI,Pending,Delhi
+ORD5944,C1063,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-01-31,Net Banking,Delivered,Bengaluru
+ORD5186,C1235,Cotton T-Shirt,Clothing,1,499,499,2026-04-13,UPI,Delivered,Kolkata
+ORD5961,C1274,Power Bank 10000mAh,Electronics,1,999,999,2026-06-21,UPI,Delivered,
+ORD5407,C1252,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-05-28,Net Banking,delivered,Delhi
+ORD5652,C1036,Wireless Earbuds,Electronics,1,1499,1499,2026-03-08,Credit Card,delivered,Mumbai
+ORD5224,C1101,Cotton T-Shirt,Clothing,1,499,499,2026-04-15,Cash on Delivery,Shipped,Chennai
+ORD5014,C1263,Perfume,Beauty,2,1299,2598,19/04/2026,UPI,Delivered,Mumbai
+ORD5170,C1063,Non-stick Pan,Home & Kitchen,-2,799,1598,2026-05-08,UPI,Delivered,Delhi
+ORD5673,C1233,Cotton T-Shirt,Clothing,3,499,1497,2026-05-20,UPI,Delivered,Mumbai
+ORD5392,C1287,Data Science Handbook,books,1,899,899,12-Mar-2026,UPI,Returned,Bengaluru
+ORD5115,C1136,Running Shoes,Clothing,3,2499,7497,09-Apr-2026,UPI,Delivered,Mumbai
+ORD5464,C1163,Bedsheet Set,Home and Kitchen,2,1099,2198,,UPI,Cancelled,
+ORD5648,C1197,Running Shoes,Clothing,2,2499,4998,2026-03-17,Cash on Delivery,Delivered,Delhi
+ORD5452,C1186,Hoodie,Clothing,3,1199,3597,2026-06-11,Credit Card,Delivered,Delhi
+ORD5019,C1209,Novel Bestseller,Books,2,399,798,2026-05-04,UPI,Delivered,Mumbai
+ORD5107,C1052,Notebook Pack,Books,1,199,199,2026-06-26,Cash on Delivery,Delivered,Mumbai
+ORD5996,C1293,Novel Bestseller,Books,1,399,399,2026-04-05,Credit Card,Shipped,Bengaluru
+ORD5599,C1062,Moisturizer,Beauty,2,449,898,2026-05-02,Credit Card,Delivered,Hyderabad
+ORD5236,C1104,Mixer Grinder,Home & Kitchen,2,3199,6398,2026-04-26,Debit Card,Delivered,Pune
+ORD5771,C1109,Hair Oil,Beauty,3,299,897,2026-04-13,Debit Card,Delivered,Pune
+ORD5406,C1055,Running Shoes,Clothing,4,2499,9996,2026-03-21,Credit Card,Shipped,Nagpur
+ORD5562,C1214,Bluetooth Speaker,Electronics,1,2299,2299,2026-02-04,UPI,Delivered,Bengaluru
+ORD5233,C1276,USB-C Cable,Electronics,2,299,598,2026-03-18,Credit Card,Delivered,Jaipur
+ORD5229,C1233,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-03-13,Net Banking,Delivered,Nagpur
+ORD5389,C1103,Novel Bestseller,Books,1,399,399,2026-03-01,Cash on Delivery,Canceled,Kolkata
+ORD5802,C1078,Notebook Pack,Books,4,199,796,2026-04-07,Credit Card,Delivered,Ahmedabad
+ORD5857,C1104,Cotton T-Shirt,Clothing,1,499,499,2026-05-25,Credit Card,returned,Delhi
+ORD5319,C1296,Kurta,Clothing,3,899,2697,2026-03-12,UPI,Delivered,bengaluru
+ORD5472,C1113,Running Shoes,Clothing,1,2499,2499,10-Feb-2026,UPI,shipped,Mumbai
+ORD5889,C1294,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-28,UPI,Delivered,Hyderabad
+ORD5778,C1133,Perfume,Beauty,1,1299,1299,,Net Banking,,Pune
+ORD5437,C1063,Water Bottle,Home & Kitchen,1,349,349,2026-03-31,UPI,Returned,Bengaluru
+ORD5870,C1189,Water Bottle,Home & Kitchen,1,349,349,2026-04-01,Credit Card,Delivered,Bengaluru
+ORD5706,C1091,Novel Bestseller,Books,2,399,798,2026-04-28,Credit Card,Shipped,Delhi
+ORD5059,C1199,Hair Oil,Beauty,1,299,299,2026-02-02,UPI,Delivered,Pune
+ORD5378,C1211,Non-stick Pan,Home and Kitchen,5,799,3995,2026-03-09,Debit Card,Delivered,Mumbai
+ORD5793,C1293,Running Shoes,Clothing,3,2499,7497,2026-05-17,UPI,Delivered,Kolkata
+ORD5883,C1154,Hoodie,Clothing,1,1199,1199,2026-04-29,UPI,Delivered,Bengaluru
+ORD5116,C1062,Face Wash,Beauty,3,249,747,2026-05-15,UPI,Delivered,Pune
+ORD5068,C1173,Water Bottle,Home & Kitchen,2,349,698,2026-04-06,UPI,Delivered,Chennai
+ORD5773,C1063,Moisturizer,beauty,1,449,449,2026-02-05,UPI,Delivered,Delhi
+ORD5800,C1210,Data Science Handbook,Books,1,899,899,2026-02-09,Cash on Delivery,SHIPPED,Kolkata
+ORD5391,C1205,Notebook Pack,Books,2,199,398,2026-05-15,UPI,Delivered,Delhi
+ORD5376,C1250,Kurta,Clothing,2,899,1798,2026-02-18,UPI,Delivered,Bengaluru
+ORD5760,C1063,Notebook Pack,Books,4,199,796,2026-04-03,Credit Card,Delivered,Nagpur
+ORD5937,C1241,Perfume,Beauty,1,1299,1299,2026-03-07,Credit Card,Returned,Mumbai
+ORD5527,C1054,Perfume,Beauty,2,1299,2598,2026-04-11,Net Banking,Delivered,Mumbai
+ORD5037,C1005,Hoodie,Clothing,1,1199,1199,2026-05-26,Net Banking,Delivered,Delhi
+ORD5715,C1265,Power Bank 10000mAh,Electronics,2,999,1998,01-May-2026,Cash on Delivery,Cancelled,Nagpur
+ORD5385,C1106,Kurta,Clothing,2,899,1798,2026-04-05,UPI,Cancelled,
+ORD5106,C1041,Bedsheet Set,Home & Kitchen,3,1099,3297,2026-04-09,UPI,Delivered,Mumbai
+ORD5775,C1108,Hair Oil,Beauty,-2,299,598,08/05/2026,UPI,Returned,Delhi
+ORD5351,C1001,Moisturizer,Beauty,2,449,898,31/02/2026,UPI,Returned,Ahmedabad
+ORD5356,C1161,Perfume,Beauty,3,1299,3897,2026-05-26,Credit Card,Cancelled,  Mumbai
+ORD5323,C1063,Python Basics,Books,1,599,599,17-Mar-2026,Credit Card,Shipped,Nagpur
+ORD5902,C1289,Novel Bestseller,Books,2,399,798,2026-05-21,Credit Card,Shipped,Delhi
+ORD5251,C1063,Mixer Grinder,Home & Kitchen,1,3199,3199,04-Mar-2026,UPI,Delivered,Bengaluru
+ORD5674,C1276,Smart Watch,Electronics,1,3499,3499,2026-05-26,Credit Card,Delivered,Jaipur
+ORD5512,C1298,Running Shoes,Clothing,1,2499,2499,2026-02-28,UPI,Shipped,Delhi
+ORD5837,C1235,Data Science Handbook,Books,3,899,2697,,UPI,Delivered,Nagpur
+ORD5055,C1036,Perfume,Beauty,1,1299,1299,2026-05-29,UPI,Delivered,Mumbai
+ORD5215,C1188,Cotton T-Shirt,Clothing,-2,499,998,17-Apr-2026,Debit Card,Delivered,Hyderabad
+ORD5338,C1136,Kurta,Clothing,2,899,1798,2026-06-06,Credit Card,Delivered,bengaluru
+ORD5748,C1112,Python Basics,Books,1,599,599,21-Mar-2026,Debit Card,Returned,Delhi
+ORD5056,C1012,Mixer Grinder,Home & Kitchen,,3199,3199,2026-04-04,UPI,Delivered,Nagpur
+ORD5565,C1256,Face Wash,Beauty,2,249,498,2026-05-31,UPI,Delivered,Pune
+ORD5399,C1136,USB-C Cable,ELECTRONICS,1,,299,2026-04-24,Debit Card,Delivered,Chennai
+ORD5169,C1076,Novel Bestseller,Books,4,,1596,2026-05-23,Debit Card,SHIPPED,
+ORD5291,C1280,Moisturizer,Beauty,1,449,449,2026-03-27,Credit Card,Cancelled,Bengaluru
+ORD5181,C1046,Kurta,Clothing,1,899,899,2026-03-12,Cash on Delivery,Cancelled,Ahmedabad
+ORD5053,C1136,Python Basics,Books,3,599,1797,2026-04-06,Net Banking,Delivered,Bengaluru
+ORD5445,C1116,Data Science Handbook,Books,,899,899,2026-06-30,Credit Card,Delivered,Pune
+ORD5898,C1235,Python Basics,Books,5,,2995,2026-06-21,Cash on Delivery,Delivered,Mumbai
+ORD5346,C1209,Cotton T-Shirt,Clothing,1,499,499,2026-06-22,Net Banking,Delivered,
+ORD5784,C1136,Cotton T-Shirt,Clothing,2,499,998,2026-05-17,Credit Card,,Bengaluru
+ORD5151,C1183,Wireless Earbuds,Electronics,2,1499,2998,2026-04-24,UPI,Delivered,Chennai
+ORD5523,C1021,Data Science Handbook,Books,1,899,899,29/04/2026,UPI,Delivered,Delhi
+ORD5230,C1184,Novel Bestseller,Books,3,399,1197,30-Apr-2026,Net Banking,Pending,Nagpur
+ORD5801,C1214,Data Science Handbook,Books,1,899,899,2026-04-05,Credit Card,Delivered,Bengaluru
+ORD5691,C1063,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-02-27,UPI,shipped,
+ORD5714,C1262,Python Basics,Books,1,599,599,2026-03-19,Credit Card,Deliverd,
+ORD5982,C1066,Hoodie,Clothing,1,1199,1199,04/05/2026,UPI,Shipped,Delhi
+ORD5890,C1006,Face Wash,Beauty,5,,1245,10/04/2026,Credit Card,Delivered,Jaipur
+ORD5188,C1014,Non-stick Pan,Home & Kitchen,2,799,1598,2026-03-22,UPI,Cancelled,delhi 
+ORD5388,C1106,Mixer Grinder,Home & Kitchen,1,3199,3199,08-May-2026,UPI,Delivered,Delhi
+ORD5928,C1136,Hair Oil,Beauty,4,299,1196,2026-05-06,UPI,Cancelled,Mumbai
+ORD5813,C1096,Water Bottle,Home & Kitchen,2,349,698,2026-04-07,Cash on Delivery,Returned,Bengaluru
+ORD5575,C1273,Cotton T-Shirt,Clothing,1,499,499,2026-04-26,UPI,Delivered,Bangalore
+ORD5185,C1186,Face Wash,Beauty,4,249,996,2026-06-30,Credit Card,Shipped,Jaipur
+ORD5043,C1011,Non-stick Pan,Home & Kitchen,3,799,2397,2026-05-03,UPI,Returned,Bengaluru
+ORD5557,C1151,Kurta,Clothing,3,899,2697,2026-06-16,Cash on Delivery,Delivered,Mumbai
+ORD5726,C1252,Python Basics,Books,5,599,2995,2026-06-08,UPI,Delivered,
+ORD5656,C1235,Perfume,Beauty,1,1299,1299,2026-04-24,Cash on Delivery,,Bangalore
+ORD5142,C1134,Cotton T-Shirt,Clothing,2,499,998,30-Jun-2026,Credit Card,Delivered,Delhi
+ORD5971,C1148,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-05-07,Debit Card,Returned,Kolkata
+ORD5589,C1153,Power Bank 10000mAh,Electronics,3,999,2997,2026-03-10,UPI,Delivered,Delhi
+ORD5820,C1296,Perfume,Beauty,1,1299,1299,2026-03-23,UPI,Delivered,Chennai
+ORD5352,C1074,Smart Watch,Electronics,5,3499,17495,2026-02-28,Credit Card,Delivered,Pune
+ORD5317,C1118,Notebook Pack,Books,4,199,796,2026-03-20,Cash on Delivery,Delivered,Hyderabad
+ORD5322,C1166,Water Bottle,Home & Kitchen,1,349,349,2026-04-29,UPI,Delivered,Mumbai
+ORD5810,C1153,Mixer Grinder,Home & Kitchen,3,3199,9597,2026-05-16,UPI,Delivered,Mumbai
+ORD5871,C1005,Moisturizer,Book,1,449,449,2026-03-06,UPI,delivered,Bengaluru
+ORD5479,C1275,Bedsheet Set,Home & Kitchen,1,1099,1099,07-Mar-2026,UPI,Deliverd,Delhi
+ORD5507,C1003,Notebook Pack,Books,1,199,199,05-Apr-2026,Credit Card,Delivered,Kolkata
+ORD5329,C1220,Hair Oil,Beauty,1,299,299,2026-06-30,Net Banking,Returned,Chennai
+ORD5977,C1076,Notebook Pack,Books,1,199,199,2026-05-30,Net Banking,Returned,Ahmedabad
+ORD5150,C1066,Python Basics,Books,2,599,1198,2026-05-09,UPI,delivered,Nagpur
+ORD5735,C1250,Notebook Pack,Books,1,199,199,2026-04-30,UPI,Delivered,Mumbai
+ORD5067,C1046,Non-stick Pan,Home & Kitchen,1,799,799,2026-06-30,Cash on Delivery,Delivered,  Mumbai
+ORD5932,C1265,USB-C Cable,Electronics,1,299,299,2026-05-23,Debit Card,SHIPPED,Mumbai
+ORD5619,C1136,Face Wash,Beauty,4,249,996,13/02/2026,,Delivered,Chennai
+ORD5978,C1249,LED Lamp,Home & Kitchen,5,599,2995,2026-03-04,UPI,Delivered,Delhi
+ORD5567,C1146,Perfume,Beauty,5,1299,6495,2026-04-30,Net Banking,Cancelled,Bengaluru
+ORD5498,C1205,Water Bottle,Home & Kitchen,1,349,349,2026-04-22,Net Banking,returned,Pune
+ORD5327,C1150,Face Wash,Beauty,3,249,747,2026-03-02,UPI,Delivered,Mumbai
+ORD5526,C1250,Perfume,home & kitchen,1,1299,1299,2026-05-01,UPI,Delivered,Nagpur
+ORD5847,C1080,Bedsheet Set,Home & Kitchen,4,1099,4396,2026-06-06,UPI,Delivered,Mumbai
+ORD5988,C1104,Data Science Handbook,Books,4,899,3596,2026-06-16,Credit Card,Cancelled,Ahmedabad
+ORD5570,C1038,Hoodie,Clothing,1,1199,1199,2026-06-05,Net Banking,Delivered,Pune
+ORD5368,C1228,Denim Jeans,Clothing,1,1299,1299,2026-03-29,UPI,Returned,Delhi
+ORD5896,C1236,Python Basics,Books,1,599,599,2026-03-05,Debit Card,,Delhi
+ORD5809,C1063,Cotton T-Shirt,Clothing,1,499,499,2026-06-30,Debit Card,Delivered,Mumbai
+ORD5926,C1112,Hoodie,Clothes,1,1199,1199,2026-03-07,UPI,Deliverd,Mumbai
+ORD5620,C1054,Kurta,Clothing,4,899,3596,2026-02-17,UPI,shipped,Bengaluru
+ORD5839,C1076,Hair Oil,Beauty,4,299,1196,27-Feb-2026,UPI,Delivered,Bengaluru
+ORD5131,C1032,Non-stick Pan,Home & Kitchen,1,799,799,19-May-2026,UPI,Delivered,Hyderabad
+ORD5807,C1098,Kurta,Clothing,1,899,899,07-Apr-2026,UPI,Pending,Bengaluru
+ORD5296,C1153,Running Shoes,Clothing,1,2499,2499,2026-06-23,UPI,Delivered,Mumbai
+ORD5283,C1165,Moisturizer,Book,1,449,449,2026-04-26,UPI,Delivered,Delhi
+ORD5861,C1195,LED Lamp,Home & Kitchen,2,599,1198,2026-04-28,Credit Card,cancelled,Pune
+ORD5417,C1280,Hair Oil,Beauty,-3,299,299,2026-05-12,Net Banking,shipped,Nagpur
+ORD5973,C1072,Hoodie,Clothing,1,1199,1199,21/03/2026,UPI,Returned,Pune
+ORD5130,C1136,Kurta,Clothing,4,899,3596,05/04/2026,Credit Card,delivered,Bengaluru
+ORD5569,C1275,Python Basics,Books,1,599,599,2026-04-27,Net Banking,Delivered,Bengaluru
+ORD5767,C1042,Python Basics,Books,1,599,1016.0,23/05/2026,Debit Card,,Bengaluru
+ORD5114,C1240,Wireless Earbuds,Electronics,3,1499,4497,2026-03-10,UPI,,Hyderabad
+ORD5533,C1282,Mixer Grinder,Home & Kitchen,,3199,9597,26/05/2026,UPI,Shipped,Delhi
+ORD5941,C1150,Cotton T-Shirt,Clothing,2,499,998,2026-04-10,Credit Card,Shipped,Nagpur
+ORD5614,C1184,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-01-31,UPI,Delivered,Nagpur
+ORD5953,C1221,Wireless Earbuds,Electronics,4,1499,5996,2026-03-15,,Delivered,Delhi
+ORD5427,C1002,LED Lamp,Home & Kitchen,3,599,1797,2026-05-30,Credit Card,Delivered,PUNE
+ORD5271,C1235,Power Bank 10000mAh,Electronics,1,999,999,26-Mar-2026,Credit Card,Cancelled,Delhi
+ORD5313,C1124,Novel Bestseller,Books,1,399,399,2026-05-22,Credit Card,Delivered,Bengaluru
+ORD5377,C1021,Bluetooth Speaker,Electronics,1,2299,2299,25/03/2026,UPI,Delivered,Ahmedabad
+ORD5487,C1114,Non-stick Pan,Home & Kitchen,1,,799,2026-02-28,UPI,Delivered,Mumbai
+ORD5585,C1155,Power Bank 10000mAh,Electronics,2,999,1998,2026-04-10,,Delivered,Bengaluru
+ORD5428,C1054,Hair Oil,Beauty,3,299,897,,UPI,Delivered,Delhi
+ORD5284,C1188,Novel Bestseller,Books,2,399,798,2026-03-26,,Cancelled,Delhi
+ORD5129,C1129,Kurta,ELECTRONICS,3,899,2697,2026-03-06,Credit Card,cancelled,Bengaluru
+ORD5395,C1212,Face Wash,Beauty,1,249,249,2026-06-02,Credit Card,Delivered,Delhi
+ORD5895,C1170,Cotton T-Shirt,Clothing,1,499,499,2026-02-14,Credit Card,Delivered,Mumbai
+ORD5393,C1137,Python Basics,Books,2,599,1198,2026-03-27,Credit Card,Delivered,
+ORD5326,C1296,LED Lamp,Home & Kitchen,1,599,599,05-Apr-2026,UPI,Delivered,Kolkata
+ORD5777,C1136,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-04-08,UPI,Delivered,Bengaluru
+ORD5210,C1158,LED Lamp,clothing,1,599,599,07-Feb-2026,UPI,Pending,Mumbai
+ORD5653,C1272,Mixer Grinder,Home & Kitchen,1,3199,3199,26-May-2026,Credit Card,Delivered,Delhi
+ORD5636,C1181,Notebook Pack,Books,2,199,398,2026-05-10,Cash on Delivery,delivered,Mumbai
+ORD5179,C1125,Cotton T-Shirt,Clothing,1,499,499,2026-06-30,UPI,Returned,Mumbai
+ORD5756,C1233,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-01,Cash on Delivery,Delivered,Bengaluru
+ORD5040,C1191,Wireless Earbuds,Electronics,2,1499,2998,2026-03-01,Net Banking,Delivered,Pune
+ORD5306,C1266,Power Bank 10000mAh,Electronics,1,999,999,2026-06-26,Cash on Delivery,Returned,Mumbai
+ORD5972,C1286,Hair Oil,Beauty,1,299,299,13-Apr-2026,Credit Card,Delivered,Nagpur
+ORD5373,C1155,USB-C Cable,Electronics,1,0,299,2026-05-31,UPI,Delivered,Bengaluru
+ORD5525,C1299,Moisturizer,Beauty,3,449,1347,2026-05-11,Credit Card,Delivered,Chennai
+ORD5204,C1188,USB-C Cable,Electronics,1,299,299,2026-04-11,Credit Card,Delivered,Mumbai
+ORD5845,C1195,Moisturizer,Beauty,4,449,1796,18/03/2026,Cash on Delivery,Delivered,Bengaluru
+ORD5757,C1054,Perfume,Clothes,2,1299,2598,2026-02-26,Cash on Delivery,Delivered,  Mumbai
+ORD5272,C1136,Notebook Pack,Books,1,199,199,2026-05-22,Cash on Delivery,Delivered,Bengaluru
+ORD5008,C1101,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-03-21,Cash on Delivery,Cancelled,Mumbai
+ORD5355,C1156,Hoodie,Clothing,1,1199,1199,2026-03-06,UPI,Delivered,Bengaluru
+ORD5613,C1183,Hoodie,Clothing,2,1199,2398,21-Mar-2026,Cash on Delivery,Delivered,Mumbai
+ORD5658,C1273,Data Science Handbook,Books,1,899,899,2026-06-05,Credit Card,Delivered,Kolkata
+ORD5070,C1227,Non-stick Pan,Home & Kitchen,2,799,1598,17-Jun-2026,Net Banking,Delivered,Delhi
+ORD5397,C1017,Data Science Handbook,Books,5,899,4495,25-Feb-2026,UPI,Delivered,Bengaluru
+ORD5943,C1136,Smart Watch,Electronics,3,3499,10497,2026-06-30,UPI,Delivered,Mumbai
+ORD5745,C1240,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-03-09,Cash on Delivery,SHIPPED,Kolkata
+ORD5514,C1049,Running Shoes,Clothing,4,2499,9996,18-May-2026,UPI,Returned,Mumbai
+ORD5139,C1136,Novel Bestseller,Books,4,399,1596,04-Apr-2026,Debit Card,Delivered,Mumbai
+ORD5168,C1063,Water Bottle,Home & Kitchen,2,349,1063.0,2026-03-01,Cash on Delivery,Delivered,Jaipur
+ORD5007,C1043,LED Lamp,Home & Kitchen,1,599,599,06/02/2026,UPI,Cancelled,Mumbai
+ORD5846,C1262,Notebook Pack,Books,2,199,398,2026-03-10,Credit Card,Deliverd,Delhi
+ORD5860,,Perfume,Beauty,3,1299,3897,2026-06-25,Debit Card,Delivered,Hyderabad
+ORD5522,C1003,Water Bottle,Home & Kitchen,2,349,698,2026-04-08,UPI,Delivered,
+ORD5521,C1233,Power Bank 10000mAh,Electronics,3,999,2997,04-Apr-2026,Cash on Delivery,Delivered,Delhi
+ORD5093,C1136,Power Bank 10000mAh,Electronics,4,999,3996,,Debit Card,Delivered,Bengaluru
+ORD5698,C1258,Face Wash,Beauty,2,249,498,2026-03-17,UPI,Cancelled,Delhi
+ORD5631,C1183,USB-C Cable,Electronics,1,299,299,2026-03-14,UPI,Delivered,Pune
+ORD5702,C1136,Hoodie,Book,4,1199,4796,05/05/2026,Credit Card,Delivered,Kolkata
+ORD5491,C1162,Bluetooth Speaker,Electronics,1,2299,2299,2026-04-27,Credit Card,Delivered,Mumbai
+ORD5079,C1289,Wireless Earbuds,Electronics,1,1499,1499,2026-04-25,Debit Card,Delivered,Delhi
+ORD5579,C1040,USB-C Cable,Electronics,1,299,299,06-May-2026,UPI,Delivered,Mumbai
+ORD5342,C1046,Denim Jeans,Clothing,,1299,1299,2026-05-14,UPI,Returned,Bengaluru
+ORD5999,C1077,Denim Jeans,Clothing,2,1299,2598,2026-02-19,UPI,Shipped,Bengaluru
+ORD5049,C1110,Face Wash,Beauty,4,249,996,2026-06-30,UPI,Delivered,Mumbai
+ORD5250,C1238,Running Shoes,Clothing,2,2499,4998,2026-03-17,UPI,Delivered,Mumbai
+ORD5987,C1076,LED Lamp,Home & Kitchen,1,599,599,2026-03-20,Net Banking,Delivered,Chennai
+ORD5596,C1136,Bedsheet Set,Home & Kitchen,1,1099,1099,19/03/2026,Cash on Delivery,Pending,Delhi
+ORD5135,C1114,Water Bottle,Home & Kitchen,3,349,1047,2026-02-25,Credit Card,Delivered,Mumbai
+ORD5879,C1268,Kurta,Clothing,2,899,1798,31/03/2026,Credit Card,Delivered,nagpur
+ORD5914,C1115,Face Wash,Beauty,4,249,996,2026-06-13,UPI,Cancelled,Jaipur
+ORD5808,C1238,Smart Watch,Electronics,3,3499,10497,05-Apr-2026,UPI,Delivered,Bangalore
+ORD5382,C1207,Non-stick Pan,Home & Kitchen,1,799,799,2026-04-06,Debit Card,Shipped,Delhi
+ORD5025,C1183,Hair Oil,Beauty,3,299,897,2026-06-04,UPI,Delivered,Delhi
+ORD5047,C1102,Mixer Grinder,Home & Kitchen,4,3199,12796,03-Mar-2026,Debit Card,Delivered,Chennai
+ORD5749,C1155,Running Shoes,Clothing,1,2499,2499,2026-04-25,UPI,Delivered,Bengaluru
+ORD5174,C1063,Face Wash,Beauty,2,249,498,2026-02-03,Credit Card,Shipped,Mumbai
+ORD5029,C1094,Denim Jeans,Clothing,1,1299,1299,2026-06-30,,Delivered,Bengaluru
+ORD5153,C1099,LED Lamp,Home & Kitchen,3,599,1797,2026-04-04,Debit Card,Delivered,Bengaluru
+ORD5543,C1274,Hair Oil,Beauty,1,299,299,2026-06-06,UPI,Delivered,Kolkata
+ORD5571,C1050,Python Basics,Books,1,599,599,11/05/2026,Credit Card,Delivered,Delhi
+ORD5736,C1158,Mixer Grinder,Home & Kitchen,3,3199,9597,2026-05-04,UPI,Delivered,Nagpur
+ORD5161,C1228,Data Science Handbook,Books,1,899,899,09/05/2026,Debit Card,Delivered,Mumbai
+ORD5244,C1192,Moisturizer,beauty,4,449,1796,2026-04-24,UPI,Delivered,Chennai
+ORD5852,C1249,Smart Watch,Home and Kitchen,2,3499,6998,2026-05-04,Cash on Delivery,Deliverd,delhi 
+ORD5158,C1195,USB-C Cable,Electronics,2,299,598,2026-06-30,Net Banking,Shipped,Delhi
+ORD5530,C1103,Denim Jeans,Clothing,1,1299,1299,2026-04-13,Net Banking,shipped,Delhi
+ORD5501,C1035,Non-stick Pan,Home & Kitchen,2,799,1661.0,2026-05-11,Cash on Delivery,Delivered,Chennai
+ORD5432,C1244,Kurta,Clothing,3,899,2697,2026-05-25,UPI,Delivered,Mumbai
+ORD5701,C1170,Water Bottle,Home & Kitchen,2,349,698,2026-05-12,UPI,Delivered,Bengaluru
+ORD5851,C1119,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-15,UPI,Delivered,Pune
+ORD5772,C1042,Python Basics,Books,1,599,599,2026-04-04,UPI,Delivered,Hyderabad
+ORD5366,C1136,Power Bank 10000mAh,Electronics,1,999,999,2026-02-28,UPI,delivered,Chennai
+ORD5891,C1180,Notebook Pack,Books,1,199,199,2026-06-30,Cash on Delivery,Delivered,Nagpur
+ORD5054,C1161,Kurta,Clothing,4,899,3596,26-Mar-2026,UPI,Delivered,Jaipur
+ORD5654,C1136,Hair Oil,Beauty,2,0,598,2026-05-21,Credit Card,Delivered,Pune
+ORD5024,C1162,Running Shoes,Clothing,1,,2499,2026-06-07,Debit Card,Delivered,Bengaluru
+ORD5298,C1007,Bedsheet Set,Home & Kitchen,1,,1099,2026-04-24,Debit Card,Delivered,Hyderabad
+ORD5018,C1078,USB-C Cable,Electronics,1,299,299,2026-02-20,Debit Card,Delivered,Bengaluru
+ORD5254,C1020,Cotton T-Shirt,Clothing,4,499,1996,2026-04-15,UPI,Delivered,Pune
+ORD5225,C1261,Mixer Grinder,Home & Kitchen,5,3199,15995,01-Apr-2026,Credit Card,Delivered,Mumbai
+ORD5419,C1136,Moisturizer,Beauty,1,449,449,14-Feb-2026,Credit Card,Delivered,bengaluru
+ORD5920,C1295,Bluetooth Speaker,Electronics,2,2299,4598,2026-05-02,Cash on Delivery,Delivered,Hyderabad
+ORD5759,C1136,Novel Bestseller,Books,4,399,1596,03-Apr-2026,UPI,Delivered,Nagpur
+ORD5222,C1249,Bedsheet Set,Home & Kitchen,,1099,1099,2026-06-30,UPI,Delivered,Ahmedabad
+ORD5682,C1136,Non-stick Pan,Home & Kitchen,3,799,2397,19/02/2026,UPI,Delivered,Hyderabad
+ORD5424,C1199,Novel Bestseller,Books,2,399,798,30/06/2026,UPI,Delivered,Bengaluru
+ORD5218,,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-03-01,Net Banking,,Jaipur
+ORD5446,C1257,Novel Bestseller,Books,1,399,399,13/03/2026,UPI,Returned,Pune
+ORD5705,C1188,LED Lamp,Home & Kitchen,,599,599,2026-03-07,Debit Card,Delivered,Nagpur
+ORD5993,C1069,Perfume,Beauty,1,,1299,06/04/2026,Cash on Delivery,Canceled,Pune
+ORD5442,C1226,Face Wash,Beauty,3,249,747,2026-03-12,UPI,Delivered,Mumbai
+ORD5642,C1262,Denim Jeans,Clothing,3,1299,3897,26-Mar-2026,UPI,Delivered,Mumbai
+ORD5286,C1173,Running Shoes,beauty,1,2499,2499,2026-02-21,Credit Card,Delivered,Delhi
+ORD5066,C1205,USB-C Cable,electronics,2,299,598,13-Apr-2026,UPI,Cancelled,Jaipur
+ORD5453,C1209,Novel Bestseller,Books,3,399,1197,2026-02-24,Cash on Delivery,Cancelled,Ahmedabad
+ORD5964,C1006,Denim Jeans,Clothing,1,1299,1299,27-Feb-2026,UPI,Cancelled,Mumbai
+ORD5071,C1031,LED Lamp,Home & Kitchen,3,599,1797,24-Apr-2026,Cash on Delivery,Delivered,Pune
+ORD5262,C1230,Hair Oil,Beauty,1,,299,2026-03-05,UPI,Delivered,
+ORD5412,C1014,Non-stick Pan,Home & Kitchen,1,,799,16/02/2026,Cash on Delivery,SHIPPED,Pune
+ORD5082,,Hair Oil,Beauty,2,299,598,2026-03-27,Cash on Delivery,Delivered,Hyderabad
+ORD5935,C1079,Python Basics,Books,1,599,599,2026-05-11,Debit Card,Delivered,Delhi
+ORD5962,C1043,Perfume,Beauty,4,1299,5196,2026-03-15,Credit Card,delivered,Kolkata
+ORD5015,C1007,Kurta,Clothing,1,899,899,28/03/2026,UPI,Shipped,Nagpur
+ORD5755,C1042,Kurta,Clothing,3,899,2697,2026-06-12,Credit Card,,
+ORD5535,C1230,Smart Watch,Electronics,1,3499,3499,2026-03-05,Cash on Delivery,Delivered,Delhi
+ORD5600,C1220,Perfume,Beauty,2,1299,2598,10-Mar-2026,UPI,Delivered,Mumbai
+ORD5451,C1225,Perfume,Beauty,3,1299,3897,2026-04-10,Cash on Delivery,Shipped,Chennai
+ORD5593,C1299,Power Bank 10000mAh,Electronics,1,999,999,09/05/2026,,Delivered,Bengaluru
+ORD5404,C1198,Running Shoes,Clothing,1,2499,2499,2026-03-27,Debit Card,Cancelled,Pune
+ORD5490,C1142,Notebook Pack,Books,1,199,199,2026-03-24,UPI,Delivered,Bengaluru
+ORD5831,C1178,Bedsheet Set,Home & Kitchen,2,1099,2198,26/03/2026,Credit Card,Returned,Bengaluru
+ORD5869,C1268,Cotton T-Shirt,Clothing,1,499,499,30/06/2026,UPI,Delivered,Pune
+ORD5364,C1181,Kurta,Clothing,1,899,899,,Credit Card,Delivered,Mumbai
+ORD5459,C1239,Denim Jeans,Clothing,4,1299,5196,2026-03-05,Cash on Delivery,Delivered,Bangalore
+ORD5104,,Hoodie,Clothing,1,1199,1199,2026-02-23,UPI,Delivered,Bengaluru
+ORD5268,C1242,Power Bank 10000mAh,Electronics,1,999,999,14-Jun-2026,UPI,Shipped,Bengaluru
+ORD5886,C1000,Data Science Handbook,Books,2,899,1798,2026-03-04,UPI,returned,Mumbai
+ORD5700,,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-04,Net Banking,Delivered,Pune
+ORD5241,C1102,Denim Jeans,Clothing,1,1299,1299,11/04/2026,,,Mumbai
+ORD5430,C1151,Kurta,Clothing,3,899,2697,2026-05-28,UPI,Delivered,Delhi
+ORD5976,C1184,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-03-21,Credit Card,Delivered,Mumbai
+ORD5203,C1007,Running Shoes,Clothing,1,2499,2499,31-Mar-2026,Credit Card,Delivered,Mumbai
+ORD5965,C1116,Hoodie,Clothing,1,1199,1199,27-May-2026,UPI,Cancelled,Jaipur
+ORD5595,C1063,Bedsheet Set,Home & Kitchen,5,1099,5495,2026-04-30,Credit Card,Delivered,Chennai
+ORD5096,C1212,Moisturizer,Beauty,2,449,898,2026-04-08,Credit Card,Shipped,Delhi
+ORD5467,C1136,Hoodie,Clothing,1,1199,1199,2026-06-30,UPI,Delivered,Delhi
+ORD5733,C1254,Perfume,Electronic,2,1299,2598,2026-03-27,Credit Card,Delivered,Delhi
+ORD5492,C1063,Data Science Handbook,beauty,1,899,899,22/02/2026,,Delivered,Chennai
+ORD5166,C1299,USB-C Cable,Electronics,1,299,299,31-Mar-2026,Debit Card,Delivered,Kolkata
+ORD5746,C1071,Cotton T-Shirt,Clothing,5,499,2495,2026-03-07,UPI,Delivered,Mumbai
+ORD5855,C1025,Moisturizer,Beauty,3,449,1347,2026-03-29,Cash on Delivery,Delivered,Kolkata
+ORD5876,C1220,Moisturizer,Beauty,2,449,898,29/06/2026,Debit Card,Cancelled,Pune
+ORD5315,C1195,Python Basics,Books,1,599,599,2026-06-21,UPI,delivered,Delhi
+ORD5361,C1072,Cotton T-Shirt,Clothing,1,499,499,2026-04-26,UPI,Delivered,Jaipur
+ORD5138,C1042,Hair Oil,Beauty,1,299,299,24-Jan-2026,Cash on Delivery,Delivered,Pune
+ORD5276,C1109,Hoodie,Clothing,1,1199,1199,2026-06-29,UPI,Delivered,Jaipur
+ORD5384,C1039,LED Lamp,Home & Kitchen,1,599,599,15-Apr-2026,UPI,Delivered,Bengaluru
+ORD5568,C1063,USB-C Cable,Electronics,1,299,299,2026-06-30,UPI,Delivered,Delhi
+ORD5825,C1150,LED Lamp,Home & Kitchen,1,599,599,30-Jun-2026,UPI,Delivered,Pune
+ORD5088,C1007,Wireless Earbuds,Electronics,2,1499,2998,2026-03-02,UPI,Delivered,Pune
+ORD5929,C1182,Face Wash,books,1,249,249,26/03/2026,UPI,Delivered,Mumbai
+ORD5280,C1230,Wireless Earbuds,Electronics,4,1499,5996,03-Mar-2026,UPI,Deliverd,Hyderabad
+ORD5460,C1027,Bedsheet Set,Home & Kitchen,1,1099,1099,09/04/2026,,Delivered,Mumbai
+ORD5646,C1145,Face Wash,Beauty,1,249,249,2026-03-15,Credit Card,Delivered,Pune
+ORD5901,C1017,Hoodie,Clothing,1,1199,1199,2026-04-11,UPI,Delivered,Nagpur
+ORD5628,C1124,Notebook Pack,Books,1,199,199,2026-03-30,UPI,,Mumbai
+ORD5202,C1136,LED Lamp,Home & Kitchen,1,599,599,13/06/2026,UPI,Delivered,
+ORD5402,C1036,Novel Bestseller,Books,1,399,399,2026-03-24,Credit Card,Delivered,Chennai
+ORD5340,C1042,Hair Oil,Beauty,1,299,299,2026-04-25,UPI,,Delhi
+ORD5365,C1070,Perfume,Beauty,1,1299,1299,23-Jun-2026,Cash on Delivery,Delivered,Pune
+ORD5023,C1171,Water Bottle,Clothes,1,0,349,2026-03-12,UPI,Delivered,Nagpur
+ORD5345,C1153,Data Science Handbook,Books,2,899,1798,05/03/2026,Debit Card,Returned,PUNE
+ORD5295,C1116,Notebook Pack,Books,2,199,398,2026-03-10,UPI,,Delhi
+ORD5334,C1219,Novel Bestseller,Books,1,399,399,2026-03-22,UPI,Cancelled,Delhi
+ORD5310,C1247,Notebook Pack,Books,2,199,398,2026-04-26,Net Banking,Delivered,Chennai
+ORD5934,C1007,Bluetooth Speaker,Book,1,2299,2299,07-Apr-2026,UPI,Delivered,Bengaluru
+ORD5353,C1046,Cotton T-Shirt,Clothing,1,499,499,2026-03-22,Net Banking,Delivered,Delhi
+ORD5991,C1087,Water Bottle,Home & Kitchen,1,349,349,2026-06-09,Credit Card,Cancelled,Mumbai
+ORD5240,C1039,Cotton T-Shirt,Clothing,4,499,1996,2026-04-04,UPI,Delivered,Nagpur
+ORD5318,C1188,Power Bank 10000mAh,Electronics,4,999,3996,2026-06-30,Net Banking,Delivered,Mumbai
+ORD5969,C1235,Python Basics,Books,2,599,1198,30-Mar-2026,UPI,,Bengaluru
+ORD5262,C1230,Hair Oil,Beauty,1,,299,2026-03-05,UPI,Delivered,
+ORD5098,C1063,Smart Watch,Electronics,2,3499,6998,2026-04-30,Cash on Delivery,Returned,Mumbai
+ORD5770,C1287,Novel Bestseller,ELECTRONICS,1,399,399,2026-04-09,Credit Card,Delivered,Pune
+ORD5927,,Novel Bestseller,Books,5,399,1995,29-Mar-2026,Debit Card,Delivered,Delhi
+ORD5899,C1063,Perfume,Beauty,3,1299,3897,30/06/2026,UPI,Delivered,Delhi
+ORD5089,C1063,Notebook Pack,Clothes,1,199,199,2026-04-25,Net Banking,Delivered,Chennai
+ORD5515,C1151,Water Bottle,Home & Kitchen,2,349,698,2026-05-22,UPI,Shipped,Kolkata
+ORD5331,C1217,Water Bottle,Home & Kitchen,1,349,349,13-Feb-2026,UPI,Delivered,Mumbai
+ORD5707,C1209,Wireless Earbuds,Electronics,1,1499,1499,2026-03-15,UPI,Delivered,Delhi
+ORD5433,C1240,Face Wash,Beauty,1,249,249,01/04/2026,UPI,returned,Hyderabad
+ORD5948,C1154,Moisturizer,Beauty,1,449,449,2026-05-14,Debit Card,Delivered,Mumbai
+ORD5753,C1009,Non-stick Pan,Home & Kitchen,1,799,799,2026-05-30,UPI,Cancelled,Ahmedabad
+ORD5486,C1013,Novel Bestseller,Books,1,399,399,2026-04-27,UPI,Delivered,Bengaluru
+ORD5665,C1251,Wireless Earbuds,Electronics,1,1499,1499,28-May-2026,UPI,Delivered,Mumbai
+ORD5866,C1294,Running Shoes,Clothing,1,2499,2499,21/05/2026,Cash on Delivery,Shipped,Jaipur
+ORD5780,C1179,Smart Watch,Electronics,2,3499,6998,,Cash on Delivery,Delivered,Mumbai
+ORD5260,C1225,Smart Watch,Electronics,3,3499,10497,2026-04-17,Cash on Delivery,Delivered,Nagpur
+ORD5305,C1141,Perfume,Beauty,1,1299,1299,2026-04-08,,Delivered,Mumbai
+ORD5922,C1261,Running Shoes,Clothing,4,2499,9996,14/06/2026,Cash on Delivery,Returned,Nagpur
+ORD5196,C1245,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-03-28,UPI,Pending,
+ORD5140,C1136,Hair Oil,Beauty,1,299,299,18/02/2026,Credit Card,Returned,Mumbai
+ORD5594,C1051,Kurta,Clothing,3,899,2697,13-Mar-2026,Debit Card,Delivered,Nagpur
+ORD5122,C1279,Face Wash,Beauty,4,,996,2026-06-30,UPI,Delivered,Bengaluru
+ORD5494,C1248,Hair Oil,Beauty,2,299,598,2026-03-12,UPI,Delivered,bengaluru
+ORD5110,C1012,USB-C Cable,Electronics,1,299,299,08/06/2026,Debit Card,Shipped,
+ORD5084,,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-02-26,UPI,Delivered,Delhi
+ORD5692,C1081,Moisturizer,Beauty,1,449,449,2026-03-18,Net Banking,Returned,Mumbai
+ORD5513,C1214,Moisturizer,Beauty,5,449,2245,2026-04-16,UPI,Delivered,Bengaluru
+ORD5482,C1259,Python Basics,Books,1,599,599,2026-02-24,UPI,Shipped,Kolkata
+ORD5709,C1172,LED Lamp,Home & Kitchen,1,599,599,16/04/2026,UPI,Delivered,Pune
+ORD5957,C1064,Power Bank 10000mAh,Electronics,1,999,999,2026-03-24,Cash on Delivery,Delivered,bengaluru
+ORD5074,C1252,Bedsheet Set,Home & Kitchen,2,1099,2198,02-Mar-2026,Cash on Delivery,Delivered,Mumbai
+ORD5994,C1137,Bluetooth Speaker,Electronics,1,2299,2299,2026-03-23,UPI,Shipped,PUNE
+ORD5823,C1062,Novel Bestseller,Books,2,399,798,2026-04-28,Cash on Delivery,shipped,Mumbai
+ORD5273,C1136,Perfume,Beauty,1,1299,1299,2026-06-30,UPI,Delivered,Pune
+ORD5396,C1136,Running Shoes,Clothing,5,2499,12495,2026-04-16,UPI,Delivered,Pune
+ORD5154,C1280,Power Bank 10000mAh,Electronics,1,999,999,2026-05-13,UPI,Cancelled,Delhi
+ORD5191,C1136,Power Bank 10000mAh,Electronics,2,999,1998,01-Feb-2026,Credit Card,Shipped,PUNE
+ORD5950,C1062,Face Wash,Beauty,1,249,249,2026-03-27,Cash on Delivery,Delivered,Delhi
+ORD5187,C1194,Notebook Pack,Books,3,199,597,2026-02-17,Cash on Delivery,Delivered,Nagpur
+ORD5050,C1131,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-20,Net Banking,returned,Delhi
+ORD5038,C1208,Non-stick Pan,Home & Kitchen,2,799,1598,2026-04-10,Debit Card,Shipped,Bengaluru
+ORD5418,C1085,Smart Watch,Electronics,1,3499,3499,17/03/2026,Cash on Delivery,Delivered,
+ORD5911,C1275,Perfume,Beauty,1,1299,1299,2026-05-04,,Delivered,Mumbai
+ORD5208,C1099,LED Lamp,books,4,599,2396,18-May-2026,Credit Card,SHIPPED,Delhi
+ORD5375,C1061,Hair Oil,Beauty,3,0,897,13/04/2026,Net Banking,Delivered,Nagpur
+ORD5463,C1062,Face Wash,Beauty,1,249,249,2026-03-14,,Delivered,Mumbai
+ORD5470,C1063,Non-stick Pan,Home & Kitchen,,799,799,2026-04-10,Cash on Delivery,Delivered,Bengaluru
+ORD5517,C1206,Face Wash,Beauty,1,249,249,18-Mar-2026,UPI,Delivered,Delhi
+ORD5075,C1212,Power Bank 10000mAh,Electronics,1,999,999,2026-06-30,Cash on Delivery,Shipped,Pune
+ORD5248,C1234,Water Bottle,Home & Kitchen,3,349,1047,2026-04-17,Net Banking,DELIVERED,Mumbai
+ORD5559,C1213,USB-C Cable,Electronics,3,299,897,10/06/2026,Debit Card,Shipped,Mumbai
+ORD5302,C1126,Moisturizer,Beauty,1,449,449,2026-03-22,Cash on Delivery,,Bengaluru
+ORD5582,C1153,Non-stick Pan,Home & Kitchen,2,799,1598,19/04/2026,Cash on Delivery,Delivered,PUNE
+ORD5769,C1294,Water Bottle,Home & Kitchen,3,349,1047,2026-03-27,UPI,Cancelled,Pune
+ORD5990,C1288,Novel Bestseller,Books,1,399,399,2026-02-13,Debit Card,Cancelled,nagpur
+ORD5011,C1044,Notebook Pack,beauty,1,199,199,30/06/2026,Credit Card,Pending,Bengaluru
+ORD5142,C1134,Cotton T-Shirt,Clothing,2,499,998,30-Jun-2026,Credit Card,Delivered,Delhi
+ORD5485,C1054,Perfume,Beauty,1,1299,1299,2026-05-01,Net Banking,Delivered,
+ORD5462,C1191,Moisturizer,Beauty,1,449,449,2026-04-05,Debit Card,Delivered,Delhi
+ORD5971,C1148,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-05-07,Debit Card,Returned,Kolkata
+ORD5627,C1262,Wireless Earbuds,Electronics,2,1499,2998,04/03/2026,UPI,Delivered,Kolkata
+ORD5281,C1242,Python Basics,Books,2,599,1198,2026-04-14,Debit Card,DELIVERED,Bengaluru
+ORD5253,C1106,Notebook Pack,Books,1,199,199,2026-03-15,Credit Card,Returned,Delhi
+ORD5577,C1273,Notebook Pack,Books,2,199,398,17/03/2026,Credit Card,Delivered,Mumbai
+ORD5743,C1037,Python Basics,Books,1,599,599,2026-04-10,Credit Card,Delivered,Mumbai
+ORD5946,C1258,Python Basics,Books,-2,599,599,23-Jun-2026,Cash on Delivery,Cancelled,Mumbai
+ORD5577,C1273,Python Basics,Books,2,599,1198,17/03/2026,Credit Card,Delivered,Mumbai
+ORD5970,C1038,Smart Watch,Electronics,,0,10497,07-Mar-2026,UPI,Pending,Nagpur
+ORD5219,C1181,Python Basics,Books,1,599,599,22/01/2026,Credit Card,Deliverd,Bengaluru
+ORD5425,C1179,Python Basics,Books,5,599,2995,2026-03-30,UPI,Pending,
+ORD5369,C1026,Hoodie,Clothing,4,1199,4796,2026-06-30,UPI,Delivered,Mumbai
+ORD5719,C1099,Smart Watch,Electronics,3,3499,10497,2026-04-15,Net Banking,delivered,Pune
+ORD5069,C1072,Face Wash,Beauty,2,249,498,04-Jun-2026,Debit Card,Delivered,Delhi
+ORD5600,C1220,Perfume,Beauty,2,1299,2598,10-Mar-2026,UPI,Delivered,Mumbai
+ORD5580,C1219,Perfume,Beauty,4,1299,5196,2026-05-03,Net Banking,Delivered,Pune
+ORD5021,C1282,Power Bank 10000mAh,Electronics,2,999,1998,2026-06-04,UPI,Delivered,Delhi
+ORD5077,C1200,Non-stick Pan,Home & Kitchen,1,799,799,2026-04-13,UPI,Delivered,Jaipur
+ORD5547,C1242,Kurta,Clothing,1,899,899,2026-06-30,UPI,Cancelled,Pune
+ORD5752,C1054,Notebook Pack,Books,2,199,398,2026-04-11,Debit Card,Returned,Delhi
+ORD5984,C1176,Perfume,Book,1,1299,1299,2026-02-25,UPI,Cancelled,Delhi
+ORD5125,C1038,Running Shoes,Clothing,4,2499,9996,2026-03-16,UPI,Delivered,Bengaluru
+ORD5228,C1116,Non-stick Pan,Home & Kitchen,1,799,799,2026-04-20,Credit Card,Delivered,Nagpur
+ORD5042,C1235,Notebook Pack,Books,1,199,199,2026-02-13,UPI,Delivered,Chennai
+ORD5516,C1038,Face Wash,Beauty,1,249,249,2026-03-29,Debit Card,Delivered,Hyderabad
+ORD5572,C1264,Hair Oil,Beauty,1,299,299,21-May-2026,UPI,Delivered,Chennai
+ORD5576,C1045,Data Science Handbook,Books,3,899,2697,2026-05-09,Credit Card,Cancelled,Kolkata
+ORD5835,C1038,Kurta,Clothing,1,899,899,2026-04-22,Cash on Delivery,Delivered,Mumbai
+ORD5621,C1249,Running Shoes,Clothing,4,2499,9996,2026-06-30,Debit Card,Delivered,Pune
+ORD5374,C1009,Perfume,beauty,1,1299,1299,2026-03-24,Debit Card,Delivered,Chennai
+ORD5205,C1299,Face Wash,Beauty,2,249,498,2026-04-14,UPI,Returned,Pune
+ORD5810,C1153,Mixer Grinder,Home & Kitchen,3,3199,9597,2026-05-16,UPI,Delivered,Mumbai
+ORD5908,C1222,Notebook Pack,Books,2,199,398,08/05/2026,Cash on Delivery,Cancelled,Mumbai
+ORD5006,C1165,Hair Oil,Beauty,1,299,299,2026-04-26,Credit Card,,Hyderabad
+ORD5493,C1267,Data Science Handbook,Books,2,899,1798,2026-04-22,Credit Card,Returned,Pune
+ORD5739,C1063,Water Bottle,Home & Kitchen,2,349,698,2026-05-10,,Delivered,Jaipur
+ORD5981,C1063,USB-C Cable,Electronics,2,299,598,20-May-2026,Credit Card,Delivered,delhi 
+ORD5799,C1148,Data Science Handbook,Books,1,899,899,2026-04-28,Credit Card,Delivered,Hyderabad
+ORD5766,C1026,USB-C Cable,Electronics,1,299,299,2026-04-23,UPI,Delivered,Delhi
+ORD5259,C1045,Water Bottle,Home & Kitchen,1,349,349,30/06/2026,Cash on Delivery,Pending,delhi 
+ORD5282,C1195,Non-stick Pan,Home & Kitchen,2,799,1598,2026-03-19,Credit Card,Delivered,Jaipur
+ORD5634,C1280,Notebook Pack,Books,1,199,199,2026-04-18,UPI,Cancelled,Hyderabad
+ORD5590,C1019,Notebook Pack,Books,2,199,398,20/03/2026,Net Banking,Delivered,Delhi
+ORD5433,C1240,Face Wash,Beauty,1,249,249,01/04/2026,UPI,returned,Hyderabad
+ORD5968,C1019,Water Bottle,Home & Kitchen,4,349,1396,2026-02-26,,Cancelled,Hyderabad
+ORD5455,C1149,Perfume,Beauty,1,1299,1299,2026-05-12,UPI,Delivered,Hyderabad
+ORD5320,C1058,Water Bottle,Home & Kitchen,3,349,1047,2026-03-06,Debit Card,Cancelled,Mumbai
+ORD5434,C1213,Wireless Earbuds,Electronics,3,1499,4497,10-May-2026,Net Banking,Returned,Pune
+ORD5663,C1299,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-04-09,UPI,Shipped,Mumbai
+ORD5299,C1034,Face Wash,Beauty,2,249,498,2026-03-31,Debit Card,Delivered,Jaipur
+ORD5897,C1153,Python Basics,Books,2,599,1198,2026-03-11,Cash on Delivery,Shipped,Delhi
+ORD5436,C1084,Cotton T-Shirt,Clothing,5,499,2495,2026-04-29,UPI,Delivered,Mumbai
+ORD5675,C1100,Cotton T-Shirt,Clothing,1,499,499,2026-03-15,Debit Card,Delivered,Nagpur
+ORD5846,C1262,USB-C Cable,Electronics,1,299,299,2026-03-10,Credit Card,Deliverd,Delhi
+ORD5438,C1205,Denim Jeans,Clothing,2,1299,2598,2026-04-08,UPI,Delivered,Pune
+ORD5325,C1035,Novel Bestseller,Books,2,399,798,2026-04-30,UPI,Delivered,Nagpur
+ORD5403,C1041,Face Wash,Beauty,3,249,747,2026-04-05,UPI,Delivered,Pune
+ORD5265,C1297,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-06-05,,Delivered,Pune
+ORD5564,C1238,Hoodie,Clothing,5,1199,5995,19-Mar-2026,UPI,Delivered,Hyderabad
+ORD5602,C1051,Denim Jeans,Clothing,1,1299,1299,2026-04-27,Cash on Delivery,Delivered,Hyderabad
+ORD5849,C1054,Water Bottle,Home & Kitchen,2,349,698,2026-02-18,Cash on Delivery,Delivered,Pune
+ORD5278,C1089,LED Lamp,Home & Kitchen,3,599,1797,04/02/2026,UPI,Delivered,Bengaluru
+ORD5655,C1148,Wireless Earbuds,Electronics,1,1499,1499,2026-02-22,UPI,Delivered,Mumbai
+ORD5792,C1015,Hoodie,Clothing,1,1199,1199,2026-05-05,Cash on Delivery,Delivered,Pune
+ORD5732,C1153,Non-stick Pan,Home & Kitchen,1,799,799,2026-03-10,Cash on Delivery,Delivered,Pune
+ORD5711,C1262,Wireless Earbuds,Electronics,1,1499,1499,2026-05-11,Debit Card,Delivered,Chennai
+ORD5553,C1186,Perfume,Beauty,3,1299,3897,03/02/2026,Cash on Delivery,Delivered,Mumbai
+ORD5783,C1117,Kurta,Clothing,3,899,2697,19-Apr-2026,Credit Card,Delivered,Mumbai
+ORD5923,C1271,Bedsheet Set,Home & Kitchen,1,1099,1099,23-May-2026,UPI,Delivered,Kolkata
+ORD5931,C1079,Kurta,Clothing,1,899,899,2026-05-30,Credit Card,Deliverd,Mumbai
+ORD5231,C1295,Data Science Handbook,Books,2,899,1798,2026-04-24,UPI,Delivered,Delhi
+ORD5245,C1129,Perfume,ELECTRONICS,3,1299,3897,2026-03-13,UPI,Delivered,Delhi
+ORD5167,C1136,Novel Bestseller,clothing,1,399,399,12/06/2026,Credit Card,Cancelled,Delhi
+ORD5502,C1182,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-05-26,Debit Card,Delivered,Pune
+ORD5332,C1006,Wireless Earbuds,Electronics,4,1499,5996,2026-03-05,Credit Card,Delivered,Bengaluru
+ORD5841,C1195,Face Wash,Beauty,1,249,249,2026-04-04,Net Banking,Delivered,Bengaluru
+ORD5816,C1209,Novel Bestseller,Books,1,399,399,2026-02-27,UPI,Delivered,Hyderabad
+ORD5426,C1116,Notebook Pack,Books,2,199,398,2026-06-30,Credit Card,SHIPPED,Mumbai
+ORD5541,C1228,Novel Bestseller,Books,2,399,798,2026-03-16,Credit Card,Delivered,Bengaluru
+ORD5750,C1093,Denim Jeans,Clothing,1,1299,1299,2026-04-04,Debit Card,Delivered,Hyderabad
+ORD5762,C1063,Water Bottle,Home & Kitchen,1,349,349,2026-05-16,UPI,,Mumbai
+ORD5162,C1092,Moisturizer,Beauty,1,0,449,2026-04-27,UPI,Shipped,Bengaluru
+ORD5149,C1054,Smart Watch,Electronics,4,3499,13996,29-Jun-2026,UPI,DELIVERED,Jaipur
+ORD5226,C1053,Cotton T-Shirt,Clothing,2,499,998,2026-05-05,Credit Card,Delivered,Delhi
+ORD5685,C1284,Perfume,Beauty,1,1299,1467.0,2026-04-09,UPI,Delivered,Bengaluru
+ORD5094,C1198,Power Bank 10000mAh,Electronics,5,999,4995,2026-02-19,Cash on Delivery,Delivered,Delhi
+ORD5768,C1187,USB-C Cable,Electronics,1,299,299,2026-03-19,UPI,Delivered,Mumbai
+ORD5221,C1063,LED Lamp,Home & Kitchen,2,599,1198,2026-05-24,Credit Card,Pending,Ahmedabad
+ORD5597,C1199,Hair Oil,Beauty,1,299,299,2026-04-26,Credit Card,Delivered,Ahmedabad
+ORD5699,C1198,Bluetooth Speaker,Electronics,1,2299,2299,10-Apr-2026,Cash on Delivery,Cancelled,Hyderabad
+ORD5473,C1003,Power Bank 10000mAh,Electronics,1,999,999,14-Apr-2026,Credit Card,Pending,Hyderabad
+ORD5133,C1275,Python Basics,Books,1,599,599,27-Jun-2026,Credit Card,Delivered,Nagpur
+ORD5601,C1133,Data Science Handbook,Books,1,899,899,2026-03-09,UPI,shipped,Delhi
+ORD5908,C1222,Smart Watch,Electronics,5,3499,17495,08/05/2026,Cash on Delivery,Cancelled,Mumbai
+ORD5034,C1229,Notebook Pack,Books,2,199,398,05-Apr-2026,UPI,Shipped,Delhi
+ORD5217,C1275,Power Bank 10000mAh,Electronics,1,999,999,2026-03-25,UPI,Delivered,Ahmedabad
+ORD5072,C1063,Smart Watch,Electronics,1,3499,3499,02-Mar-2026,Cash on Delivery,Pending,Mumbai
+ORD5220,C1248,Mixer Grinder,Home & Kitchen,2,3199,6398,03-Mar-2026,Credit Card,Shipped,Pune
+ORD5213,C1063,Novel Bestseller,Books,4,399,1596,2026-03-28,,Delivered,
+ORD5894,C1294,Bluetooth Speaker,Electronics,1,2299,2299,04/04/2026,UPI,Delivered,Delhi
+ORD5394,C1031,Python Basics,Books,2,599,1198,2026-05-04,UPI,Cancelled,Bengaluru
+ORD5818,C1041,Moisturizer,Beauty,2,449,898,21-Feb-2026,UPI,Returned,Delhi
+ORD5367,C1179,Novel Bestseller,Books,3,399,1197,02-Apr-2026,Debit Card,cancelled,Mumbai
+ORD5012,C1136,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-02-17,Credit Card,Delivered,Ahmedabad
+ORD5882,C1110,Bedsheet Set,Home & Kitchen,1,1099,1099,29-Mar-2026,Net Banking,Delivered,Mumbai
+ORD5343,C1063,Novel Bestseller,Books,5,399,1995,2026-03-09,Debit Card,Delivered,Delhi
+ORD5198,C1179,Novel Bestseller,Books,1,399,399,12/05/2026,Debit Card,Returned,Bengaluru
+ORD5725,C1209,Notebook Pack,Books,2,199,398,09/06/2026,Credit Card,Delivered,Hyderabad
+ORD5696,C1195,Data Science Handbook,Books,1,899,899,2026-05-28,Cash on Delivery,DELIVERED,Pune
+ORD5234,C1080,Data Science Handbook,Books,,899,1798,24-Feb-2026,Cash on Delivery,Cancelled,Delhi
+ORD5695,C1182,Water Bottle,Home & Kitchen,2,349,698,2026-05-28,Debit Card,Delivered,Delhi
+ORD5420,C1277,Running Shoes,Clothing,1,0,2499,2026-02-11,Credit Card,Delivered,Bengaluru
+ORD5986,C1270,Power Bank 10000mAh,Electronics,2,999,1998,2026-05-14,Cash on Delivery,,Delhi
+ORD5910,C1145,Hoodie,Clothing,1,1199,1199,2026-04-28,Credit Card,Delivered,Bengaluru
+ORD5608,C1077,Perfume,Beauty,1,1299,1299,2026-03-30,Debit Card,Delivered,Mumbai
+ORD5818,C1041,Moisturizer,Beauty,2,449,898,21-Feb-2026,UPI,Returned,Delhi
+ORD5297,C1188,Novel Bestseller,Books,1,399,399,2026-06-06,Net Banking,Delivered,Pune
+ORD5063,C1294,Moisturizer,Beauty,4,449,2029.0,06/03/2026,UPI,Delivered,Chennai
+ORD5734,C1162,Wireless Earbuds,Electronics,1,1499,1499,2026-03-07,Credit Card,Delivered,Ahmedabad
+ORD5607,C1039,Smart Watch,Electronics,1,3499,3499,2026-03-07,Debit Card,Delivered,Pune
+ORD5013,C1082,Hoodie,Clothing,1,1199,1199,,Cash on Delivery,,Mumbai
+ORD5435,C1101,Python Basics,Books,3,599,1797,2026-05-03,Cash on Delivery,Delivered,Mumbai
+ORD5017,C1146,Notebook Pack,Book,3,199,597,2026-04-10,Debit Card,Delivered,Bengaluru
+ORD5764,C1085,Data Science Handbook,Books,4,899,3596,2026-02-28,UPI,Delivered,Nagpur
+ORD5933,C1013,Bedsheet Set,Home & Kitchen,-3,1099,2198,28/04/2026,UPI,Returned,Delhi
+ORD5758,C1257,Perfume,Clothes,5,1299,6495,2026-03-29,Cash on Delivery,Delivered,Mumbai
+ORD5779,C1237,Perfume,Beauty,1,1299,1527.0,2026-03-31,Debit Card,Delivered,Mumbai
+ORD5348,C1195,Water Bottle,Home & Kitchen,,349,349,2026-06-30,Credit Card,Shipped,Mumbai
+ORD5207,C1091,Moisturizer,Beauty,1,449,449,13/05/2026,Credit Card,Returned,Jaipur
+ORD5090,C1102,Novel Bestseller,Books,1,399,399,2026-05-03,UPI,Returned,Chennai
+ORD5307,C1102,Novel Bestseller,Books,2,399,798,2026-04-21,UPI,Returned,Mumbai
+ORD5341,C1157,Denim Jeans,Clothing,1,1299,1299,22-Mar-2026,UPI,Delivered,Delhi
+ORD5380,C1000,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-05-20,Credit Card,Delivered,
+ORD5344,C1116,Bluetooth Speaker,Electronics,4,2299,9666.0,2026-04-23,Debit Card,Delivered,Nagpur
+ORD5471,C1103,Water Bottle,Home & Kitchen,1,349,349,2026-05-02,Net Banking,Delivered,delhi 
+ORD5838,C1169,Power Bank 10000mAh,Electronics,1,999,999,24/04/2026,UPI,Delivered,Bengaluru
+ORD5980,C1040,Notebook Pack,Books,2,199,398,15-Mar-2026,Credit Card,Pending,Delhi
+ORD5551,C1057,Non-stick Pan,Home & Kitchen,5,799,3995,2026-04-28,Debit Card,cancelled,Jaipur
+ORD5598,C1155,Moisturizer,Beauty,1,449,449,2026-06-05,Credit Card,Delivered,Pune
+ORD5693,C1151,Cotton T-Shirt,Clothing,3,499,1497,13-Feb-2026,UPI,Pending,delhi 
+ORD5032,C1054,Cotton T-Shirt,Clothing,3,499,1497,2026-04-24,UPI,Delivered,Nagpur
+ORD5974,C1008,Data Science Handbook,Books,2,899,1798,18/04/2026,UPI,Delivered,Chennai
+ORD5657,C1170,Data Science Handbook,Books,1,899,899,01/05/2026,UPI,delivered,Kolkata
+ORD5670,C1240,Kurta,Clothing,2,,1798,2026-03-22,Debit Card,Delivered,Mumbai
+ORD5172,C1079,Face Wash,Beauty,2,249,498,02/03/2026,Net Banking,Delivered,Delhi
+ORD5884,C1287,Novel Bestseller,Books,3,399,1197,2026-02-18,Credit Card,Cancelled,Chennai
+ORD5885,C1292,USB-C Cable,Electronics,3,299,897,2026-06-06,UPI,Canceled,Hyderabad
+ORD5408,C1136,Non-stick Pan,Home & Kitchen,2,799,1598,26/03/2026,UPI,Cancelled,Bengaluru
+ORD5929,C1182,Face Wash,books,1,249,249,26/03/2026,UPI,Delivered,Mumbai
+ORD5938,C1107,Wireless Earbuds,Electronics,5,1499,7495,23-May-2026,UPI,Delivered,Nagpur
+ORD5200,C1136,Running Shoes,Clothing,2,2499,4998,2026-13-45,Credit Card,Delivered,Ahmedabad
+ORD5292,C1065,Data Science Handbook,Books,1,899,899,2026-02-11,Cash on Delivery,Delivered,Mumbai
+ORD5583,C1028,Notebook Pack,Books,1,199,199,2026-04-05,Credit Card,Delivered,Mumbai
+ORD5900,C1076,Hair Oil,Beauty,3,299,897,2026-04-03,Credit Card,Delivered,
+ORD5510,C1021,Water Bottle,Home & Kitchen,2,349,698,2026-04-08,Credit Card,Delivered,Delhi
+ORD5945,C1049,USB-C Cable,clothing,3,299,897,25/03/2026,UPI,Returned,PUNE
+ORD5878,C1093,Non-stick Pan,Home & Kitchen,1,799,799,10/04/2026,Net Banking,,  Mumbai
+ORD5915,C1061,USB-C Cable,Electronics,1,299,299,2026-04-02,Debit Card,Delivered,Delhi
+ORD5345,C1153,Data Science Handbook,Books,2,899,1798,05/03/2026,Debit Card,Returned,PUNE
+ORD5998,C1205,Mixer Grinder,Home & Kitchen,5,3199,15995,2026-03-12,Debit Card,Delivered,Mumbai
+ORD5489,C1063,Denim Jeans,Clothing,1,1299,1299,2026-06-30,Debit Card,Delivered,Pune
+ORD5951,C1133,Denim Jeans,Clothing,2,1299,2598,2026-03-11,Net Banking,Delivered,Delhi
+ORD5907,C1215,Perfume,Beauty,2,1299,2598,2026-06-06,Debit Card,Cancelled,Delhi
+ORD5133,C1275,Python Basics,Books,1,599,599,27-Jun-2026,Credit Card,Delivered,Nagpur
+ORD5060,C1054,Kurta,Clothing,1,899,899,03-Mar-2026,UPI,Delivered,Ahmedabad
+ORD5690,C1172,Non-stick Pan,Home & Kitchen,1,799,799,02/04/2026,UPI,Delivered,Delhi
+ORD5026,C1151,Novel Bestseller,Books,4,399,1596,2026-05-09,,Delivered,Chennai
+ORD5100,C1179,Face Wash,Beauty,2,249,498,2026-02-05,UPI,Delivered,Pune
+ORD5531,C1279,Perfume,Beauty,1,1299,1299,2026-04-07,Cash on Delivery,Cancelled,Chennai
+ORD5588,C1083,Hoodie,Clothing,1,1199,1199,30-Jun-2026,UPI,Delivered,
+ORD5664,C1103,Data Science Handbook,Books,1,899,899,12-Apr-2026,UPI,Delivered,  Mumbai
+ORD5776,C1277,Cotton T-Shirt,Clothing,1,499,499,19-May-2026,Debit Card,Delivered,Pune
+ORD5788,C1116,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-03-11,Cash on Delivery,Delivered,Delhi
+ORD5520,C1217,Novel Bestseller,Books,,399,399,2026-03-05,Cash on Delivery,Shipped,Mumbai
+ORD5363,C1188,Data Science Handbook,Books,,899,1798,2026-02-24,Net Banking,Delivered,Mumbai
+ORD5309,C1166,Non-stick Pan,electronics,1,799,1195.0,30-May-2026,Cash on Delivery,Cancelled,Pune
+ORD5795,C1151,Notebook Pack,Books,5,199,995,2026-06-17,UPI,Delivered,Hyderabad
+ORD5828,C1250,Python Basics,ELECTRONICS,2,599,1198,01-Mar-2026,UPI,Delivered,Mumbai
+ORD5604,C1233,Non-stick Pan,Home & Kitchen,2,799,1598,2026-04-09,Debit Card,Returned,Pune
+ORD5252,C1299,Hoodie,Clothing,1,1199,1199,2026-03-23,,Delivered,Delhi
+ORD5544,C1054,Face Wash,Beauty,1,249,249,,UPI,Returned,Delhi
+ORD5481,C1142,Bedsheet Set,Home & Kitchen,1,1099,1099,2026-02-01,UPI,Delivered,Mumbai
+ORD5441,C1235,Water Bottle,Home & Kitchen,1,349,349,2026-06-03,Credit Card,Delivered,Pune
+ORD5647,C1004,Hair Oil,Beauty,2,299,598,21-May-2026,Credit Card,Delivered,Kolkata
+ORD5476,C1054,Moisturizer,Beauty,1,449,449,2026-04-08,Cash on Delivery,Shipped,Delhi
+ORD5022,C1079,Moisturizer,Beauty,1,449,939.0,2026-06-30,UPI,Delivered,Bengaluru
+ORD5062,C1182,Running Shoes,Clothing,3,2499,7497,2026-04-17,UPI,Returned,Kolkata
+ORD5148,C1120,Moisturizer,Beauty,1,449,449,2026-04-06,UPI,Shipped,
+ORD5483,C1211,USB-C Cable,Electronics,1,299,299,2026-02-28,UPI,Delivered,Bengaluru
+ORD5727,C1203,Perfume,Beauty,3,1299,3897,20-May-2026,,Cancelled,Mumbai
+ORD5936,C1030,Perfume,Beauty,4,1299,5196,2026-05-11,UPI,Cancelled,Ahmedabad
+ORD5786,C1105,LED Lamp,Home & Kitchen,1,599,599,2026-04-29,UPI,Delivered,Bengaluru
+ORD5257,C1153,Hoodie,Clothing,2,1199,2398,2026-04-04,Cash on Delivery,Delivered,Pune
+ORD5052,C1099,Running Shoes,Clothing,2,2499,4998,2026-03-16,UPI,Delivered,Pune
+ORD5242,C1275,Face Wash,Beauty,1,249,249,,Credit Card,Cancelled,Pune
+ORD5173,C1116,Kurta,Clothing,1,899,899,03/04/2026,Cash on Delivery,Delivered,delhi 
+ORD5035,C1249,Kurta,Clothing,3,899,2697,08-May-2026,Credit Card,Delivered,Ahmedabad
+ORD5178,C1076,Denim Jeans,Clothing,3,1299,3897,03-Apr-2026,UPI,Delivered,Mumbai
+ORD5679,C1239,Mixer Grinder,Home & Kitchen,4,3199,12796,2026-04-30,Net Banking,,Bengaluru
+ORD5738,C1054,Cotton T-Shirt,Clothing,2,499,998,2026-03-30,UPI,Delivered,Bengaluru
+ORD5120,C1118,Running Shoes,Clothing,3,2499,7497,2026-02-17,UPI,Delivered,Pune
+ORD5275,C1229,Face Wash,Beauty,1,249,249,11/04/2026,,Delivered,Nagpur
+ORD5044,C1235,Hair Oil,Beauty,3,299,897,13/03/2026,UPI,Returned,Bengaluru
+ORD5300,C1155,Cotton T-Shirt,Clothing,2,499,998,2026-04-13,Debit Card,Delivered,
+ORD5836,C1148,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-06-14,UPI,Delivered,Mumbai
+ORD5076,C1176,Moisturizer,Beauty,2,449,898,2026-05-23,Net Banking,Delivered,Mumbai
+ORD5720,C1054,Bluetooth Speaker,Electronics,4,2299,9196,2026-03-16,Net Banking,Returned,Bengaluru
+ORD5368,C1228,Denim Jeans,Clothing,1,1299,1299,2026-03-29,UPI,Returned,Delhi
+ORD5906,C1132,Mixer Grinder,Home & Kitchen,1,3199,3199,30/06/2026,Debit Card,Delivered,Mumbai
+ORD5212,C1022,Wireless Earbuds,Electronics,2,1499,2998,2026-05-13,Cash on Delivery,Delivered,Nagpur
+ORD5267,C1295,Notebook Pack,Books,1,199,199,2026-05-27,UPI,Delivered,Mumbai
+ORD5311,C1162,Non-stick Pan,Clothes,1,799,799,14-Jun-2026,UPI,Shipped,Mumbai
+ORD5728,C1195,Notebook Pack,clothing,2,199,398,20/04/2026,,Returned,Bengaluru
+ORD5444,C1063,Mixer Grinder,Home & Kitchen,1,3199,3199,2026-04-11,Net Banking,Delivered,Bengaluru
+ORD5503,C1032,Novel Bestseller,Books,2,399,798,2026-06-10,Debit Card,Delivered,Hyderabad
+ORD5495,C1075,Novel Bestseller,Books,1,399,399,15/03/2026,UPI,Shipped,Mumbai
+ORD5033,C1141,Novel Bestseller,Books,1,399,399,22/03/2026,UPI,Delivered,Mumbai
+ORD5009,C1279,Perfume,Beauty,1,1299,1299,2026-04-06,Credit Card,Delivered,Pune
+ORD5688,C1250,Non-stick Pan,Home & Kitchen,2,799,1598,2026-06-30,,Returned,Pune
+ORD5160,C1078,Cotton T-Shirt,Clothing,2,499,998,02/02/2026,,Delivered,Mumbai
+ORD5285,C1254,Face Wash,Beauty,1,249,249,2026-04-25,Debit Card,Canceled,Mumbai
+ORD5295,C1116,Hair Oil,Beauty,5,299,1495,2026-03-10,UPI,,Delhi
+ORD5616,C1294,Hair Oil,Beauty,1,299,299,25-Feb-2026,UPI,Returned,Kolkata
+ORD5824,C1091,Power Bank 10000mAh,Electronics,2,999,1998,2026-03-21,Net Banking,Delivered,Nagpur
+ORD5625,C1244,Hoodie,Clothing,2,1199,2398,2026-04-26,Cash on Delivery,Delivered,Bengaluru
+ORD5277,C1174,LED Lamp,Home & Kitchen,1,599,599,2026-06-30,Cash on Delivery,Delivered,Hyderabad
+ORD5939,C1007,Novel Bestseller,Books,3,399,1197,2026-03-17,UPI,Delivered,Mumbai
+ORD5603,C1136,Cotton T-Shirt,Clothing,1,499,499,2026-03-14,Debit Card,Cancelled,Bangalore
+ORD5484,C1096,Kurta,Clothing,4,899,3596,30/06/2026,UPI,Delivered,delhi 
+ORD5496,C1155,Denim Jeans,Clothing,2,1299,2598,2026-03-14,Credit Card,Delivered,Chennai
+ORD5182,C1222,Smart Watch,Electronics,1,3499,3499,2026-04-13,Cash on Delivery,Delivered,Pune
+ORD5827,C1151,LED Lamp,Home & Kitchen,4,0,2396,2026-02-13,UPI,Shipped,Chennai
+ORD5989,C1215,Hoodie,Clothing,1,1199,1199,2026-04-08,UPI,Delivered,Jaipur
+ORD5684,C1014,Hair Oil,Beauty,1,299,299,21/05/2026,Cash on Delivery,Delivered,Mumbai
+ORD5744,C1253,Moisturizer,Beauty,2,449,898,2026-03-20,UPI,Delivered,Nagpur
+ORD5242,C1275,Face Wash,Beauty,1,249,249,,Credit Card,Cancelled,Pune
+ORD5036,C1153,Running Shoes,Clothing,3,2499,7497,2026-02-27,UPI,Delivered,Ahmedabad
+ORD5156,C1012,Python Basics,Books,2,599,1198,2026-06-26,Net Banking,Delivered,Kolkata
+ORD5002,C1101,Denim Jeans,Clothing,4,1299,5196,2026-05-10,Credit Card,shipped,Bengaluru
+ORD5754,C1269,Data Science Handbook,Books,1,899,899,2026-02-21,Credit Card,,Bengaluru
+ORD5508,C1007,Hair Oil,Beauty,3,299,897,06/04/2026,UPI,Delivered,Mumbai
+ORD5497,C1292,Python Basics,Clothes,5,599,2995,2026-04-03,Debit Card,Delivered,Mumbai
+ORD5308,C1151,Python Basics,Books,1,599,599,2026-04-21,Credit Card,Delivered,Mumbai
+ORD5289,C1012,Notebook Pack,Books,3,199,597,,,Shipped,Kolkata
+ORD5560,C1136,Novel Bestseller,books,3,399,1197,23-Feb-2026,Credit Card,Delivered,Bengaluru
+ORD5414,C1071,LED Lamp,Home & Kitchen,2,599,1198,29/03/2026,UPI,Delivered,Pune
+ORD5421,C1197,Mixer Grinder,Home & Kitchen,2,3199,6398,16-May-2026,Debit Card,Cancelled,Mumbai
+ORD5141,C1127,Running Shoes,Clothing,1,2499,2499,2026-03-04,Cash on Delivery,Delivered,Jaipur
+ORD5223,C1029,Face Wash,Beauty,2,249,498,2026-02-04,Debit Card,Delivered,Pune
+ORD5864,C1007,USB-C Cable,Electronics,2,299,598,2026-03-12,Credit Card,Delivered,Nagpur
+ORD5183,C1169,Moisturizer,ELECTRONICS,1,449,449,15/04/2026,UPI,Delivered,bengaluru
+ORD5843,C1211,Bedsheet Set,Home & Kitchen,1,1099,1099,,Cash on Delivery,Returned,Delhi
+ORD5975,C1296,Perfume,Beauty,1,1299,1299,19-Mar-2026,Debit Card,Shipped,Ahmedabad
+ORD5955,C1177,Non-stick Pan,Home & Kitchen,3,799,2397,2026-05-22,Credit Card,delivered,Nagpur
+ORD5672,C1190,Mixer Grinder,Home & Kitchen,5,3199,15995,03-Apr-2026,Debit Card,Delivered,Hyderabad
+ORD5848,C1294,Bedsheet Set,Home & Kitchen,2,1099,2198,2026-06-09,UPI,Delivered,Delhi
+ORD5511,C1071,Hoodie,Clothing,3,1199,3597,09/04/2026,UPI,Delivered,Delhi
+ORD5912,C1126,Data Science Handbook,Books,2,899,1798,2026-02-17,UPI,Delivered,Mumbai
+ORD5731,C1247,Moisturizer,Beauty,1,449,449,2026-03-28,Debit Card,Delivered,Mumbai
+ORD5611,C1223,Wireless Earbuds,Electronics,4,1499,5996,2026-03-10,Debit Card,Delivered,Ahmedabad
+ORD5892,C1183,Face Wash,Beauty,1,249,249,2026-06-30,UPI,returned,Kolkata
+ORD5747,C1173,Water Bottle,Home & Kitchen,2,349,698,2026-02-23,,shipped,Chennai
+ORD5979,C1133,Data Science Handbook,Books,1,899,899,22/03/2026,Credit Card,Delivered,Mumbai
+ORD5117,C1121,Novel Bestseller,Books,1,399,399,2026-03-21,Cash on Delivery,Pending,  Mumbai
+ORD5853,C1175,Wireless Earbuds,Electronics,2,1499,2998,2026-03-16,UPI,Delivered,Nagpur
+ORD5001,C1100,Wireless Earbuds,Electronics,1,1499,1499,2026-02-19,UPI,Delivered,Bengaluru
+ORD5113,C1191,Bluetooth Speaker,Electronics,1,2299,2299,2026-04-03,,Delivered,Mumbai
+ORD5992,C1155,Denim Jeans,Clothing,5,1299,6495,2026-03-27,UPI,Delivered,Delhi
+ORD5686,C1299,Wireless Earbuds,Electronics,,1499,1499,2026-04-26,UPI,delivered,Pune
+ORD5765,C1183,Data Science Handbook,Home and Kitchen,-1,899,899,2026-03-17,UPI,Delivered,Nagpur
+ORD5165,C1112,Face Wash,Book,1,249,249,2026-05-08,UPI,Delivered,Hyderabad
+ORD5967,C1299,Hair Oil,Beauty,,299,598,25-Mar-2026,Net Banking,Delivered,Delhi
+ORD5916,C1020,Notebook Pack,Books,2,199,398,2026-02-28,Debit Card,Returned,Pune
+ORD5184,C1152,Notebook Pack,Books,1,199,199,07-May-2026,UPI,Delivered,Jaipur
+ORD5677,C1101,Hoodie,Clothing,3,1199,3739.0,2026-04-26,UPI,Delivered,Hyderabad
+ORD5318,C1188,Power Bank 10000mAh,Electronics,4,999,3996,2026-06-30,Net Banking,Delivered,Mumbai
+ORD5372,C1078,Power Bank 10000mAh,books,2,999,1998,10-Mar-2026,UPI,Delivered,Pune
+ORD5274,C1177,Moisturizer,Beauty,1,,449,2026-05-06,UPI,Delivered,Chennai
+ORD5704,C1183,Face Wash,Beauty,2,249,498,14/05/2026,UPI,Delivered,
+ORD5000,C1187,Running Shoes,Clothing,3,2499,7497,2026-01-27,UPI,Delivered,Delhi
+ORD5566,C1139,LED Lamp,Home & Kitchen,1,599,599,,UPI,Delivered,Hyderabad
+ORD5887,C1218,Smart Watch,Electronics,2,3499,6998,2026-03-06,UPI,Returned,Kolkata
+ORD5540,C1136,Cotton T-Shirt,Clothing,2,499,998,2026-03-28,Cash on Delivery,Delivered,Pune
+ORD5500,C1216,Wireless Earbuds,Electronics,1,1499,1499,03/03/2026,UPI,Delivered,Ahmedabad
+ORD5718,C1035,Mixer Grinder,Home & Kitchen,3,3199,9597,30-Jun-2026,Cash on Delivery,Delivered,Nagpur
+ORD5383,C1275,Running Shoes,Clothing,1,2499,2499,2026-05-08,Net Banking,Delivered,Bengaluru
+ORD5405,C1205,Denim Jeans,Clothing,2,1299,2598,2026-06-05,Debit Card,Delivered,Mumbai
+ORD5561,C1006,Power Bank 10000mAh,Electronics,1,999,999,30/06/2026,Net Banking,Cancelled,Delhi
+ORD5862,C1133,USB-C Cable,Electronics,3,299,897,2026-04-21,Cash on Delivery,Shipped,Pune
+ORD5020,C1186,Face Wash,Beauty,5,249,1245,18/03/2026,Credit Card,Delivered,Ahmedabad
+ORD5805,C1256,Bluetooth Speaker,Electronics,1,2299,2299,2026-05-19,UPI,Shipped,Delhi
+ORD5176,C1129,Perfume,Beauty,2,1299,2598,2026-03-15,Credit Card,Delivered,Mumbai
+ORD5335,C1077,Non-stick Pan,Home & Kitchen,-1,799,1598,2026-04-02,UPI,Cancelled,Nagpur
+ORD5379,C1195,Face Wash,Beauty,,249,249,02-Mar-2026,Debit Card,Delivered,Jaipur
+ORD5545,C1063,Perfume,clothing,1,1299,1299,2026-04-10,Debit Card,Delivered,Mumbai
+ORD5171,C1237,Python Basics,Books,2,599,1198,2026-03-15,UPI,Cancelled,Ahmedabad
+ORD5519,C1254,Moisturizer,Beauty,1,449,449,2026-03-31,Debit Card,Delivered,Mumbai
+ORD5830,C1203,Non-stick Pan,Home & Kitchen,1,799,799,2026-03-05,Credit Card,Shipped,Bengaluru
+ORD5507,C1003,Notebook Pack,Books,1,199,199,05-Apr-2026,Credit Card,Delivered,Kolkata
+ORD5152,C1030,Novel Bestseller,Books,3,399,1197,2026-06-16,UPI,Delivered,Ahmedabad
+ORD5618,C1007,Denim Jeans,Clothing,1,1299,1299,2026-05-24,Debit Card,Deliverd,Nagpur
+ORD5413,C1028,Data Science Handbook,Books,1,899,899,2026-04-20,Cash on Delivery,Delivered,Ahmedabad
+ORD5609,C1085,LED Lamp,Home & Kitchen,4,0,2396,29-Mar-2026,UPI,Delivered,Kolkata
+ORD5622,C1106,Hair Oil,Beauty,1,299,299,2026-03-26,Debit Card,Delivered,Bengaluru
+ORD5872,C1235,Python Basics,Books,1,599,599,2026-03-27,Net Banking,Shipped,Delhi
+ORD5581,C1070,Denim Jeans,ELECTRONICS,3,1299,3897,N/A,Debit Card,Delivered,Chennai
+ORD5858,C1156,Notebook Pack,Books,2,199,398,2026-04-10,UPI,Delivered,Pune
+ORD5947,C1136,Hair Oil,Beauty,2,299,598,22-Mar-2026,Credit Card,Delivered,Mumbai
+ORD5641,C1161,Non-stick Pan,Home & Kitchen,1,799,799,23/03/2026,UPI,Delivered,Ahmedabad
+ORD5316,C1255,USB-C Cable,Electronics,1,299,299,2026-04-13,UPI,Canceled,Nagpur
+ORD5959,C1285,Hoodie,Clothing,3,,3597,2026-04-15,UPI,,Bengaluru
+ORD5258,C1235,Running Shoes,Clothing,5,2499,12495,31/03/2026,UPI,,Bengaluru
+ORD5834,C1076,Hair Oil,Clothes,1,299,299,31/02/2026,UPI,Delivered,
+ORD5662,C1076,Notebook Pack,Books,2,199,398,2026-03-08,UPI,Shipped,Bengaluru
+ORD5474,C1007,LED Lamp,Home & Kitchen,2,599,1198,2026-02-20,Net Banking,Delivered,Ahmedabad
+ORD5337,C1238,Cotton T-Shirt,Clothing,1,499,499,10/04/2026,UPI,Shipped,Hyderabad
+ORD5538,C1054,Novel Bestseller,Books,1,399,399,2026-05-24,Credit Card,Delivered,Mumbai
+ORD5504,C1232,LED Lamp,Home & Kitchen,2,599,1198,2026-06-30,Credit Card,Delivered,Mumbai
+ORD5398,C1182,Cotton T-Shirt,Clothing,4,499,1996,24-Mar-2026,UPI,Delivered,Hyderabad
+ORD5423,C1164,Novel Bestseller,Books,1,399,792.0,2026-05-29,UPI,Shipped,Bengaluru
+ORD5605,C1070,Bluetooth Speaker,Electronics,1,2299,2299,24/04/2026,Debit Card,Delivered,Bengaluru
+ORD5940,C1264,Cotton T-Shirt,Clothing,1,499,499,20/02/2026,UPI,Delivered,Jaipur
+ORD5660,C1116,Bedsheet Set,Home & Kitchen,,1099,5495,2026-03-19,UPI,Cancelled,Hyderabad
+ORD5480,C1153,Running Shoes,Clothing,3,2499,7497,07-Apr-2026,Credit Card,Delivered,Nagpur
+ORD5422,C1179,Moisturizer,Beauty,2,,898,11-Apr-2026,UPI,Delivered,Hyderabad
+ORD5119,C1176,Non-stick Pan,Home & Kitchen,2,799,1598,27/03/2026,Credit Card,Cancelled,Mumbai
+ORD5917,C1050,Face Wash,Beauty,1,249,249,2026-06-30,Debit Card,Delivered,Mumbai
+ORD5006,C1165,Hair Oil,Beauty,1,299,299,2026-04-26,Credit Card,,Hyderabad
+ORD5875,C1222,Hoodie,Clothing,1,1199,1199,2026-05-10,Cash on Delivery,Delivered,Jaipur
+ORD5659,C1166,Novel Bestseller,Books,3,399,1197,2026-04-09,Debit Card,Cancelled,Mumbai
+ORD5472,C1113,Running Shoes,Clothing,1,2499,2499,10-Feb-2026,UPI,shipped,Mumbai
+ORD5789,C1040,Denim Jeans,Clothing,4,1299,5196,2026-04-20,Credit Card,Delivered,  Mumbai
+ORD5256,C1112,Data Science Handbook,Books,2,899,1798,2026-05-17,UPI,Delivered,Mumbai
+ORD5968,C1019,Water Bottle,Home & Kitchen,4,349,1396,2026-02-26,,Cancelled,Hyderabad
+ORD5952,C1235,Kurta,Clothing,2,899,1798,2026-04-20,UPI,Cancelled,Mumbai

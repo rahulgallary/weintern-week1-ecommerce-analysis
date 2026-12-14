@@ -1,0 +1,1008 @@
+Order ID,Customer ID,Product Name,Category,Quantity,Unit Price,Total Amount,Order Date,Payment Mode,Delivery Status,City,Is_Date_Valid
+ORD5558,C1229,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-05-18,UPI,Shipped,Mumbai,True
+ORD5057,C1130,Kurta,Clothing,1,899.0,899.0,2026-05-08,UPI,Delivered,Mumbai,True
+ORD5840,C1063,Hoodie,Clothing,1,1199.0,1199.0,2026-04-20,UPI,Shipped,Mumbai,True
+ORD5458,C1235,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-03-05,Credit Card,Delivered,Bengaluru,True
+ORD5796,C1209,Python Basics,Books,2,599.0,1198.0,2026-06-30,UPI,Delivered,Bengaluru,True
+ORD5556,C1136,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-25,UPI,Delivered,Delhi,True
+ORD5632,C1146,Running Shoes,Clothing,1,2499.0,2499.0,2026-06-08,Net Banking,Delivered,Nagpur,True
+ORD5787,C1007,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-04-22,Cash on Delivery,Cancelled,Mumbai,True
+ORD5963,C1189,Kurta,Clothing,2,899.0,1798.0,2026-03-26,Net Banking,Delivered,Mumbai,True
+ORD5832,C1240,Power Bank 10000mAh,Electronics,3,999.0,2997.0,2026-03-06,Debit Card,Delivered,Mumbai,True
+ORD5794,C1048,Bedsheet Set,Home & Kitchen,4,1099.0,4396.0,2026-04-28,Cash on Delivery,Delivered,Bengaluru,True
+ORD5330,C1231,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-03-27,Net Banking,Delivered,Nagpur,True
+ORD5563,C1231,Bluetooth Speaker,Electronics,2,2299.0,4598.0,2026-04-13,Debit Card,Delivered,Nagpur,True
+ORD5145,C1094,Novel Bestseller,Books,1,399.0,399.0,2026-05-27,UPI,Delivered,Pune,True
+ORD5916,C1020,Notebook Pack,Books,2,199.0,398.0,2026-02-28,Debit Card,Returned,Pune,True
+ORD5740,C1245,Running Shoes,Clothing,1,2499.0,2499.0,2026-04-07,UPI,Delivered,Bengaluru,True
+ORD5949,C1268,Data Science Handbook,Books,1,899.0,899.0,2026-06-09,Net Banking,Delivered,Nagpur,True
+ORD5180,C1249,Hair Oil,Beauty,3,299.0,897.0,2026-06-11,Cash on Delivery,Delivered,Nagpur,True
+ORD5702,C1136,Hoodie,Clothing,4,1199.0,4796.0,2026-05-05,Credit Card,Delivered,Kolkata,True
+ORD5671,C1234,Smart Watch,Electronics,4,3499.0,13996.0,2026-05-23,Cash on Delivery,Returned,Pune,True
+ORD5227,C1190,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-06-30,UPI,Delivered,Nagpur,True
+ORD5004,C1214,LED Lamp,Home & Kitchen,1,599.0,599.0,Unknown,UPI,Delivered,Mumbai,False
+ORD5147,C1264,Novel Bestseller,Books,3,399.0,1197.0,2026-05-08,Net Banking,Delivered,Bengaluru,True
+ORD5960,C1013,Kurta,Clothing,2,899.0,1798.0,2026-03-21,UPI,Delivered,Kolkata,True
+ORD5873,C1099,Novel Bestseller,Books,2,399.0,798.0,2026-04-11,UPI,Delivered,Unknown,True
+ORD5357,C1070,Perfume,Beauty,1,1299.0,1299.0,2026-06-04,Debit Card,Unknown,Mumbai,True
+ORD5194,C1168,USB-C Cable,Electronics,1,299.0,299.0,2026-04-17,Cash on Delivery,Delivered,Kolkata,True
+ORD5921,C1179,USB-C Cable,Electronics,2,299.0,598.0,2026-04-15,Credit Card,Delivered,Unknown,True
+ORD5606,C1118,Hair Oil,Beauty,2,299.0,598.0,2026-03-07,UPI,Delivered,Bengaluru,True
+ORD5649,C1060,Data Science Handbook,Books,3,899.0,2697.0,2026-05-01,UPI,Delivered,Delhi,True
+ORD5058,C1101,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-04-04,Credit Card,Delivered,Chennai,True
+ORD5661,C1136,Smart Watch,Electronics,1,3499.0,3499.0,2026-02-10,Cash on Delivery,Delivered,Bengaluru,True
+ORD5190,C1070,Perfume,Beauty,1,1299.0,1299.0,2026-05-01,UPI,Delivered,Jaipur,True
+ORD5065,C1209,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-21,Debit Card,Delivered,Pune,True
+ORD5099,C1082,Notebook Pack,Books,1,199.0,199.0,2026-04-01,Debit Card,Delivered,Ahmedabad,True
+ORD5645,C1183,Moisturizer,Beauty,1,449.0,449.0,2026-03-06,Cash on Delivery,Shipped,Nagpur,True
+ORD5083,C1232,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-30,UPI,Delivered,Ahmedabad,True
+ORD5721,C1235,Face Wash,Beauty,1,249.0,249.0,2026-02-26,Cash on Delivery,Returned,Bengaluru,True
+ORD5429,C1136,Novel Bestseller,Books,1,399.0,399.0,2026-02-25,Net Banking,Returned,Mumbai,True
+ORD5293,C1112,USB-C Cable,Electronics,1,299.0,299.0,2026-03-26,Debit Card,Delivered,Ahmedabad,True
+ORD5502,C1182,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-05-26,Debit Card,Delivered,Pune,True
+ORD5073,C1151,Data Science Handbook,Books,2,899.0,1798.0,2026-04-14,Debit Card,Delivered,Hyderabad,True
+ORD5121,C1063,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-12,Cash on Delivery,Delivered,Bengaluru,True
+ORD5128,C1170,Water Bottle,Home & Kitchen,5,349.0,1745.0,2026-04-16,UPI,Delivered,Mumbai,True
+ORD5730,C1211,Hoodie,Clothing,2,1199.0,2398.0,2026-03-30,Credit Card,Delivered,Pune,True
+ORD5710,C1223,Python Basics,Books,4,599.0,2396.0,2026-05-23,Credit Card,Delivered,Delhi,True
+ORD5243,C1136,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-05-12,Cash on Delivery,Shipped,Chennai,True
+ORD5742,C1235,Python Basics,Books,3,599.0,1797.0,2026-03-29,Credit Card,Delivered,Bengaluru,True
+ORD5454,C1294,Kurta,Clothing,2,899.0,1798.0,2026-06-25,UPI,Delivered,Chennai,True
+ORD5461,C1104,Data Science Handbook,Books,4,899.0,3596.0,2026-02-27,Debit Card,Delivered,Mumbai,True
+ORD5358,C1224,Hoodie,Clothing,2,1199.0,2398.0,2026-06-30,UPI,Delivered,Hyderabad,True
+ORD5478,C1091,Power Bank 10000mAh,Electronics,3,999.0,2997.0,2026-04-10,Credit Card,Returned,Bengaluru,True
+ORD5985,C1220,Face Wash,Beauty,1,249.0,249.0,2026-04-26,Credit Card,Delivered,Mumbai,True
+ORD5821,C1136,Hair Oil,Beauty,3,299.0,897.0,2026-04-20,UPI,Delivered,Bengaluru,True
+ORD5390,C1139,Running Shoes,Clothing,5,2499.0,12495.0,2026-05-24,UPI,Delivered,Mumbai,True
+ORD5264,C1136,Python Basics,Books,2,599.0,1198.0,2026-03-05,Credit Card,Cancelled,Pune,True
+ORD5157,C1233,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-05-06,Credit Card,Delivered,Bengaluru,True
+ORD5829,C1255,Notebook Pack,Books,1,199.0,199.0,2026-02-23,UPI,Delivered,Delhi,True
+ORD5193,C1030,Novel Bestseller,Books,1,399.0,399.0,2026-05-11,UPI,Returned,Bengaluru,True
+ORD5904,C1299,Face Wash,Beauty,5,249.0,1245.0,2026-06-30,UPI,Returned,Chennai,True
+ORD5546,C1066,Notebook Pack,Books,2,199.0,398.0,2026-02-20,UPI,Delivered,Kolkata,True
+ORD5856,C1270,Running Shoes,Clothing,1,2499.0,2499.0,2026-05-20,Debit Card,Delivered,Bengaluru,True
+ORD5324,C1260,Python Basics,Books,2,599.0,1198.0,2026-02-26,Cash on Delivery,Returned,Bengaluru,True
+ORD5249,C1076,Notebook Pack,Books,1,199.0,199.0,2026-04-27,Net Banking,Delivered,Unknown,True
+ORD5232,C1136,USB-C Cable,Electronics,1,299.0,299.0,2026-02-26,UPI,Delivered,Ahmedabad,True
+ORD5958,C1120,Moisturizer,Beauty,1,449.0,449.0,2026-02-11,UPI,Delivered,Jaipur,True
+ORD5865,C1182,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-06-30,UPI,Cancelled,Jaipur,True
+ORD5893,C1065,Face Wash,Beauty,2,249.0,498.0,2026-03-20,Net Banking,Returned,Jaipur,True
+ORD5612,C1258,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-05-01,Credit Card,Delivered,Mumbai,True
+ORD5678,C1106,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-10,UPI,Pending,Hyderabad,True
+ORD5791,C1173,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-30,UPI,Delivered,Nagpur,True
+ORD5499,C1128,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-05-19,Debit Card,Delivered,Bengaluru,True
+ORD5741,C1042,Data Science Handbook,Books,3,899.0,2697.0,2026-04-05,Cash on Delivery,Delivered,Pune,True
+ORD5867,C1063,Face Wash,Beauty,1,249.0,249.0,2026-03-18,Credit Card,Shipped,Unknown,True
+ORD5687,C1054,USB-C Cable,Electronics,4,299.0,1196.0,2026-03-26,Credit Card,Delivered,Hyderabad,True
+ORD5448,C1007,Non-stick Pan,Home & Kitchen,5,799.0,3995.0,2026-06-28,Debit Card,Delivered,Delhi,True
+ORD5640,C1136,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-05-20,Cash on Delivery,Pending,Nagpur,True
+ORD5360,C1096,Denim Jeans,Clothing,2,1299.0,2598.0,2026-02-05,UPI,Delivered,Kolkata,True
+ORD5918,C1091,Face Wash,Beauty,1,249.0,249.0,2026-05-06,UPI,Shipped,Pune,True
+ORD5637,C1180,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-03-24,Unknown,Delivered,Ahmedabad,True
+ORD5681,C1239,Python Basics,Books,1,599.0,599.0,2026-04-11,Debit Card,Returned,Mumbai,True
+ORD5087,C1287,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-16,Credit Card,Delivered,Ahmedabad,True
+ORD5123,C1063,Running Shoes,Clothing,2,2499.0,4998.0,2026-06-29,Credit Card,Delivered,Mumbai,True
+ORD5610,C1199,Smart Watch,Electronics,2,3499.0,6998.0,2026-04-13,UPI,Cancelled,Delhi,True
+ORD5465,C1200,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-23,Cash on Delivery,Delivered,Hyderabad,True
+ORD5617,C1054,Running Shoes,Clothing,1,2499.0,2499.0,2026-06-12,Credit Card,Delivered,Mumbai,True
+ORD5081,C1158,Data Science Handbook,Books,1,899.0,899.0,2026-04-25,UPI,Pending,Chennai,True
+ORD5644,C1129,Bluetooth Speaker,Electronics,5,2299.0,11495.0,2026-03-03,Debit Card,Delivered,Pune,True
+ORD5623,C1232,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-01,Debit Card,Shipped,Bengaluru,True
+ORD5888,C1153,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-03-27,Cash on Delivery,Shipped,Chennai,True
+ORD5085,C1102,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-06-10,Credit Card,Delivered,Mumbai,True
+ORD5716,C1153,Kurta,Clothing,1,899.0,899.0,2026-02-28,Unknown,Cancelled,Chennai,True
+ORD5863,C1185,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-04-13,UPI,Delivered,Mumbai,True
+ORD5790,C1136,USB-C Cable,Electronics,1,299.0,299.0,2026-04-19,Cash on Delivery,Delivered,Chennai,True
+ORD5468,C1199,Hair Oil,Beauty,1,299.0,299.0,2026-03-19,Debit Card,Shipped,Bengaluru,True
+ORD5301,C1023,Perfume,Beauty,4,1299.0,5196.0,2026-04-04,UPI,Delivered,Nagpur,True
+ORD5573,C1136,Perfume,Beauty,1,1299.0,1299.0,2026-04-07,UPI,Delivered,Mumbai,True
+ORD5506,C1136,Non-stick Pan,Home & Kitchen,5,799.0,3995.0,2026-03-25,Unknown,Delivered,Hyderabad,True
+ORD5633,C1168,Running Shoes,Clothing,1,2499.0,2499.0,2026-05-11,Credit Card,Delivered,Nagpur,True
+ORD5466,C1155,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-03-24,UPI,Delivered,Ahmedabad,True
+ORD5496,C1155,Denim Jeans,Clothing,2,1299.0,2598.0,2026-03-14,Credit Card,Delivered,Chennai,True
+ORD5785,C1094,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-01-27,Credit Card,Delivered,Delhi,True
+ORD5290,C1143,Hair Oil,Beauty,2,299.0,598.0,2026-05-18,UPI,Delivered,Ahmedabad,True
+ORD5028,C1242,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-02-11,Cash on Delivery,Delivered,Mumbai,True
+ORD5518,C1021,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-03-15,Net Banking,Delivered,Mumbai,True
+ORD5027,C1014,Denim Jeans,Clothing,1,1299.0,1299.0,2026-05-14,UPI,Delivered,Pune,True
+ORD5048,C1166,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-03-30,Net Banking,Cancelled,Bengaluru,True
+ORD5629,C1132,Notebook Pack,Books,1,199.0,199.0,2026-06-30,Credit Card,Cancelled,Mumbai,True
+ORD5942,C1230,USB-C Cable,Electronics,2,299.0,598.0,2026-03-08,Debit Card,Shipped,Bengaluru,True
+ORD5238,C1280,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-29,Debit Card,Delivered,Hyderabad,True
+ORD5689,C1040,Python Basics,Books,1,599.0,599.0,2026-03-19,Debit Card,Delivered,Kolkata,True
+ORD5030,C1153,Moisturizer,Beauty,2,449.0,898.0,2026-04-09,UPI,Shipped,Mumbai,True
+ORD5246,C1077,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-02,Cash on Delivery,Returned,Pune,True
+ORD5477,C1155,Face Wash,Beauty,2,249.0,498.0,2026-03-15,Cash on Delivery,Delivered,Delhi,True
+ORD5381,C1214,Notebook Pack,Books,1,199.0,199.0,2026-04-23,Cash on Delivery,Unknown,Mumbai,True
+ORD5859,C1146,Face Wash,Beauty,2,249.0,498.0,Unknown,Credit Card,Delivered,Hyderabad,False
+ORD5528,C1022,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-05-22,Credit Card,Delivered,Delhi,True
+ORD5826,C1060,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-03-08,UPI,Shipped,Delhi,True
+ORD5061,C1182,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-05-21,UPI,Delivered,Bengaluru,True
+ORD5469,C1066,Face Wash,Beauty,2,249.0,498.0,2026-02-26,UPI,Pending,Delhi,True
+ORD5833,C1251,Moisturizer,Beauty,1,449.0,449.0,2026-04-11,Credit Card,Delivered,Mumbai,True
+ORD5197,C1202,Perfume,Beauty,3,1299.0,3897.0,2026-03-24,Net Banking,Delivered,Pune,True
+ORD5247,C1054,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-15,UPI,Delivered,Bengaluru,True
+ORD5905,C1132,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-04-04,UPI,Delivered,Bengaluru,True
+ORD5415,C1063,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-02-02,UPI,Delivered,Pune,True
+ORD5189,C1074,Notebook Pack,Books,4,199.0,796.0,2026-03-22,Cash on Delivery,Delivered,Hyderabad,True
+ORD5051,C1270,Perfume,Beauty,4,1299.0,5196.0,2026-02-14,Credit Card,Delivered,Hyderabad,True
+ORD5798,Guest_Unknown,Python Basics,Books,1,599.0,599.0,2026-06-30,UPI,Cancelled,Bengaluru,True
+ORD5431,C1145,Hair Oil,Beauty,2,299.0,598.0,2026-04-03,Net Banking,Returned,Mumbai,True
+ORD5266,C1230,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-05-20,Credit Card,Cancelled,Nagpur,True
+ORD5635,C1203,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-01-24,Debit Card,Delivered,Chennai,True
+ORD5239,C1153,Hair Oil,Beauty,1,299.0,299.0,2026-04-25,UPI,Pending,Bengaluru,True
+ORD5010,C1136,Smart Watch,Electronics,2,3499.0,6998.0,2026-03-12,UPI,Delivered,Hyderabad,True
+ORD5303,C1128,Notebook Pack,Books,1,199.0,199.0,2026-03-11,Net Banking,Delivered,Ahmedabad,True
+ORD5909,C1235,Python Basics,Books,2,599.0,1198.0,2026-03-04,Net Banking,Unknown,Delhi,True
+ORD5804,C1208,Data Science Handbook,Books,1,899.0,899.0,2026-06-02,Cash on Delivery,Delivered,Jaipur,True
+ORD5270,C1244,Data Science Handbook,Books,2,899.0,1798.0,2026-05-28,UPI,Delivered,Nagpur,True
+ORD5694,C1000,Hoodie,Clothing,1,1199.0,1199.0,2026-06-09,Net Banking,Delivered,Bengaluru,True
+ORD5092,C1136,Face Wash,Beauty,5,249.0,1245.0,2026-04-02,UPI,Delivered,Bengaluru,True
+ORD5263,C1007,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-05-28,Debit Card,Shipped,Nagpur,True
+ORD5103,C1294,Perfume,Beauty,4,1299.0,5196.0,2026-05-08,Debit Card,Delivered,Hyderabad,True
+ORD5703,C1175,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-03-28,Credit Card,Returned,Bengaluru,True
+ORD5362,C1186,Smart Watch,Electronics,2,3499.0,6998.0,2026-04-11,UPI,Delivered,Hyderabad,True
+ORD5650,C1022,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-03,UPI,Shipped,Mumbai,True
+ORD5155,C1138,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-03-26,Credit Card,Delivered,Delhi,True
+ORD5400,C1146,Bedsheet Set,Home & Kitchen,3,1099.0,3297.0,2026-04-21,UPI,Delivered,Pune,True
+ORD5336,C1063,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-06,Credit Card,Returned,Nagpur,True
+ORD5488,C1132,Power Bank 10000mAh,Electronics,5,999.0,4995.0,2026-06-30,UPI,Cancelled,Mumbai,True
+ORD5591,C1194,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-03-14,Credit Card,Returned,Mumbai,True
+ORD5456,C1027,Denim Jeans,Clothing,4,1299.0,5196.0,2026-05-01,Credit Card,Delivered,Hyderabad,True
+ORD5505,C1287,Perfume,Beauty,3,1299.0,3897.0,2026-03-10,Cash on Delivery,Delivered,Kolkata,True
+ORD5440,C1038,Perfume,Beauty,2,1299.0,2598.0,2026-04-02,Net Banking,Delivered,Delhi,True
+ORD5586,C1177,Face Wash,Beauty,1,249.0,249.0,2026-03-26,Credit Card,Delivered,Ahmedabad,True
+ORD5638,C1013,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-06-05,Credit Card,Delivered,Pune,True
+ORD5713,C1061,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-06-30,Credit Card,Shipped,Delhi,True
+ORD5797,C1209,Notebook Pack,Books,2,199.0,398.0,2026-04-16,Credit Card,Delivered,Bengaluru,True
+ORD5763,C1126,Smart Watch,Electronics,3,3499.0,10497.0,2026-04-15,UPI,Delivered,Delhi,True
+ORD5091,C1275,Hoodie,Clothing,3,1199.0,3597.0,2026-05-01,Credit Card,Delivered,Bengaluru,True
+ORD5288,C1038,Bluetooth Speaker,Electronics,4,2299.0,9196.0,2026-04-12,UPI,Delivered,Pune,True
+ORD5144,C1054,Kurta,Clothing,3,899.0,2697.0,2026-04-28,Credit Card,Delivered,Bengaluru,True
+ORD5592,C1136,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-04-19,UPI,Cancelled,Delhi,True
+ORD5584,C1265,Bluetooth Speaker,Electronics,3,2299.0,6897.0,2026-05-19,Credit Card,Delivered,Pune,True
+ORD5349,C1238,Kurta,Clothing,1,899.0,899.0,2026-02-02,UPI,Delivered,Pune,True
+ORD5817,C1219,Hair Oil,Beauty,2,299.0,598.0,2026-05-31,Net Banking,Delivered,Kolkata,True
+ORD5235,C1120,Kurta,Clothing,1,899.0,899.0,2026-05-13,UPI,Pending,Bengaluru,True
+ORD5529,C1136,Python Basics,Books,2,599.0,1198.0,2026-04-27,Debit Card,Delivered,Mumbai,True
+ORD5930,C1011,Notebook Pack,Books,5,199.0,995.0,2026-02-23,UPI,Delivered,Ahmedabad,True
+ORD5854,C1153,Face Wash,Beauty,1,249.0,249.0,2026-02-13,Credit Card,Delivered,Nagpur,True
+ORD5475,C1152,Data Science Handbook,Books,1,899.0,899.0,2026-03-15,Unknown,Delivered,Bengaluru,True
+ORD5550,C1010,Running Shoes,Clothing,1,2499.0,2499.0,2026-04-16,Cash on Delivery,Shipped,Delhi,True
+ORD5449,C1005,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-03-14,Unknown,Shipped,Kolkata,True
+ORD5211,C1168,Denim Jeans,Clothing,1,1299.0,1299.0,2026-05-14,UPI,Delivered,Mumbai,True
+ORD5086,C1233,Denim Jeans,Clothing,1,1299.0,1299.0,2026-03-11,Credit Card,Delivered,Delhi,True
+ORD5676,C1158,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-18,Debit Card,Delivered,Mumbai,True
+ORD5359,C1031,Data Science Handbook,Books,1,899.0,899.0,2026-05-17,UPI,Cancelled,Bengaluru,True
+ORD5101,C1125,Hair Oil,Beauty,1,299.0,299.0,2026-03-24,Cash on Delivery,Pending,Bengaluru,True
+ORD5199,C1129,Smart Watch,Electronics,2,3499.0,6998.0,2026-03-05,UPI,Delivered,Mumbai,True
+ORD5039,C1290,Notebook Pack,Books,3,199.0,597.0,2026-04-29,Cash on Delivery,Delivered,Kolkata,True
+ORD5980,C1040,Denim Jeans,Clothing,2,1299.0,2598.0,2026-03-15,Credit Card,Pending,Delhi,True
+ORD5175,C1063,Python Basics,Books,2,599.0,1198.0,2026-01-31,Credit Card,Delivered,Delhi,True
+ORD5016,C1014,Novel Bestseller,Books,3,399.0,1197.0,2026-02-20,Cash on Delivery,Returned,Hyderabad,True
+ORD5534,C1149,USB-C Cable,Electronics,1,299.0,299.0,2026-04-22,Cash on Delivery,Returned,Mumbai,True
+ORD5752,C1054,USB-C Cable,Electronics,1,299.0,299.0,2026-04-11,Debit Card,Returned,Delhi,True
+ORD5312,C1140,Kurta,Clothing,1,899.0,899.0,2026-04-22,Cash on Delivery,Delivered,Nagpur,True
+ORD5844,C1148,Wireless Earbuds,Electronics,3,1499.0,4497.0,2026-06-30,Credit Card,Delivered,Unknown,True
+ORD5983,C1250,Bluetooth Speaker,Electronics,3,2299.0,6897.0,2026-03-18,UPI,Cancelled,Pune,True
+ORD5177,C1063,Notebook Pack,Books,3,199.0,597.0,2026-06-08,UPI,Shipped,Delhi,True
+ORD5136,C1292,Face Wash,Beauty,3,249.0,747.0,2026-02-05,Net Banking,Cancelled,Mumbai,True
+ORD5080,C1256,Python Basics,Books,1,599.0,599.0,2026-04-03,Net Banking,Delivered,Jaipur,True
+ORD5126,C1153,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-04-11,Net Banking,Delivered,Delhi,True
+ORD5118,C1086,Notebook Pack,Books,1,199.0,199.0,2026-03-01,Debit Card,Delivered,Delhi,True
+ORD5104,Guest_Unknown,Hoodie,Clothing,1,1199.0,1199.0,2026-02-23,UPI,Delivered,Bengaluru,True
+ORD5509,C1071,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-05-09,Credit Card,Delivered,Delhi,True
+ORD5370,C1228,Wireless Earbuds,Electronics,5,1499.0,7495.0,2026-02-24,Unknown,Delivered,Pune,True
+ORD5321,C1158,Face Wash,Beauty,4,249.0,996.0,2026-04-12,UPI,Delivered,Mumbai,True
+ORD5287,C1012,Kurta,Clothing,2,899.0,1798.0,2026-04-01,UPI,Cancelled,Mumbai,True
+ORD5095,C1195,Bluetooth Speaker,Electronics,2,2299.0,4598.0,2026-05-11,UPI,Returned,Ahmedabad,True
+ORD5304,C1007,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-20,UPI,Delivered,Bengaluru,True
+ORD5192,C1167,Denim Jeans,Clothing,4,1299.0,5196.0,2026-03-21,UPI,Delivered,Kolkata,True
+ORD5549,C1293,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-04-29,Debit Card,Delivered,Bengaluru,True
+ORD5269,C1060,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-05-30,UPI,Cancelled,Hyderabad,True
+ORD5108,C1062,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-02-23,Credit Card,Delivered,Delhi,True
+ORD5401,Guest_Unknown,Novel Bestseller,Books,1,399.0,399.0,2026-06-30,Cash on Delivery,Cancelled,Pune,True
+ORD5524,C1081,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-02-24,Cash on Delivery,Returned,Delhi,True
+ORD5216,C1177,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-06-02,UPI,Delivered,Mumbai,True
+ORD5328,C1063,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-20,Debit Card,Delivered,Delhi,True
+ORD5124,C1014,Wireless Earbuds,Electronics,3,1499.0,4497.0,2026-03-17,UPI,Delivered,Mumbai,True
+ORD5717,C1294,Notebook Pack,Books,2,199.0,398.0,2026-04-09,Debit Card,Delivered,Mumbai,True
+ORD5806,C1061,Bedsheet Set,Home & Kitchen,4,1099.0,4396.0,2026-03-31,Cash on Delivery,Delivered,Mumbai,True
+ORD5041,C1008,Notebook Pack,Books,2,199.0,398.0,2026-03-26,Cash on Delivery,Shipped,Delhi,True
+ORD5874,C1176,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-06-07,Net Banking,Delivered,Delhi,True
+ORD5005,C1235,Notebook Pack,Books,3,199.0,597.0,2026-06-30,Net Banking,Delivered,Mumbai,True
+ORD5064,C1129,Bluetooth Speaker,Electronics,3,2299.0,6897.0,2026-05-03,UPI,Unknown,Unknown,True
+ORD5046,C1249,Hair Oil,Beauty,1,299.0,299.0,2026-01-30,UPI,Shipped,Pune,True
+ORD5045,C1006,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-24,Credit Card,Cancelled,Kolkata,True
+ORD5782,C1054,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-05-11,Debit Card,Delivered,Pune,True
+ORD5850,C1244,Smart Watch,Electronics,2,3499.0,6998.0,2026-06-30,Debit Card,Delivered,Pune,True
+ORD5924,C1226,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-06-14,UPI,Delivered,Pune,True
+ORD5003,C1218,Python Basics,Books,2,599.0,1198.0,2026-04-15,UPI,Cancelled,Bengaluru,True
+ORD5339,C1158,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-05-30,Net Banking,Delivered,Nagpur,True
+ORD5255,C1256,Hair Oil,Beauty,1,299.0,299.0,2026-03-06,UPI,Delivered,Pune,True
+ORD5803,C1151,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-03-12,UPI,Delivered,Kolkata,True
+ORD5447,C1138,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-03-26,UPI,Delivered,Mumbai,True
+ORD5712,C1151,Novel Bestseller,Books,3,399.0,1197.0,2026-05-09,Net Banking,Delivered,Bengaluru,True
+ORD5314,C1102,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-14,Cash on Delivery,Delivered,Pune,True
+ORD5195,C1103,Moisturizer,Beauty,2,449.0,898.0,2026-02-21,Credit Card,Delivered,Mumbai,True
+ORD5643,C1099,Perfume,Beauty,1,1299.0,1299.0,2026-06-15,Credit Card,Delivered,Delhi,True
+ORD5532,C1015,Moisturizer,Beauty,3,449.0,1347.0,2026-05-08,UPI,Returned,Nagpur,True
+ORD5667,C1195,Moisturizer,Beauty,1,449.0,449.0,2026-04-30,Cash on Delivery,Delivered,Pune,True
+ORD5913,C1141,Running Shoes,Clothing,2,2499.0,4998.0,2026-04-19,Cash on Delivery,Delivered,Jaipur,True
+ORD5457,C1275,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-18,UPI,Delivered,Jaipur,True
+ORD5966,C1241,Hair Oil,Beauty,1,299.0,299.0,2026-06-30,Cash on Delivery,Delivered,Kolkata,True
+ORD5630,C1177,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-03-17,UPI,Delivered,Mumbai,True
+ORD5751,C1011,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-04-22,Credit Card,Delivered,Jaipur,True
+ORD5350,C1255,Moisturizer,Beauty,1,449.0,449.0,2026-05-18,Unknown,Delivered,Mumbai,True
+ORD5626,C1172,Hoodie,Clothing,2,1199.0,2398.0,2026-06-14,UPI,Delivered,Chennai,True
+ORD5555,C1136,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-21,Credit Card,Pending,Kolkata,True
+ORD5354,C1255,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-03-24,Debit Card,Cancelled,Mumbai,True
+ORD5880,C1174,Data Science Handbook,Books,2,899.0,1798.0,2026-02-23,UPI,Shipped,Hyderabad,True
+ORD5164,C1120,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-27,UPI,Delivered,Pune,True
+ORD5815,C1140,Face Wash,Beauty,3,249.0,747.0,2026-03-11,UPI,Delivered,Bengaluru,True
+ORD5822,C1232,Perfume,Beauty,1,1299.0,1299.0,2026-06-15,UPI,Returned,Nagpur,True
+ORD5578,C1255,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-05-20,UPI,Shipped,Bengaluru,True
+ORD5651,C1115,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-05-04,UPI,Pending,Pune,True
+ORD5078,C1079,Face Wash,Beauty,1,249.0,249.0,2026-04-10,UPI,Pending,Delhi,True
+ORD5109,C1151,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-03-18,UPI,Unknown,Hyderabad,True
+ORD5201,C1022,Perfume,Beauty,2,1299.0,2598.0,2026-03-03,Credit Card,Shipped,Delhi,True
+ORD5536,C1012,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-06-28,Cash on Delivery,Delivered,Ahmedabad,True
+ORD5111,C1223,Hoodie,Clothing,3,1199.0,3597.0,2026-06-18,Cash on Delivery,Cancelled,Delhi,True
+ORD5143,C1091,Bluetooth Speaker,Electronics,5,2299.0,11495.0,2026-04-27,Unknown,Pending,Nagpur,True
+ORD5708,C1183,Bluetooth Speaker,Electronics,3,2299.0,6897.0,2026-05-01,UPI,Shipped,Mumbai,True
+ORD5206,C1296,Denim Jeans,Clothing,1,1299.0,1299.0,2026-03-25,Credit Card,Delivered,Kolkata,True
+ORD5925,C1048,Moisturizer,Beauty,2,449.0,898.0,2026-06-02,Net Banking,Shipped,Unknown,True
+ORD5995,C1171,Hair Oil,Beauty,4,299.0,1196.0,2026-04-01,Debit Card,Unknown,Mumbai,True
+ORD5452,C1186,Hoodie,Clothing,3,1199.0,3597.0,2026-06-11,Credit Card,Delivered,Delhi,True
+ORD5683,C1188,LED Lamp,Home & Kitchen,4,599.0,2396.0,2026-05-08,UPI,Delivered,Nagpur,True
+ORD5102,C1155,Running Shoes,Clothing,4,2499.0,9996.0,2026-05-14,Credit Card,Delivered,Pune,True
+ORD5624,C1214,Data Science Handbook,Books,1,899.0,899.0,2026-05-08,UPI,Delivered,Delhi,True
+ORD5680,C1217,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-18,UPI,Delivered,Mumbai,True
+ORD5814,C1063,Moisturizer,Beauty,4,449.0,1796.0,2026-06-30,UPI,Delivered,Delhi,True
+ORD5539,C1213,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-04,Unknown,Delivered,Kolkata,True
+ORD5774,C1180,Face Wash,Beauty,1,249.0,249.0,2026-06-30,Unknown,Delivered,Pune,True
+ORD5842,C1289,Water Bottle,Home & Kitchen,2,349.0,698.0,Unknown,Unknown,Delivered,Pune,False
+ORD5697,C1035,Denim Jeans,Clothing,1,1299.0,1299.0,2026-06-01,UPI,Delivered,Ahmedabad,True
+ORD5548,C1270,Denim Jeans,Clothing,1,1299.0,1299.0,2026-03-25,UPI,Returned,Pune,True
+ORD5761,C1121,Bedsheet Set,Home & Kitchen,5,1099.0,5495.0,2026-03-22,UPI,Shipped,Mumbai,True
+ORD5811,C1195,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-03-07,Cash on Delivery,Cancelled,Mumbai,True
+ORD5903,C1064,Perfume,Beauty,4,1299.0,5196.0,2026-04-09,Debit Card,Cancelled,Pune,True
+ORD5214,C1136,Power Bank 10000mAh,Electronics,5,999.0,4995.0,2026-02-12,UPI,Shipped,Unknown,True
+ORD5137,C1136,Notebook Pack,Books,4,199.0,796.0,2026-02-06,Credit Card,Delivered,Delhi,True
+ORD5877,C1235,Python Basics,Books,1,599.0,599.0,2026-05-14,Credit Card,Delivered,Delhi,True
+ORD5411,C1049,Data Science Handbook,Books,2,899.0,1798.0,2026-02-10,Credit Card,Delivered,Nagpur,True
+ORD5666,C1103,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-03-08,Cash on Delivery,Delivered,Mumbai,True
+ORD5134,C1221,Face Wash,Beauty,2,249.0,498.0,2026-04-29,Cash on Delivery,Delivered,Delhi,True
+ORD5723,C1141,Denim Jeans,Clothing,1,1299.0,1299.0,2026-06-30,UPI,Shipped,Unknown,True
+ORD5439,C1244,Bluetooth Speaker,Electronics,2,2299.0,4598.0,2026-03-30,Debit Card,Pending,Delhi,True
+ORD5410,C1269,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-05-27,Cash on Delivery,Cancelled,Delhi,True
+ORD5146,C1242,USB-C Cable,Electronics,1,299.0,299.0,2026-06-15,Net Banking,Delivered,Ahmedabad,True
+ORD5615,C1173,Python Basics,Books,5,599.0,2995.0,2026-03-20,Cash on Delivery,Delivered,Bengaluru,True
+ORD5542,C1054,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-06-17,Cash on Delivery,Delivered,Hyderabad,True
+ORD5237,C1102,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-05-05,UPI,Cancelled,Delhi,True
+ORD5537,C1155,Hair Oil,Beauty,1,299.0,299.0,2026-06-07,Debit Card,Delivered,Jaipur,True
+ORD5724,C1105,Face Wash,Beauty,4,249.0,996.0,2026-06-30,Debit Card,Cancelled,Kolkata,True
+ORD5387,C1040,Data Science Handbook,Books,2,899.0,1798.0,2026-03-20,Unknown,Delivered,Mumbai,True
+ORD5409,C1022,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-03-17,UPI,Pending,Bengaluru,True
+ORD5669,C1193,Face Wash,Beauty,1,249.0,249.0,2026-04-30,Debit Card,Delivered,Kolkata,True
+ORD5587,C1199,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-03-06,UPI,Unknown,Mumbai,True
+ORD5105,C1058,Denim Jeans,Clothing,1,1299.0,1299.0,Unknown,UPI,Delivered,Pune,False
+ORD5163,C1238,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-27,Credit Card,Delivered,Chennai,True
+ORD5546,C1066,Running Shoes,Clothing,1,2499.0,2499.0,2026-02-20,UPI,Delivered,Kolkata,True
+ORD5598,C1155,Moisturizer,Beauty,1,449.0,449.0,2026-06-05,Credit Card,Delivered,Pune,True
+ORD5127,C1060,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-05-08,Net Banking,Delivered,Pune,True
+ORD5956,C1195,Hair Oil,Beauty,2,299.0,598.0,2026-04-15,UPI,Delivered,Nagpur,True
+ORD5868,C1129,Kurta,Clothing,5,899.0,4495.0,2026-02-19,UPI,Delivered,Mumbai,True
+ORD5722,C1292,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-03-17,UPI,Shipped,Hyderabad,True
+ORD5574,C1061,Hair Oil,Beauty,1,299.0,299.0,2026-06-26,UPI,Delivered,Nagpur,True
+ORD5049,C1110,Face Wash,Beauty,4,249.0,996.0,2026-06-30,UPI,Delivered,Mumbai,True
+ORD5919,C1136,Smart Watch,Electronics,3,3499.0,10497.0,2026-06-30,Cash on Delivery,Delivered,Bengaluru,True
+ORD5416,C1101,USB-C Cable,Electronics,1,299.0,299.0,2026-04-26,Cash on Delivery,Delivered,Delhi,True
+ORD5031,C1053,USB-C Cable,Electronics,2,299.0,598.0,2026-03-10,Credit Card,Pending,Pune,True
+ORD5347,C1171,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-02-21,UPI,Delivered,Nagpur,True
+ORD5552,C1007,Python Basics,Books,4,599.0,2396.0,2026-04-05,Credit Card,Delivered,Delhi,True
+ORD5333,C1013,Denim Jeans,Clothing,4,1299.0,5196.0,2026-04-27,Net Banking,Delivered,Bengaluru,True
+ORD5639,C1136,Face Wash,Beauty,2,249.0,498.0,2026-05-02,UPI,Delivered,Ahmedabad,True
+ORD5112,C1054,Kurta,Clothing,1,899.0,899.0,2026-04-16,Credit Card,Delivered,Nagpur,True
+ORD5781,C1054,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-04-06,Credit Card,Delivered,Jaipur,True
+ORD5132,C1074,Data Science Handbook,Books,1,899.0,899.0,2026-03-26,Cash on Delivery,Pending,Bengaluru,True
+ORD5997,C1235,Perfume,Beauty,1,1299.0,1299.0,2026-06-30,UPI,Delivered,Chennai,True
+ORD5729,C1209,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-04-05,Cash on Delivery,Shipped,Pune,True
+ORD5737,C1242,Moisturizer,Beauty,2,449.0,898.0,2026-03-22,Debit Card,Delivered,Mumbai,True
+ORD5554,C1085,Kurta,Clothing,1,899.0,899.0,2026-05-04,Unknown,Pending,Chennai,True
+ORD5819,C1253,Moisturizer,Beauty,1,449.0,449.0,2026-04-10,Debit Card,Delivered,Nagpur,True
+ORD5812,C1051,Python Basics,Books,1,599.0,599.0,2026-05-02,Credit Card,Delivered,Mumbai,True
+ORD5261,C1131,Python Basics,Books,1,599.0,599.0,2026-06-30,UPI,Delivered,Bengaluru,True
+ORD5294,C1183,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-05-10,Debit Card,Delivered,Bengaluru,True
+ORD5209,C1101,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-06-29,UPI,Delivered,Mumbai,True
+ORD5450,C1054,Bluetooth Speaker,Electronics,2,2299.0,4598.0,2026-06-12,UPI,Delivered,Delhi,True
+ORD5881,C1292,Perfume,Beauty,2,1299.0,2598.0,2026-04-08,UPI,Shipped,Bengaluru,True
+ORD5371,C1072,Hair Oil,Beauty,1,299.0,299.0,2026-05-05,Debit Card,Delivered,Bengaluru,True
+ORD5386,C1205,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-05-23,UPI,Cancelled,Bengaluru,True
+ORD5159,Guest_Unknown,Hoodie,Clothing,2,1199.0,2398.0,2026-02-26,Debit Card,Cancelled,Mumbai,True
+ORD5443,C1063,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-01,Unknown,Cancelled,Mumbai,True
+ORD5668,C1089,Data Science Handbook,Books,1,899.0,899.0,2026-06-12,UPI,Delivered,Hyderabad,True
+ORD5097,C1045,Python Basics,Books,1,599.0,599.0,2026-03-27,UPI,Delivered,Bengaluru,True
+ORD5954,C1063,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-12,Credit Card,Pending,Hyderabad,True
+ORD5446,C1257,Novel Bestseller,Books,1,399.0,399.0,2026-03-13,UPI,Returned,Pune,True
+ORD5279,C1038,Notebook Pack,Books,1,199.0,199.0,2026-05-04,UPI,Pending,Delhi,True
+ORD5944,C1063,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-01-31,Net Banking,Delivered,Bengaluru,True
+ORD5186,C1235,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-13,UPI,Delivered,Kolkata,True
+ORD5961,C1274,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-21,UPI,Delivered,Unknown,True
+ORD5407,C1252,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-05-28,Net Banking,Delivered,Delhi,True
+ORD5652,C1036,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-03-08,Credit Card,Delivered,Mumbai,True
+ORD5224,C1101,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-15,Cash on Delivery,Shipped,Chennai,True
+ORD5014,C1263,Perfume,Beauty,2,1299.0,2598.0,2026-04-19,UPI,Delivered,Mumbai,True
+ORD5170,C1063,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-05-08,UPI,Delivered,Delhi,True
+ORD5673,C1233,Cotton T-Shirt,Clothing,3,499.0,1497.0,2026-05-20,UPI,Delivered,Mumbai,True
+ORD5392,C1287,Data Science Handbook,Books,1,899.0,899.0,2026-03-12,UPI,Returned,Bengaluru,True
+ORD5115,C1136,Running Shoes,Clothing,3,2499.0,7497.0,2026-04-09,UPI,Delivered,Mumbai,True
+ORD5464,C1163,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,Unknown,UPI,Cancelled,Unknown,False
+ORD5648,C1197,Running Shoes,Clothing,2,2499.0,4998.0,2026-03-17,Cash on Delivery,Delivered,Delhi,True
+ORD5019,C1209,Novel Bestseller,Books,2,399.0,798.0,2026-05-04,UPI,Delivered,Mumbai,True
+ORD5107,C1052,Notebook Pack,Books,1,199.0,199.0,2026-06-26,Cash on Delivery,Delivered,Mumbai,True
+ORD5996,C1293,Novel Bestseller,Books,1,399.0,399.0,2026-04-05,Credit Card,Shipped,Bengaluru,True
+ORD5599,C1062,Moisturizer,Beauty,2,449.0,898.0,2026-05-02,Credit Card,Delivered,Hyderabad,True
+ORD5236,C1104,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-04-26,Debit Card,Delivered,Pune,True
+ORD5771,C1109,Hair Oil,Beauty,3,299.0,897.0,2026-04-13,Debit Card,Delivered,Pune,True
+ORD5406,C1055,Running Shoes,Clothing,4,2499.0,9996.0,2026-03-21,Credit Card,Shipped,Nagpur,True
+ORD5562,C1214,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-02-04,UPI,Delivered,Bengaluru,True
+ORD5233,C1276,USB-C Cable,Electronics,2,299.0,598.0,2026-03-18,Credit Card,Delivered,Jaipur,True
+ORD5229,C1233,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-13,Net Banking,Delivered,Nagpur,True
+ORD5389,C1103,Novel Bestseller,Books,1,399.0,399.0,2026-03-01,Cash on Delivery,Cancelled,Kolkata,True
+ORD5802,C1078,Notebook Pack,Books,4,199.0,796.0,2026-04-07,Credit Card,Delivered,Ahmedabad,True
+ORD5857,C1104,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-05-25,Credit Card,Returned,Delhi,True
+ORD5319,C1296,Kurta,Clothing,3,899.0,2697.0,2026-03-12,UPI,Delivered,Bengaluru,True
+ORD5472,C1113,Running Shoes,Clothing,1,2499.0,2499.0,2026-02-10,UPI,Shipped,Mumbai,True
+ORD5889,C1294,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-28,UPI,Delivered,Hyderabad,True
+ORD5778,C1133,Perfume,Beauty,1,1299.0,1299.0,Unknown,Net Banking,Unknown,Pune,False
+ORD5437,C1063,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-03-31,UPI,Returned,Bengaluru,True
+ORD5870,C1189,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-04-01,Credit Card,Delivered,Bengaluru,True
+ORD5706,C1091,Novel Bestseller,Books,2,399.0,798.0,2026-04-28,Credit Card,Shipped,Delhi,True
+ORD5059,C1199,Hair Oil,Beauty,1,299.0,299.0,2026-02-02,UPI,Delivered,Pune,True
+ORD5378,C1211,Non-stick Pan,Home & Kitchen,5,799.0,3995.0,2026-03-09,Debit Card,Delivered,Mumbai,True
+ORD5793,C1293,Running Shoes,Clothing,3,2499.0,7497.0,2026-05-17,UPI,Delivered,Kolkata,True
+ORD5883,C1154,Hoodie,Clothing,1,1199.0,1199.0,2026-04-29,UPI,Delivered,Bengaluru,True
+ORD5116,C1062,Face Wash,Beauty,3,249.0,747.0,2026-05-15,UPI,Delivered,Pune,True
+ORD5068,C1173,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-04-06,UPI,Delivered,Chennai,True
+ORD5773,C1063,Moisturizer,Beauty,1,449.0,449.0,2026-02-05,UPI,Delivered,Delhi,True
+ORD5800,C1210,Data Science Handbook,Books,1,899.0,899.0,2026-02-09,Cash on Delivery,Shipped,Kolkata,True
+ORD5391,C1205,Notebook Pack,Books,2,199.0,398.0,2026-05-15,UPI,Delivered,Delhi,True
+ORD5376,C1250,Kurta,Clothing,2,899.0,1798.0,2026-02-18,UPI,Delivered,Bengaluru,True
+ORD5760,C1063,Notebook Pack,Books,4,199.0,796.0,2026-04-03,Credit Card,Delivered,Nagpur,True
+ORD5937,C1241,Perfume,Beauty,1,1299.0,1299.0,2026-03-07,Credit Card,Returned,Mumbai,True
+ORD5527,C1054,Perfume,Beauty,2,1299.0,2598.0,2026-04-11,Net Banking,Delivered,Mumbai,True
+ORD5037,C1005,Hoodie,Clothing,1,1199.0,1199.0,2026-05-26,Net Banking,Delivered,Delhi,True
+ORD5715,C1265,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-05-01,Cash on Delivery,Cancelled,Nagpur,True
+ORD5385,C1106,Kurta,Clothing,2,899.0,1798.0,2026-04-05,UPI,Cancelled,Unknown,True
+ORD5106,C1041,Bedsheet Set,Home & Kitchen,3,1099.0,3297.0,2026-04-09,UPI,Delivered,Mumbai,True
+ORD5775,C1108,Hair Oil,Beauty,2,299.0,598.0,2026-05-08,UPI,Returned,Delhi,True
+ORD5351,C1001,Moisturizer,Beauty,2,449.0,898.0,Unknown,UPI,Returned,Ahmedabad,False
+ORD5356,C1161,Perfume,Beauty,3,1299.0,3897.0,2026-05-26,Credit Card,Cancelled,Mumbai,True
+ORD5323,C1063,Python Basics,Books,1,599.0,599.0,2026-03-17,Credit Card,Shipped,Nagpur,True
+ORD5902,C1289,Novel Bestseller,Books,2,399.0,798.0,2026-05-21,Credit Card,Shipped,Delhi,True
+ORD5251,C1063,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-03-04,UPI,Delivered,Bengaluru,True
+ORD5674,C1276,Smart Watch,Electronics,1,3499.0,3499.0,2026-05-26,Credit Card,Delivered,Jaipur,True
+ORD5512,C1298,Running Shoes,Clothing,1,2499.0,2499.0,2026-02-28,UPI,Shipped,Delhi,True
+ORD5837,C1235,Data Science Handbook,Books,3,899.0,2697.0,Unknown,UPI,Delivered,Nagpur,False
+ORD5055,C1036,Perfume,Beauty,1,1299.0,1299.0,2026-05-29,UPI,Delivered,Mumbai,True
+ORD5215,C1188,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-04-17,Debit Card,Delivered,Hyderabad,True
+ORD5338,C1136,Kurta,Clothing,2,899.0,1798.0,2026-06-06,Credit Card,Delivered,Bengaluru,True
+ORD5748,C1112,Python Basics,Books,1,599.0,599.0,2026-03-21,Debit Card,Returned,Delhi,True
+ORD5056,C1012,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-04,UPI,Delivered,Nagpur,True
+ORD5565,C1256,Face Wash,Beauty,2,249.0,498.0,2026-05-31,UPI,Delivered,Pune,True
+ORD5399,C1136,USB-C Cable,Electronics,1,299.0,299.0,2026-04-24,Debit Card,Delivered,Chennai,True
+ORD5169,C1076,Novel Bestseller,Books,4,399.0,1596.0,2026-05-23,Debit Card,Shipped,Unknown,True
+ORD5291,C1280,Moisturizer,Beauty,1,449.0,449.0,2026-03-27,Credit Card,Cancelled,Bengaluru,True
+ORD5181,C1046,Kurta,Clothing,1,899.0,899.0,2026-03-12,Cash on Delivery,Cancelled,Ahmedabad,True
+ORD5053,C1136,Python Basics,Books,3,599.0,1797.0,2026-04-06,Net Banking,Delivered,Bengaluru,True
+ORD5445,C1116,Data Science Handbook,Books,1,899.0,899.0,2026-06-30,Credit Card,Delivered,Pune,True
+ORD5898,C1235,Python Basics,Books,5,599.0,2995.0,2026-06-21,Cash on Delivery,Delivered,Mumbai,True
+ORD5346,C1209,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-06-22,Net Banking,Delivered,Unknown,True
+ORD5784,C1136,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-05-17,Credit Card,Unknown,Bengaluru,True
+ORD5151,C1183,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-04-24,UPI,Delivered,Chennai,True
+ORD5523,C1021,Data Science Handbook,Books,1,899.0,899.0,2026-04-29,UPI,Delivered,Delhi,True
+ORD5230,C1184,Novel Bestseller,Books,3,399.0,1197.0,2026-04-30,Net Banking,Pending,Nagpur,True
+ORD5801,C1214,Data Science Handbook,Books,1,899.0,899.0,2026-04-05,Credit Card,Delivered,Bengaluru,True
+ORD5691,C1063,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-02-27,UPI,Shipped,Unknown,True
+ORD5714,C1262,Python Basics,Books,1,599.0,599.0,2026-03-19,Credit Card,Delivered,Unknown,True
+ORD5982,C1066,Hoodie,Clothing,1,1199.0,1199.0,2026-05-04,UPI,Shipped,Delhi,True
+ORD5890,C1006,Face Wash,Beauty,5,249.0,1245.0,2026-04-10,Credit Card,Delivered,Jaipur,True
+ORD5188,C1014,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-03-22,UPI,Cancelled,Delhi,True
+ORD5388,C1106,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-05-08,UPI,Delivered,Delhi,True
+ORD5928,C1136,Hair Oil,Beauty,4,299.0,1196.0,2026-05-06,UPI,Cancelled,Mumbai,True
+ORD5813,C1096,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-04-07,Cash on Delivery,Returned,Bengaluru,True
+ORD5575,C1273,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-26,UPI,Delivered,Bengaluru,True
+ORD5185,C1186,Face Wash,Beauty,4,249.0,996.0,2026-06-30,Credit Card,Shipped,Jaipur,True
+ORD5043,C1011,Non-stick Pan,Home & Kitchen,3,799.0,2397.0,2026-05-03,UPI,Returned,Bengaluru,True
+ORD5557,C1151,Kurta,Clothing,3,899.0,2697.0,2026-06-16,Cash on Delivery,Delivered,Mumbai,True
+ORD5726,C1252,Python Basics,Books,5,599.0,2995.0,2026-06-08,UPI,Delivered,Unknown,True
+ORD5656,C1235,Perfume,Beauty,1,1299.0,1299.0,2026-04-24,Cash on Delivery,Unknown,Bengaluru,True
+ORD5142,C1134,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-06-30,Credit Card,Delivered,Delhi,True
+ORD5971,C1148,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-05-07,Debit Card,Returned,Kolkata,True
+ORD5589,C1153,Power Bank 10000mAh,Electronics,3,999.0,2997.0,2026-03-10,UPI,Delivered,Delhi,True
+ORD5820,C1296,Perfume,Beauty,1,1299.0,1299.0,2026-03-23,UPI,Delivered,Chennai,True
+ORD5352,C1074,Smart Watch,Electronics,5,3499.0,17495.0,2026-02-28,Credit Card,Delivered,Pune,True
+ORD5317,C1118,Notebook Pack,Books,4,199.0,796.0,2026-03-20,Cash on Delivery,Delivered,Hyderabad,True
+ORD5322,C1166,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-04-29,UPI,Delivered,Mumbai,True
+ORD5810,C1153,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-05-16,UPI,Delivered,Mumbai,True
+ORD5871,C1005,Moisturizer,Beauty,1,449.0,449.0,2026-03-06,UPI,Delivered,Bengaluru,True
+ORD5479,C1275,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-07,UPI,Delivered,Delhi,True
+ORD5507,C1003,Notebook Pack,Books,1,199.0,199.0,2026-04-05,Credit Card,Delivered,Kolkata,True
+ORD5329,C1220,Hair Oil,Beauty,1,299.0,299.0,2026-06-30,Net Banking,Returned,Chennai,True
+ORD5977,C1076,Notebook Pack,Books,1,199.0,199.0,2026-05-30,Net Banking,Returned,Ahmedabad,True
+ORD5150,C1066,Python Basics,Books,2,599.0,1198.0,2026-05-09,UPI,Delivered,Nagpur,True
+ORD5735,C1250,Notebook Pack,Books,1,199.0,199.0,2026-04-30,UPI,Delivered,Mumbai,True
+ORD5067,C1046,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-06-30,Cash on Delivery,Delivered,Mumbai,True
+ORD5932,C1265,USB-C Cable,Electronics,1,299.0,299.0,2026-05-23,Debit Card,Shipped,Mumbai,True
+ORD5619,C1136,Face Wash,Beauty,4,249.0,996.0,2026-02-13,Unknown,Delivered,Chennai,True
+ORD5978,C1249,LED Lamp,Home & Kitchen,5,599.0,2995.0,2026-03-04,UPI,Delivered,Delhi,True
+ORD5567,C1146,Perfume,Beauty,5,1299.0,6495.0,2026-04-30,Net Banking,Cancelled,Bengaluru,True
+ORD5498,C1205,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-04-22,Net Banking,Returned,Pune,True
+ORD5327,C1150,Face Wash,Beauty,3,249.0,747.0,2026-03-02,UPI,Delivered,Mumbai,True
+ORD5526,C1250,Perfume,Beauty,1,1299.0,1299.0,2026-05-01,UPI,Delivered,Nagpur,True
+ORD5847,C1080,Bedsheet Set,Home & Kitchen,4,1099.0,4396.0,2026-06-06,UPI,Delivered,Mumbai,True
+ORD5988,C1104,Data Science Handbook,Books,4,899.0,3596.0,2026-06-16,Credit Card,Cancelled,Ahmedabad,True
+ORD5570,C1038,Hoodie,Clothing,1,1199.0,1199.0,2026-06-05,Net Banking,Delivered,Pune,True
+ORD5368,C1228,Denim Jeans,Clothing,1,1299.0,1299.0,2026-03-29,UPI,Returned,Delhi,True
+ORD5896,C1236,Python Basics,Books,1,599.0,599.0,2026-03-05,Debit Card,Unknown,Delhi,True
+ORD5809,C1063,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-06-30,Debit Card,Delivered,Mumbai,True
+ORD5926,C1112,Hoodie,Clothing,1,1199.0,1199.0,2026-03-07,UPI,Delivered,Mumbai,True
+ORD5620,C1054,Kurta,Clothing,4,899.0,3596.0,2026-02-17,UPI,Shipped,Bengaluru,True
+ORD5839,C1076,Hair Oil,Beauty,4,299.0,1196.0,2026-02-27,UPI,Delivered,Bengaluru,True
+ORD5131,C1032,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-05-19,UPI,Delivered,Hyderabad,True
+ORD5807,C1098,Kurta,Clothing,1,899.0,899.0,2026-04-07,UPI,Pending,Bengaluru,True
+ORD5296,C1153,Running Shoes,Clothing,1,2499.0,2499.0,2026-06-23,UPI,Delivered,Mumbai,True
+ORD5283,C1165,Moisturizer,Beauty,1,449.0,449.0,2026-04-26,UPI,Delivered,Delhi,True
+ORD5861,C1195,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-04-28,Credit Card,Cancelled,Pune,True
+ORD5417,C1280,Hair Oil,Beauty,1,299.0,299.0,2026-05-12,Net Banking,Shipped,Nagpur,True
+ORD5973,C1072,Hoodie,Clothing,1,1199.0,1199.0,2026-03-21,UPI,Returned,Pune,True
+ORD5130,C1136,Kurta,Clothing,4,899.0,3596.0,2026-04-05,Credit Card,Delivered,Bengaluru,True
+ORD5569,C1275,Python Basics,Books,1,599.0,599.0,2026-04-27,Net Banking,Delivered,Bengaluru,True
+ORD5767,C1042,Python Basics,Books,1,599.0,599.0,2026-05-23,Debit Card,Unknown,Bengaluru,True
+ORD5114,C1240,Wireless Earbuds,Electronics,3,1499.0,4497.0,2026-03-10,UPI,Unknown,Hyderabad,True
+ORD5533,C1282,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-05-26,UPI,Shipped,Delhi,True
+ORD5941,C1150,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-04-10,Credit Card,Shipped,Nagpur,True
+ORD5614,C1184,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-01-31,UPI,Delivered,Nagpur,True
+ORD5953,C1221,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-03-15,Unknown,Delivered,Delhi,True
+ORD5427,C1002,LED Lamp,Home & Kitchen,3,599.0,1797.0,2026-05-30,Credit Card,Delivered,Pune,True
+ORD5271,C1235,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-03-26,Credit Card,Cancelled,Delhi,True
+ORD5313,C1124,Novel Bestseller,Books,1,399.0,399.0,2026-05-22,Credit Card,Delivered,Bengaluru,True
+ORD5377,C1021,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-03-25,UPI,Delivered,Ahmedabad,True
+ORD5487,C1114,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-02-28,UPI,Delivered,Mumbai,True
+ORD5585,C1155,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-04-10,Unknown,Delivered,Bengaluru,True
+ORD5428,C1054,Hair Oil,Beauty,3,299.0,897.0,Unknown,UPI,Delivered,Delhi,False
+ORD5284,C1188,Novel Bestseller,Books,2,399.0,798.0,2026-03-26,Unknown,Cancelled,Delhi,True
+ORD5129,C1129,Kurta,Clothing,3,899.0,2697.0,2026-03-06,Credit Card,Cancelled,Bengaluru,True
+ORD5395,C1212,Face Wash,Beauty,1,249.0,249.0,2026-06-02,Credit Card,Delivered,Delhi,True
+ORD5895,C1170,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-02-14,Credit Card,Delivered,Mumbai,True
+ORD5393,C1137,Python Basics,Books,2,599.0,1198.0,2026-03-27,Credit Card,Delivered,Unknown,True
+ORD5326,C1296,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-04-05,UPI,Delivered,Kolkata,True
+ORD5777,C1136,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-04-08,UPI,Delivered,Bengaluru,True
+ORD5210,C1158,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-02-07,UPI,Pending,Mumbai,True
+ORD5653,C1272,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-05-26,Credit Card,Delivered,Delhi,True
+ORD5636,C1181,Notebook Pack,Books,2,199.0,398.0,2026-05-10,Cash on Delivery,Delivered,Mumbai,True
+ORD5179,C1125,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-06-30,UPI,Returned,Mumbai,True
+ORD5756,C1233,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-01,Cash on Delivery,Delivered,Bengaluru,True
+ORD5040,C1191,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-03-01,Net Banking,Delivered,Pune,True
+ORD5306,C1266,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-26,Cash on Delivery,Returned,Mumbai,True
+ORD5972,C1286,Hair Oil,Beauty,1,299.0,299.0,2026-04-13,Credit Card,Delivered,Nagpur,True
+ORD5373,C1155,USB-C Cable,Electronics,1,299.0,299.0,2026-05-31,UPI,Delivered,Bengaluru,True
+ORD5525,C1299,Moisturizer,Beauty,3,449.0,1347.0,2026-05-11,Credit Card,Delivered,Chennai,True
+ORD5204,C1188,USB-C Cable,Electronics,1,299.0,299.0,2026-04-11,Credit Card,Delivered,Mumbai,True
+ORD5845,C1195,Moisturizer,Beauty,4,449.0,1796.0,2026-03-18,Cash on Delivery,Delivered,Bengaluru,True
+ORD5757,C1054,Perfume,Beauty,2,1299.0,2598.0,2026-02-26,Cash on Delivery,Delivered,Mumbai,True
+ORD5272,C1136,Notebook Pack,Books,1,199.0,199.0,2026-05-22,Cash on Delivery,Delivered,Bengaluru,True
+ORD5008,C1101,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-21,Cash on Delivery,Cancelled,Mumbai,True
+ORD5355,C1156,Hoodie,Clothing,1,1199.0,1199.0,2026-03-06,UPI,Delivered,Bengaluru,True
+ORD5613,C1183,Hoodie,Clothing,2,1199.0,2398.0,2026-03-21,Cash on Delivery,Delivered,Mumbai,True
+ORD5658,C1273,Data Science Handbook,Books,1,899.0,899.0,2026-06-05,Credit Card,Delivered,Kolkata,True
+ORD5070,C1227,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-06-17,Net Banking,Delivered,Delhi,True
+ORD5397,C1017,Data Science Handbook,Books,5,899.0,4495.0,2026-02-25,UPI,Delivered,Bengaluru,True
+ORD5943,C1136,Smart Watch,Electronics,3,3499.0,10497.0,2026-06-30,UPI,Delivered,Mumbai,True
+ORD5745,C1240,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-03-09,Cash on Delivery,Shipped,Kolkata,True
+ORD5514,C1049,Running Shoes,Clothing,4,2499.0,9996.0,2026-05-18,UPI,Returned,Mumbai,True
+ORD5139,C1136,Novel Bestseller,Books,4,399.0,1596.0,2026-04-04,Debit Card,Delivered,Mumbai,True
+ORD5168,C1063,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-03-01,Cash on Delivery,Delivered,Jaipur,True
+ORD5007,C1043,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-02-06,UPI,Cancelled,Mumbai,True
+ORD5846,C1262,Notebook Pack,Books,2,199.0,398.0,2026-03-10,Credit Card,Delivered,Delhi,True
+ORD5860,Guest_Unknown,Perfume,Beauty,3,1299.0,3897.0,2026-06-25,Debit Card,Delivered,Hyderabad,True
+ORD5522,C1003,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-04-08,UPI,Delivered,Unknown,True
+ORD5521,C1233,Power Bank 10000mAh,Electronics,3,999.0,2997.0,2026-04-04,Cash on Delivery,Delivered,Delhi,True
+ORD5093,C1136,Power Bank 10000mAh,Electronics,4,999.0,3996.0,Unknown,Debit Card,Delivered,Bengaluru,False
+ORD5698,C1258,Face Wash,Beauty,2,249.0,498.0,2026-03-17,UPI,Cancelled,Delhi,True
+ORD5631,C1183,USB-C Cable,Electronics,1,299.0,299.0,2026-03-14,UPI,Delivered,Pune,True
+ORD5491,C1162,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-27,Credit Card,Delivered,Mumbai,True
+ORD5079,C1289,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-04-25,Debit Card,Delivered,Delhi,True
+ORD5579,C1040,USB-C Cable,Electronics,1,299.0,299.0,2026-05-06,UPI,Delivered,Mumbai,True
+ORD5342,C1046,Denim Jeans,Clothing,1,1299.0,1299.0,2026-05-14,UPI,Returned,Bengaluru,True
+ORD5999,C1077,Denim Jeans,Clothing,2,1299.0,2598.0,2026-02-19,UPI,Shipped,Bengaluru,True
+ORD5250,C1238,Running Shoes,Clothing,2,2499.0,4998.0,2026-03-17,UPI,Delivered,Mumbai,True
+ORD5987,C1076,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-03-20,Net Banking,Delivered,Chennai,True
+ORD5596,C1136,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-19,Cash on Delivery,Pending,Delhi,True
+ORD5135,C1114,Water Bottle,Home & Kitchen,3,349.0,1047.0,2026-02-25,Credit Card,Delivered,Mumbai,True
+ORD5879,C1268,Kurta,Clothing,2,899.0,1798.0,2026-03-31,Credit Card,Delivered,Nagpur,True
+ORD5914,C1115,Face Wash,Beauty,4,249.0,996.0,2026-06-13,UPI,Cancelled,Jaipur,True
+ORD5808,C1238,Smart Watch,Electronics,3,3499.0,10497.0,2026-04-05,UPI,Delivered,Bengaluru,True
+ORD5382,C1207,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-06,Debit Card,Shipped,Delhi,True
+ORD5025,C1183,Hair Oil,Beauty,3,299.0,897.0,2026-06-04,UPI,Delivered,Delhi,True
+ORD5047,C1102,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-03-03,Debit Card,Delivered,Chennai,True
+ORD5749,C1155,Running Shoes,Clothing,1,2499.0,2499.0,2026-04-25,UPI,Delivered,Bengaluru,True
+ORD5174,C1063,Face Wash,Beauty,2,249.0,498.0,2026-02-03,Credit Card,Shipped,Mumbai,True
+ORD5029,C1094,Denim Jeans,Clothing,1,1299.0,1299.0,2026-06-30,Unknown,Delivered,Bengaluru,True
+ORD5153,C1099,LED Lamp,Home & Kitchen,3,599.0,1797.0,2026-04-04,Debit Card,Delivered,Bengaluru,True
+ORD5543,C1274,Hair Oil,Beauty,1,299.0,299.0,2026-06-06,UPI,Delivered,Kolkata,True
+ORD5571,C1050,Python Basics,Books,1,599.0,599.0,2026-05-11,Credit Card,Delivered,Delhi,True
+ORD5736,C1158,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-05-04,UPI,Delivered,Nagpur,True
+ORD5161,C1228,Data Science Handbook,Books,1,899.0,899.0,2026-05-09,Debit Card,Delivered,Mumbai,True
+ORD5244,C1192,Moisturizer,Beauty,4,449.0,1796.0,2026-04-24,UPI,Delivered,Chennai,True
+ORD5852,C1249,Smart Watch,Electronics,2,3499.0,6998.0,2026-05-04,Cash on Delivery,Delivered,Delhi,True
+ORD5158,C1195,USB-C Cable,Electronics,2,299.0,598.0,2026-06-30,Net Banking,Shipped,Delhi,True
+ORD5530,C1103,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-13,Net Banking,Shipped,Delhi,True
+ORD5501,C1035,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-05-11,Cash on Delivery,Delivered,Chennai,True
+ORD5432,C1244,Kurta,Clothing,3,899.0,2697.0,2026-05-25,UPI,Delivered,Mumbai,True
+ORD5701,C1170,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-12,UPI,Delivered,Bengaluru,True
+ORD5851,C1119,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-15,UPI,Delivered,Pune,True
+ORD5772,C1042,Python Basics,Books,1,599.0,599.0,2026-04-04,UPI,Delivered,Hyderabad,True
+ORD5366,C1136,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-02-28,UPI,Delivered,Chennai,True
+ORD5891,C1180,Notebook Pack,Books,1,199.0,199.0,2026-06-30,Cash on Delivery,Delivered,Nagpur,True
+ORD5054,C1161,Kurta,Clothing,4,899.0,3596.0,2026-03-26,UPI,Delivered,Jaipur,True
+ORD5654,C1136,Hair Oil,Beauty,2,299.0,598.0,2026-05-21,Credit Card,Delivered,Pune,True
+ORD5024,C1162,Running Shoes,Clothing,1,2499.0,2499.0,2026-06-07,Debit Card,Delivered,Bengaluru,True
+ORD5298,C1007,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-24,Debit Card,Delivered,Hyderabad,True
+ORD5018,C1078,USB-C Cable,Electronics,1,299.0,299.0,2026-02-20,Debit Card,Delivered,Bengaluru,True
+ORD5254,C1020,Cotton T-Shirt,Clothing,4,499.0,1996.0,2026-04-15,UPI,Delivered,Pune,True
+ORD5225,C1261,Mixer Grinder,Home & Kitchen,5,3199.0,15995.0,2026-04-01,Credit Card,Delivered,Mumbai,True
+ORD5419,C1136,Moisturizer,Beauty,1,449.0,449.0,2026-02-14,Credit Card,Delivered,Bengaluru,True
+ORD5920,C1295,Bluetooth Speaker,Electronics,2,2299.0,4598.0,2026-05-02,Cash on Delivery,Delivered,Hyderabad,True
+ORD5759,C1136,Novel Bestseller,Books,4,399.0,1596.0,2026-04-03,UPI,Delivered,Nagpur,True
+ORD5222,C1249,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-06-30,UPI,Delivered,Ahmedabad,True
+ORD5682,C1136,Non-stick Pan,Home & Kitchen,3,799.0,2397.0,2026-02-19,UPI,Delivered,Hyderabad,True
+ORD5424,C1199,Novel Bestseller,Books,2,399.0,798.0,2026-06-30,UPI,Delivered,Bengaluru,True
+ORD5218,Guest_Unknown,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-03-01,Net Banking,Unknown,Jaipur,True
+ORD5705,C1188,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-03-07,Debit Card,Delivered,Nagpur,True
+ORD5993,C1069,Perfume,Beauty,1,1299.0,1299.0,2026-04-06,Cash on Delivery,Cancelled,Pune,True
+ORD5442,C1226,Face Wash,Beauty,3,249.0,747.0,2026-03-12,UPI,Delivered,Mumbai,True
+ORD5642,C1262,Denim Jeans,Clothing,3,1299.0,3897.0,2026-03-26,UPI,Delivered,Mumbai,True
+ORD5286,C1173,Running Shoes,Clothing,1,2499.0,2499.0,2026-02-21,Credit Card,Delivered,Delhi,True
+ORD5066,C1205,USB-C Cable,Electronics,2,299.0,598.0,2026-04-13,UPI,Cancelled,Jaipur,True
+ORD5453,C1209,Novel Bestseller,Books,3,399.0,1197.0,2026-02-24,Cash on Delivery,Cancelled,Ahmedabad,True
+ORD5964,C1006,Denim Jeans,Clothing,1,1299.0,1299.0,2026-02-27,UPI,Cancelled,Mumbai,True
+ORD5071,C1031,LED Lamp,Home & Kitchen,3,599.0,1797.0,2026-04-24,Cash on Delivery,Delivered,Pune,True
+ORD5262,C1230,Hair Oil,Beauty,1,299.0,299.0,2026-03-05,UPI,Delivered,Unknown,True
+ORD5412,C1014,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-02-16,Cash on Delivery,Shipped,Pune,True
+ORD5082,Guest_Unknown,Hair Oil,Beauty,2,299.0,598.0,2026-03-27,Cash on Delivery,Delivered,Hyderabad,True
+ORD5935,C1079,Python Basics,Books,1,599.0,599.0,2026-05-11,Debit Card,Delivered,Delhi,True
+ORD5962,C1043,Perfume,Beauty,4,1299.0,5196.0,2026-03-15,Credit Card,Delivered,Kolkata,True
+ORD5015,C1007,Kurta,Clothing,1,899.0,899.0,2026-03-28,UPI,Shipped,Nagpur,True
+ORD5755,C1042,Kurta,Clothing,3,899.0,2697.0,2026-06-12,Credit Card,Unknown,Unknown,True
+ORD5535,C1230,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-05,Cash on Delivery,Delivered,Delhi,True
+ORD5600,C1220,Perfume,Beauty,2,1299.0,2598.0,2026-03-10,UPI,Delivered,Mumbai,True
+ORD5451,C1225,Perfume,Beauty,3,1299.0,3897.0,2026-04-10,Cash on Delivery,Shipped,Chennai,True
+ORD5593,C1299,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-05-09,Unknown,Delivered,Bengaluru,True
+ORD5404,C1198,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-27,Debit Card,Cancelled,Pune,True
+ORD5490,C1142,Notebook Pack,Books,1,199.0,199.0,2026-03-24,UPI,Delivered,Bengaluru,True
+ORD5831,C1178,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-03-26,Credit Card,Returned,Bengaluru,True
+ORD5869,C1268,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-06-30,UPI,Delivered,Pune,True
+ORD5364,C1181,Kurta,Clothing,1,899.0,899.0,Unknown,Credit Card,Delivered,Mumbai,False
+ORD5459,C1239,Denim Jeans,Clothing,4,1299.0,5196.0,2026-03-05,Cash on Delivery,Delivered,Bengaluru,True
+ORD5268,C1242,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-14,UPI,Shipped,Bengaluru,True
+ORD5886,C1000,Data Science Handbook,Books,2,899.0,1798.0,2026-03-04,UPI,Returned,Mumbai,True
+ORD5700,Guest_Unknown,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-04,Net Banking,Delivered,Pune,True
+ORD5241,C1102,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-11,Unknown,Unknown,Mumbai,True
+ORD5430,C1151,Kurta,Clothing,3,899.0,2697.0,2026-05-28,UPI,Delivered,Delhi,True
+ORD5976,C1184,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-03-21,Credit Card,Delivered,Mumbai,True
+ORD5203,C1007,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-31,Credit Card,Delivered,Mumbai,True
+ORD5965,C1116,Hoodie,Clothing,1,1199.0,1199.0,2026-05-27,UPI,Cancelled,Jaipur,True
+ORD5595,C1063,Bedsheet Set,Home & Kitchen,5,1099.0,5495.0,2026-04-30,Credit Card,Delivered,Chennai,True
+ORD5096,C1212,Moisturizer,Beauty,2,449.0,898.0,2026-04-08,Credit Card,Shipped,Delhi,True
+ORD5467,C1136,Hoodie,Clothing,1,1199.0,1199.0,2026-06-30,UPI,Delivered,Delhi,True
+ORD5733,C1254,Perfume,Beauty,2,1299.0,2598.0,2026-03-27,Credit Card,Delivered,Delhi,True
+ORD5492,C1063,Data Science Handbook,Books,1,899.0,899.0,2026-02-22,Unknown,Delivered,Chennai,True
+ORD5166,C1299,USB-C Cable,Electronics,1,299.0,299.0,2026-03-31,Debit Card,Delivered,Kolkata,True
+ORD5746,C1071,Cotton T-Shirt,Clothing,5,499.0,2495.0,2026-03-07,UPI,Delivered,Mumbai,True
+ORD5855,C1025,Moisturizer,Beauty,3,449.0,1347.0,2026-03-29,Cash on Delivery,Delivered,Kolkata,True
+ORD5876,C1220,Moisturizer,Beauty,2,449.0,898.0,2026-06-29,Debit Card,Cancelled,Pune,True
+ORD5315,C1195,Python Basics,Books,1,599.0,599.0,2026-06-21,UPI,Delivered,Delhi,True
+ORD5361,C1072,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-26,UPI,Delivered,Jaipur,True
+ORD5138,C1042,Hair Oil,Beauty,1,299.0,299.0,2026-01-24,Cash on Delivery,Delivered,Pune,True
+ORD5276,C1109,Hoodie,Clothing,1,1199.0,1199.0,2026-06-29,UPI,Delivered,Jaipur,True
+ORD5384,C1039,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-04-15,UPI,Delivered,Bengaluru,True
+ORD5568,C1063,USB-C Cable,Electronics,1,299.0,299.0,2026-06-30,UPI,Delivered,Delhi,True
+ORD5825,C1150,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-06-30,UPI,Delivered,Pune,True
+ORD5088,C1007,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-03-02,UPI,Delivered,Pune,True
+ORD5929,C1182,Face Wash,Beauty,1,249.0,249.0,2026-03-26,UPI,Delivered,Mumbai,True
+ORD5280,C1230,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-03-03,UPI,Delivered,Hyderabad,True
+ORD5460,C1027,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-09,Unknown,Delivered,Mumbai,True
+ORD5646,C1145,Face Wash,Beauty,1,249.0,249.0,2026-03-15,Credit Card,Delivered,Pune,True
+ORD5901,C1017,Hoodie,Clothing,1,1199.0,1199.0,2026-04-11,UPI,Delivered,Nagpur,True
+ORD5628,C1124,Notebook Pack,Books,1,199.0,199.0,2026-03-30,UPI,Unknown,Mumbai,True
+ORD5202,C1136,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-06-13,UPI,Delivered,Unknown,True
+ORD5402,C1036,Novel Bestseller,Books,1,399.0,399.0,2026-03-24,Credit Card,Delivered,Chennai,True
+ORD5340,C1042,Hair Oil,Beauty,1,299.0,299.0,2026-04-25,UPI,Unknown,Delhi,True
+ORD5365,C1070,Perfume,Beauty,1,1299.0,1299.0,2026-06-23,Cash on Delivery,Delivered,Pune,True
+ORD5023,C1171,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-03-12,UPI,Delivered,Nagpur,True
+ORD5345,C1153,Data Science Handbook,Books,2,899.0,1798.0,2026-03-05,Debit Card,Returned,Pune,True
+ORD5295,C1116,Notebook Pack,Books,2,199.0,398.0,2026-03-10,UPI,Unknown,Delhi,True
+ORD5334,C1219,Novel Bestseller,Books,1,399.0,399.0,2026-03-22,UPI,Cancelled,Delhi,True
+ORD5310,C1247,Notebook Pack,Books,2,199.0,398.0,2026-04-26,Net Banking,Delivered,Chennai,True
+ORD5934,C1007,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-07,UPI,Delivered,Bengaluru,True
+ORD5353,C1046,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-03-22,Net Banking,Delivered,Delhi,True
+ORD5991,C1087,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-06-09,Credit Card,Cancelled,Mumbai,True
+ORD5240,C1039,Cotton T-Shirt,Clothing,4,499.0,1996.0,2026-04-04,UPI,Delivered,Nagpur,True
+ORD5318,C1188,Power Bank 10000mAh,Electronics,4,999.0,3996.0,2026-06-30,Net Banking,Delivered,Mumbai,True
+ORD5969,C1235,Python Basics,Books,2,599.0,1198.0,2026-03-30,UPI,Unknown,Bengaluru,True
+ORD5098,C1063,Smart Watch,Electronics,2,3499.0,6998.0,2026-04-30,Cash on Delivery,Returned,Mumbai,True
+ORD5770,C1287,Novel Bestseller,Books,1,399.0,399.0,2026-04-09,Credit Card,Delivered,Pune,True
+ORD5927,Guest_Unknown,Novel Bestseller,Books,5,399.0,1995.0,2026-03-29,Debit Card,Delivered,Delhi,True
+ORD5899,C1063,Perfume,Beauty,3,1299.0,3897.0,2026-06-30,UPI,Delivered,Delhi,True
+ORD5089,C1063,Notebook Pack,Books,1,199.0,199.0,2026-04-25,Net Banking,Delivered,Chennai,True
+ORD5515,C1151,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-22,UPI,Shipped,Kolkata,True
+ORD5331,C1217,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-02-13,UPI,Delivered,Mumbai,True
+ORD5707,C1209,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-03-15,UPI,Delivered,Delhi,True
+ORD5433,C1240,Face Wash,Beauty,1,249.0,249.0,2026-04-01,UPI,Returned,Hyderabad,True
+ORD5948,C1154,Moisturizer,Beauty,1,449.0,449.0,2026-05-14,Debit Card,Delivered,Mumbai,True
+ORD5753,C1009,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-05-30,UPI,Cancelled,Ahmedabad,True
+ORD5486,C1013,Novel Bestseller,Books,1,399.0,399.0,2026-04-27,UPI,Delivered,Bengaluru,True
+ORD5665,C1251,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-05-28,UPI,Delivered,Mumbai,True
+ORD5866,C1294,Running Shoes,Clothing,1,2499.0,2499.0,2026-05-21,Cash on Delivery,Shipped,Jaipur,True
+ORD5780,C1179,Smart Watch,Electronics,2,3499.0,6998.0,Unknown,Cash on Delivery,Delivered,Mumbai,False
+ORD5260,C1225,Smart Watch,Electronics,3,3499.0,10497.0,2026-04-17,Cash on Delivery,Delivered,Nagpur,True
+ORD5305,C1141,Perfume,Beauty,1,1299.0,1299.0,2026-04-08,Unknown,Delivered,Mumbai,True
+ORD5922,C1261,Running Shoes,Clothing,4,2499.0,9996.0,2026-06-14,Cash on Delivery,Returned,Nagpur,True
+ORD5196,C1245,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-28,UPI,Pending,Unknown,True
+ORD5140,C1136,Hair Oil,Beauty,1,299.0,299.0,2026-02-18,Credit Card,Returned,Mumbai,True
+ORD5594,C1051,Kurta,Clothing,3,899.0,2697.0,2026-03-13,Debit Card,Delivered,Nagpur,True
+ORD5122,C1279,Face Wash,Beauty,4,249.0,996.0,2026-06-30,UPI,Delivered,Bengaluru,True
+ORD5494,C1248,Hair Oil,Beauty,2,299.0,598.0,2026-03-12,UPI,Delivered,Bengaluru,True
+ORD5110,C1012,USB-C Cable,Electronics,1,299.0,299.0,2026-06-08,Debit Card,Shipped,Unknown,True
+ORD5084,Guest_Unknown,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-02-26,UPI,Delivered,Delhi,True
+ORD5692,C1081,Moisturizer,Beauty,1,449.0,449.0,2026-03-18,Net Banking,Returned,Mumbai,True
+ORD5513,C1214,Moisturizer,Beauty,5,449.0,2245.0,2026-04-16,UPI,Delivered,Bengaluru,True
+ORD5482,C1259,Python Basics,Books,1,599.0,599.0,2026-02-24,UPI,Shipped,Kolkata,True
+ORD5709,C1172,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-04-16,UPI,Delivered,Pune,True
+ORD5957,C1064,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-03-24,Cash on Delivery,Delivered,Bengaluru,True
+ORD5074,C1252,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-03-02,Cash on Delivery,Delivered,Mumbai,True
+ORD5994,C1137,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-03-23,UPI,Shipped,Pune,True
+ORD5823,C1062,Novel Bestseller,Books,2,399.0,798.0,2026-04-28,Cash on Delivery,Shipped,Mumbai,True
+ORD5273,C1136,Perfume,Beauty,1,1299.0,1299.0,2026-06-30,UPI,Delivered,Pune,True
+ORD5396,C1136,Running Shoes,Clothing,5,2499.0,12495.0,2026-04-16,UPI,Delivered,Pune,True
+ORD5154,C1280,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-05-13,UPI,Cancelled,Delhi,True
+ORD5191,C1136,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-02-01,Credit Card,Shipped,Pune,True
+ORD5950,C1062,Face Wash,Beauty,1,249.0,249.0,2026-03-27,Cash on Delivery,Delivered,Delhi,True
+ORD5187,C1194,Notebook Pack,Books,3,199.0,597.0,2026-02-17,Cash on Delivery,Delivered,Nagpur,True
+ORD5050,C1131,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-20,Net Banking,Returned,Delhi,True
+ORD5038,C1208,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-04-10,Debit Card,Shipped,Bengaluru,True
+ORD5418,C1085,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-17,Cash on Delivery,Delivered,Unknown,True
+ORD5911,C1275,Perfume,Beauty,1,1299.0,1299.0,2026-05-04,Unknown,Delivered,Mumbai,True
+ORD5208,C1099,LED Lamp,Home & Kitchen,4,599.0,2396.0,2026-05-18,Credit Card,Shipped,Delhi,True
+ORD5375,C1061,Hair Oil,Beauty,3,299.0,897.0,2026-04-13,Net Banking,Delivered,Nagpur,True
+ORD5463,C1062,Face Wash,Beauty,1,249.0,249.0,2026-03-14,Unknown,Delivered,Mumbai,True
+ORD5470,C1063,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-10,Cash on Delivery,Delivered,Bengaluru,True
+ORD5517,C1206,Face Wash,Beauty,1,249.0,249.0,2026-03-18,UPI,Delivered,Delhi,True
+ORD5075,C1212,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-30,Cash on Delivery,Shipped,Pune,True
+ORD5248,C1234,Water Bottle,Home & Kitchen,3,349.0,1047.0,2026-04-17,Net Banking,Delivered,Mumbai,True
+ORD5559,C1213,USB-C Cable,Electronics,3,299.0,897.0,2026-06-10,Debit Card,Shipped,Mumbai,True
+ORD5302,C1126,Moisturizer,Beauty,1,449.0,449.0,2026-03-22,Cash on Delivery,Unknown,Bengaluru,True
+ORD5582,C1153,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-04-19,Cash on Delivery,Delivered,Pune,True
+ORD5769,C1294,Water Bottle,Home & Kitchen,3,349.0,1047.0,2026-03-27,UPI,Cancelled,Pune,True
+ORD5990,C1288,Novel Bestseller,Books,1,399.0,399.0,2026-02-13,Debit Card,Cancelled,Nagpur,True
+ORD5011,C1044,Notebook Pack,Books,1,199.0,199.0,2026-06-30,Credit Card,Pending,Bengaluru,True
+ORD5485,C1054,Perfume,Beauty,1,1299.0,1299.0,2026-05-01,Net Banking,Delivered,Unknown,True
+ORD5462,C1191,Moisturizer,Beauty,1,449.0,449.0,2026-04-05,Debit Card,Delivered,Delhi,True
+ORD5627,C1262,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-03-04,UPI,Delivered,Kolkata,True
+ORD5281,C1242,Python Basics,Books,2,599.0,1198.0,2026-04-14,Debit Card,Delivered,Bengaluru,True
+ORD5253,C1106,Notebook Pack,Books,1,199.0,199.0,2026-03-15,Credit Card,Returned,Delhi,True
+ORD5577,C1273,Notebook Pack,Books,2,199.0,398.0,2026-03-17,Credit Card,Delivered,Mumbai,True
+ORD5743,C1037,Python Basics,Books,1,599.0,599.0,2026-04-10,Credit Card,Delivered,Mumbai,True
+ORD5946,C1258,Python Basics,Books,1,599.0,599.0,2026-06-23,Cash on Delivery,Cancelled,Mumbai,True
+ORD5577,C1273,Python Basics,Books,2,599.0,1198.0,2026-03-17,Credit Card,Delivered,Mumbai,True
+ORD5970,C1038,Smart Watch,Electronics,3,3499.0,10497.0,2026-03-07,UPI,Pending,Nagpur,True
+ORD5219,C1181,Python Basics,Books,1,599.0,599.0,2026-01-22,Credit Card,Delivered,Bengaluru,True
+ORD5425,C1179,Python Basics,Books,5,599.0,2995.0,2026-03-30,UPI,Pending,Unknown,True
+ORD5369,C1026,Hoodie,Clothing,4,1199.0,4796.0,2026-06-30,UPI,Delivered,Mumbai,True
+ORD5719,C1099,Smart Watch,Electronics,3,3499.0,10497.0,2026-04-15,Net Banking,Delivered,Pune,True
+ORD5069,C1072,Face Wash,Beauty,2,249.0,498.0,2026-06-04,Debit Card,Delivered,Delhi,True
+ORD5580,C1219,Perfume,Beauty,4,1299.0,5196.0,2026-05-03,Net Banking,Delivered,Pune,True
+ORD5021,C1282,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-06-04,UPI,Delivered,Delhi,True
+ORD5077,C1200,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-13,UPI,Delivered,Jaipur,True
+ORD5547,C1242,Kurta,Clothing,1,899.0,899.0,2026-06-30,UPI,Cancelled,Pune,True
+ORD5752,C1054,Notebook Pack,Books,2,199.0,398.0,2026-04-11,Debit Card,Returned,Delhi,True
+ORD5984,C1176,Perfume,Beauty,1,1299.0,1299.0,2026-02-25,UPI,Cancelled,Delhi,True
+ORD5125,C1038,Running Shoes,Clothing,4,2499.0,9996.0,2026-03-16,UPI,Delivered,Bengaluru,True
+ORD5228,C1116,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-20,Credit Card,Delivered,Nagpur,True
+ORD5042,C1235,Notebook Pack,Books,1,199.0,199.0,2026-02-13,UPI,Delivered,Chennai,True
+ORD5516,C1038,Face Wash,Beauty,1,249.0,249.0,2026-03-29,Debit Card,Delivered,Hyderabad,True
+ORD5572,C1264,Hair Oil,Beauty,1,299.0,299.0,2026-05-21,UPI,Delivered,Chennai,True
+ORD5576,C1045,Data Science Handbook,Books,3,899.0,2697.0,2026-05-09,Credit Card,Cancelled,Kolkata,True
+ORD5835,C1038,Kurta,Clothing,1,899.0,899.0,2026-04-22,Cash on Delivery,Delivered,Mumbai,True
+ORD5621,C1249,Running Shoes,Clothing,4,2499.0,9996.0,2026-06-30,Debit Card,Delivered,Pune,True
+ORD5374,C1009,Perfume,Beauty,1,1299.0,1299.0,2026-03-24,Debit Card,Delivered,Chennai,True
+ORD5205,C1299,Face Wash,Beauty,2,249.0,498.0,2026-04-14,UPI,Returned,Pune,True
+ORD5908,C1222,Notebook Pack,Books,2,199.0,398.0,2026-05-08,Cash on Delivery,Cancelled,Mumbai,True
+ORD5006,C1165,Hair Oil,Beauty,1,299.0,299.0,2026-04-26,Credit Card,Unknown,Hyderabad,True
+ORD5493,C1267,Data Science Handbook,Books,2,899.0,1798.0,2026-04-22,Credit Card,Returned,Pune,True
+ORD5739,C1063,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-10,Unknown,Delivered,Jaipur,True
+ORD5981,C1063,USB-C Cable,Electronics,2,299.0,598.0,2026-05-20,Credit Card,Delivered,Delhi,True
+ORD5799,C1148,Data Science Handbook,Books,1,899.0,899.0,2026-04-28,Credit Card,Delivered,Hyderabad,True
+ORD5766,C1026,USB-C Cable,Electronics,1,299.0,299.0,2026-04-23,UPI,Delivered,Delhi,True
+ORD5259,C1045,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-06-30,Cash on Delivery,Pending,Delhi,True
+ORD5282,C1195,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-03-19,Credit Card,Delivered,Jaipur,True
+ORD5634,C1280,Notebook Pack,Books,1,199.0,199.0,2026-04-18,UPI,Cancelled,Hyderabad,True
+ORD5590,C1019,Notebook Pack,Books,2,199.0,398.0,2026-03-20,Net Banking,Delivered,Delhi,True
+ORD5968,C1019,Water Bottle,Home & Kitchen,4,349.0,1396.0,2026-02-26,Unknown,Cancelled,Hyderabad,True
+ORD5455,C1149,Perfume,Beauty,1,1299.0,1299.0,2026-05-12,UPI,Delivered,Hyderabad,True
+ORD5320,C1058,Water Bottle,Home & Kitchen,3,349.0,1047.0,2026-03-06,Debit Card,Cancelled,Mumbai,True
+ORD5434,C1213,Wireless Earbuds,Electronics,3,1499.0,4497.0,2026-05-10,Net Banking,Returned,Pune,True
+ORD5663,C1299,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-04-09,UPI,Shipped,Mumbai,True
+ORD5299,C1034,Face Wash,Beauty,2,249.0,498.0,2026-03-31,Debit Card,Delivered,Jaipur,True
+ORD5897,C1153,Python Basics,Books,2,599.0,1198.0,2026-03-11,Cash on Delivery,Shipped,Delhi,True
+ORD5436,C1084,Cotton T-Shirt,Clothing,5,499.0,2495.0,2026-04-29,UPI,Delivered,Mumbai,True
+ORD5675,C1100,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-03-15,Debit Card,Delivered,Nagpur,True
+ORD5846,C1262,USB-C Cable,Electronics,1,299.0,299.0,2026-03-10,Credit Card,Delivered,Delhi,True
+ORD5438,C1205,Denim Jeans,Clothing,2,1299.0,2598.0,2026-04-08,UPI,Delivered,Pune,True
+ORD5325,C1035,Novel Bestseller,Books,2,399.0,798.0,2026-04-30,UPI,Delivered,Nagpur,True
+ORD5403,C1041,Face Wash,Beauty,3,249.0,747.0,2026-04-05,UPI,Delivered,Pune,True
+ORD5265,C1297,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-06-05,Unknown,Delivered,Pune,True
+ORD5564,C1238,Hoodie,Clothing,5,1199.0,5995.0,2026-03-19,UPI,Delivered,Hyderabad,True
+ORD5602,C1051,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-27,Cash on Delivery,Delivered,Hyderabad,True
+ORD5849,C1054,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-02-18,Cash on Delivery,Delivered,Pune,True
+ORD5278,C1089,LED Lamp,Home & Kitchen,3,599.0,1797.0,2026-02-04,UPI,Delivered,Bengaluru,True
+ORD5655,C1148,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-02-22,UPI,Delivered,Mumbai,True
+ORD5792,C1015,Hoodie,Clothing,1,1199.0,1199.0,2026-05-05,Cash on Delivery,Delivered,Pune,True
+ORD5732,C1153,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-03-10,Cash on Delivery,Delivered,Pune,True
+ORD5711,C1262,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-05-11,Debit Card,Delivered,Chennai,True
+ORD5553,C1186,Perfume,Beauty,3,1299.0,3897.0,2026-02-03,Cash on Delivery,Delivered,Mumbai,True
+ORD5783,C1117,Kurta,Clothing,3,899.0,2697.0,2026-04-19,Credit Card,Delivered,Mumbai,True
+ORD5923,C1271,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-05-23,UPI,Delivered,Kolkata,True
+ORD5931,C1079,Kurta,Clothing,1,899.0,899.0,2026-05-30,Credit Card,Delivered,Mumbai,True
+ORD5231,C1295,Data Science Handbook,Books,2,899.0,1798.0,2026-04-24,UPI,Delivered,Delhi,True
+ORD5245,C1129,Perfume,Beauty,3,1299.0,3897.0,2026-03-13,UPI,Delivered,Delhi,True
+ORD5167,C1136,Novel Bestseller,Books,1,399.0,399.0,2026-06-12,Credit Card,Cancelled,Delhi,True
+ORD5332,C1006,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-03-05,Credit Card,Delivered,Bengaluru,True
+ORD5841,C1195,Face Wash,Beauty,1,249.0,249.0,2026-04-04,Net Banking,Delivered,Bengaluru,True
+ORD5816,C1209,Novel Bestseller,Books,1,399.0,399.0,2026-02-27,UPI,Delivered,Hyderabad,True
+ORD5426,C1116,Notebook Pack,Books,2,199.0,398.0,2026-06-30,Credit Card,Shipped,Mumbai,True
+ORD5541,C1228,Novel Bestseller,Books,2,399.0,798.0,2026-03-16,Credit Card,Delivered,Bengaluru,True
+ORD5750,C1093,Denim Jeans,Clothing,1,1299.0,1299.0,2026-04-04,Debit Card,Delivered,Hyderabad,True
+ORD5762,C1063,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-05-16,UPI,Unknown,Mumbai,True
+ORD5162,C1092,Moisturizer,Beauty,1,449.0,449.0,2026-04-27,UPI,Shipped,Bengaluru,True
+ORD5149,C1054,Smart Watch,Electronics,4,3499.0,13996.0,2026-06-29,UPI,Delivered,Jaipur,True
+ORD5226,C1053,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-05-05,Credit Card,Delivered,Delhi,True
+ORD5685,C1284,Perfume,Beauty,1,1299.0,1299.0,2026-04-09,UPI,Delivered,Bengaluru,True
+ORD5094,C1198,Power Bank 10000mAh,Electronics,5,999.0,4995.0,2026-02-19,Cash on Delivery,Delivered,Delhi,True
+ORD5768,C1187,USB-C Cable,Electronics,1,299.0,299.0,2026-03-19,UPI,Delivered,Mumbai,True
+ORD5221,C1063,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-05-24,Credit Card,Pending,Ahmedabad,True
+ORD5597,C1199,Hair Oil,Beauty,1,299.0,299.0,2026-04-26,Credit Card,Delivered,Ahmedabad,True
+ORD5699,C1198,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-10,Cash on Delivery,Cancelled,Hyderabad,True
+ORD5473,C1003,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-04-14,Credit Card,Pending,Hyderabad,True
+ORD5133,C1275,Python Basics,Books,1,599.0,599.0,2026-06-27,Credit Card,Delivered,Nagpur,True
+ORD5601,C1133,Data Science Handbook,Books,1,899.0,899.0,2026-03-09,UPI,Shipped,Delhi,True
+ORD5908,C1222,Smart Watch,Electronics,5,3499.0,17495.0,2026-05-08,Cash on Delivery,Cancelled,Mumbai,True
+ORD5034,C1229,Notebook Pack,Books,2,199.0,398.0,2026-04-05,UPI,Shipped,Delhi,True
+ORD5217,C1275,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-03-25,UPI,Delivered,Ahmedabad,True
+ORD5072,C1063,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-02,Cash on Delivery,Pending,Mumbai,True
+ORD5220,C1248,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-03-03,Credit Card,Shipped,Pune,True
+ORD5213,C1063,Novel Bestseller,Books,4,399.0,1596.0,2026-03-28,Unknown,Delivered,Unknown,True
+ORD5894,C1294,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-04,UPI,Delivered,Delhi,True
+ORD5394,C1031,Python Basics,Books,2,599.0,1198.0,2026-05-04,UPI,Cancelled,Bengaluru,True
+ORD5818,C1041,Moisturizer,Beauty,2,449.0,898.0,2026-02-21,UPI,Returned,Delhi,True
+ORD5367,C1179,Novel Bestseller,Books,3,399.0,1197.0,2026-04-02,Debit Card,Cancelled,Mumbai,True
+ORD5012,C1136,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-02-17,Credit Card,Delivered,Ahmedabad,True
+ORD5882,C1110,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-03-29,Net Banking,Delivered,Mumbai,True
+ORD5343,C1063,Novel Bestseller,Books,5,399.0,1995.0,2026-03-09,Debit Card,Delivered,Delhi,True
+ORD5198,C1179,Novel Bestseller,Books,1,399.0,399.0,2026-05-12,Debit Card,Returned,Bengaluru,True
+ORD5725,C1209,Notebook Pack,Books,2,199.0,398.0,2026-06-09,Credit Card,Delivered,Hyderabad,True
+ORD5696,C1195,Data Science Handbook,Books,1,899.0,899.0,2026-05-28,Cash on Delivery,Delivered,Pune,True
+ORD5234,C1080,Data Science Handbook,Books,2,899.0,1798.0,2026-02-24,Cash on Delivery,Cancelled,Delhi,True
+ORD5695,C1182,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-05-28,Debit Card,Delivered,Delhi,True
+ORD5420,C1277,Running Shoes,Clothing,1,2499.0,2499.0,2026-02-11,Credit Card,Delivered,Bengaluru,True
+ORD5986,C1270,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-05-14,Cash on Delivery,Unknown,Delhi,True
+ORD5910,C1145,Hoodie,Clothing,1,1199.0,1199.0,2026-04-28,Credit Card,Delivered,Bengaluru,True
+ORD5608,C1077,Perfume,Beauty,1,1299.0,1299.0,2026-03-30,Debit Card,Delivered,Mumbai,True
+ORD5297,C1188,Novel Bestseller,Books,1,399.0,399.0,2026-06-06,Net Banking,Delivered,Pune,True
+ORD5063,C1294,Moisturizer,Beauty,4,449.0,1796.0,2026-03-06,UPI,Delivered,Chennai,True
+ORD5734,C1162,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-03-07,Credit Card,Delivered,Ahmedabad,True
+ORD5607,C1039,Smart Watch,Electronics,1,3499.0,3499.0,2026-03-07,Debit Card,Delivered,Pune,True
+ORD5013,C1082,Hoodie,Clothing,1,1199.0,1199.0,Unknown,Cash on Delivery,Unknown,Mumbai,False
+ORD5435,C1101,Python Basics,Books,3,599.0,1797.0,2026-05-03,Cash on Delivery,Delivered,Mumbai,True
+ORD5017,C1146,Notebook Pack,Books,3,199.0,597.0,2026-04-10,Debit Card,Delivered,Bengaluru,True
+ORD5764,C1085,Data Science Handbook,Books,4,899.0,3596.0,2026-02-28,UPI,Delivered,Nagpur,True
+ORD5933,C1013,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-04-28,UPI,Returned,Delhi,True
+ORD5758,C1257,Perfume,Beauty,5,1299.0,6495.0,2026-03-29,Cash on Delivery,Delivered,Mumbai,True
+ORD5779,C1237,Perfume,Beauty,1,1299.0,1299.0,2026-03-31,Debit Card,Delivered,Mumbai,True
+ORD5348,C1195,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-06-30,Credit Card,Shipped,Mumbai,True
+ORD5207,C1091,Moisturizer,Beauty,1,449.0,449.0,2026-05-13,Credit Card,Returned,Jaipur,True
+ORD5090,C1102,Novel Bestseller,Books,1,399.0,399.0,2026-05-03,UPI,Returned,Chennai,True
+ORD5307,C1102,Novel Bestseller,Books,2,399.0,798.0,2026-04-21,UPI,Returned,Mumbai,True
+ORD5341,C1157,Denim Jeans,Clothing,1,1299.0,1299.0,2026-03-22,UPI,Delivered,Delhi,True
+ORD5380,C1000,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-05-20,Credit Card,Delivered,Unknown,True
+ORD5344,C1116,Bluetooth Speaker,Electronics,4,2299.0,9196.0,2026-04-23,Debit Card,Delivered,Nagpur,True
+ORD5471,C1103,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-05-02,Net Banking,Delivered,Delhi,True
+ORD5838,C1169,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-04-24,UPI,Delivered,Bengaluru,True
+ORD5980,C1040,Notebook Pack,Books,2,199.0,398.0,2026-03-15,Credit Card,Pending,Delhi,True
+ORD5551,C1057,Non-stick Pan,Home & Kitchen,5,799.0,3995.0,2026-04-28,Debit Card,Cancelled,Jaipur,True
+ORD5693,C1151,Cotton T-Shirt,Clothing,3,499.0,1497.0,2026-02-13,UPI,Pending,Delhi,True
+ORD5032,C1054,Cotton T-Shirt,Clothing,3,499.0,1497.0,2026-04-24,UPI,Delivered,Nagpur,True
+ORD5974,C1008,Data Science Handbook,Books,2,899.0,1798.0,2026-04-18,UPI,Delivered,Chennai,True
+ORD5657,C1170,Data Science Handbook,Books,1,899.0,899.0,2026-05-01,UPI,Delivered,Kolkata,True
+ORD5670,C1240,Kurta,Clothing,2,899.0,1798.0,2026-03-22,Debit Card,Delivered,Mumbai,True
+ORD5172,C1079,Face Wash,Beauty,2,249.0,498.0,2026-03-02,Net Banking,Delivered,Delhi,True
+ORD5884,C1287,Novel Bestseller,Books,3,399.0,1197.0,2026-02-18,Credit Card,Cancelled,Chennai,True
+ORD5885,C1292,USB-C Cable,Electronics,3,299.0,897.0,2026-06-06,UPI,Cancelled,Hyderabad,True
+ORD5408,C1136,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-03-26,UPI,Cancelled,Bengaluru,True
+ORD5938,C1107,Wireless Earbuds,Electronics,5,1499.0,7495.0,2026-05-23,UPI,Delivered,Nagpur,True
+ORD5200,C1136,Running Shoes,Clothing,2,2499.0,4998.0,Unknown,Credit Card,Delivered,Ahmedabad,False
+ORD5292,C1065,Data Science Handbook,Books,1,899.0,899.0,2026-02-11,Cash on Delivery,Delivered,Mumbai,True
+ORD5583,C1028,Notebook Pack,Books,1,199.0,199.0,2026-04-05,Credit Card,Delivered,Mumbai,True
+ORD5900,C1076,Hair Oil,Beauty,3,299.0,897.0,2026-04-03,Credit Card,Delivered,Unknown,True
+ORD5510,C1021,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-04-08,Credit Card,Delivered,Delhi,True
+ORD5945,C1049,USB-C Cable,Electronics,3,299.0,897.0,2026-03-25,UPI,Returned,Pune,True
+ORD5878,C1093,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-10,Net Banking,Unknown,Mumbai,True
+ORD5915,C1061,USB-C Cable,Electronics,1,299.0,299.0,2026-04-02,Debit Card,Delivered,Delhi,True
+ORD5998,C1205,Mixer Grinder,Home & Kitchen,5,3199.0,15995.0,2026-03-12,Debit Card,Delivered,Mumbai,True
+ORD5489,C1063,Denim Jeans,Clothing,1,1299.0,1299.0,2026-06-30,Debit Card,Delivered,Pune,True
+ORD5951,C1133,Denim Jeans,Clothing,2,1299.0,2598.0,2026-03-11,Net Banking,Delivered,Delhi,True
+ORD5907,C1215,Perfume,Beauty,2,1299.0,2598.0,2026-06-06,Debit Card,Cancelled,Delhi,True
+ORD5060,C1054,Kurta,Clothing,1,899.0,899.0,2026-03-03,UPI,Delivered,Ahmedabad,True
+ORD5690,C1172,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-04-02,UPI,Delivered,Delhi,True
+ORD5026,C1151,Novel Bestseller,Books,4,399.0,1596.0,2026-05-09,Unknown,Delivered,Chennai,True
+ORD5100,C1179,Face Wash,Beauty,2,249.0,498.0,2026-02-05,UPI,Delivered,Pune,True
+ORD5531,C1279,Perfume,Beauty,1,1299.0,1299.0,2026-04-07,Cash on Delivery,Cancelled,Chennai,True
+ORD5588,C1083,Hoodie,Clothing,1,1199.0,1199.0,2026-06-30,UPI,Delivered,Unknown,True
+ORD5664,C1103,Data Science Handbook,Books,1,899.0,899.0,2026-04-12,UPI,Delivered,Mumbai,True
+ORD5776,C1277,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-05-19,Debit Card,Delivered,Pune,True
+ORD5788,C1116,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-03-11,Cash on Delivery,Delivered,Delhi,True
+ORD5520,C1217,Novel Bestseller,Books,1,399.0,399.0,2026-03-05,Cash on Delivery,Shipped,Mumbai,True
+ORD5363,C1188,Data Science Handbook,Books,2,899.0,1798.0,2026-02-24,Net Banking,Delivered,Mumbai,True
+ORD5309,C1166,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-05-30,Cash on Delivery,Cancelled,Pune,True
+ORD5795,C1151,Notebook Pack,Books,5,199.0,995.0,2026-06-17,UPI,Delivered,Hyderabad,True
+ORD5828,C1250,Python Basics,Books,2,599.0,1198.0,2026-03-01,UPI,Delivered,Mumbai,True
+ORD5604,C1233,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-04-09,Debit Card,Returned,Pune,True
+ORD5252,C1299,Hoodie,Clothing,1,1199.0,1199.0,2026-03-23,Unknown,Delivered,Delhi,True
+ORD5544,C1054,Face Wash,Beauty,1,249.0,249.0,Unknown,UPI,Returned,Delhi,False
+ORD5481,C1142,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,2026-02-01,UPI,Delivered,Mumbai,True
+ORD5441,C1235,Water Bottle,Home & Kitchen,1,349.0,349.0,2026-06-03,Credit Card,Delivered,Pune,True
+ORD5647,C1004,Hair Oil,Beauty,2,299.0,598.0,2026-05-21,Credit Card,Delivered,Kolkata,True
+ORD5476,C1054,Moisturizer,Beauty,1,449.0,449.0,2026-04-08,Cash on Delivery,Shipped,Delhi,True
+ORD5022,C1079,Moisturizer,Beauty,1,449.0,449.0,2026-06-30,UPI,Delivered,Bengaluru,True
+ORD5062,C1182,Running Shoes,Clothing,3,2499.0,7497.0,2026-04-17,UPI,Returned,Kolkata,True
+ORD5148,C1120,Moisturizer,Beauty,1,449.0,449.0,2026-04-06,UPI,Shipped,Unknown,True
+ORD5483,C1211,USB-C Cable,Electronics,1,299.0,299.0,2026-02-28,UPI,Delivered,Bengaluru,True
+ORD5727,C1203,Perfume,Beauty,3,1299.0,3897.0,2026-05-20,Unknown,Cancelled,Mumbai,True
+ORD5936,C1030,Perfume,Beauty,4,1299.0,5196.0,2026-05-11,UPI,Cancelled,Ahmedabad,True
+ORD5786,C1105,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-04-29,UPI,Delivered,Bengaluru,True
+ORD5257,C1153,Hoodie,Clothing,2,1199.0,2398.0,2026-04-04,Cash on Delivery,Delivered,Pune,True
+ORD5052,C1099,Running Shoes,Clothing,2,2499.0,4998.0,2026-03-16,UPI,Delivered,Pune,True
+ORD5242,C1275,Face Wash,Beauty,1,249.0,249.0,Unknown,Credit Card,Cancelled,Pune,False
+ORD5173,C1116,Kurta,Clothing,1,899.0,899.0,2026-04-03,Cash on Delivery,Delivered,Delhi,True
+ORD5035,C1249,Kurta,Clothing,3,899.0,2697.0,2026-05-08,Credit Card,Delivered,Ahmedabad,True
+ORD5178,C1076,Denim Jeans,Clothing,3,1299.0,3897.0,2026-04-03,UPI,Delivered,Mumbai,True
+ORD5679,C1239,Mixer Grinder,Home & Kitchen,4,3199.0,12796.0,2026-04-30,Net Banking,Unknown,Bengaluru,True
+ORD5738,C1054,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-03-30,UPI,Delivered,Bengaluru,True
+ORD5120,C1118,Running Shoes,Clothing,3,2499.0,7497.0,2026-02-17,UPI,Delivered,Pune,True
+ORD5275,C1229,Face Wash,Beauty,1,249.0,249.0,2026-04-11,Unknown,Delivered,Nagpur,True
+ORD5044,C1235,Hair Oil,Beauty,3,299.0,897.0,2026-03-13,UPI,Returned,Bengaluru,True
+ORD5300,C1155,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-04-13,Debit Card,Delivered,Unknown,True
+ORD5836,C1148,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-06-14,UPI,Delivered,Mumbai,True
+ORD5076,C1176,Moisturizer,Beauty,2,449.0,898.0,2026-05-23,Net Banking,Delivered,Mumbai,True
+ORD5720,C1054,Bluetooth Speaker,Electronics,4,2299.0,9196.0,2026-03-16,Net Banking,Returned,Bengaluru,True
+ORD5906,C1132,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-06-30,Debit Card,Delivered,Mumbai,True
+ORD5212,C1022,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-05-13,Cash on Delivery,Delivered,Nagpur,True
+ORD5267,C1295,Notebook Pack,Books,1,199.0,199.0,2026-05-27,UPI,Delivered,Mumbai,True
+ORD5311,C1162,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-06-14,UPI,Shipped,Mumbai,True
+ORD5728,C1195,Notebook Pack,Books,2,199.0,398.0,2026-04-20,Unknown,Returned,Bengaluru,True
+ORD5444,C1063,Mixer Grinder,Home & Kitchen,1,3199.0,3199.0,2026-04-11,Net Banking,Delivered,Bengaluru,True
+ORD5503,C1032,Novel Bestseller,Books,2,399.0,798.0,2026-06-10,Debit Card,Delivered,Hyderabad,True
+ORD5495,C1075,Novel Bestseller,Books,1,399.0,399.0,2026-03-15,UPI,Shipped,Mumbai,True
+ORD5033,C1141,Novel Bestseller,Books,1,399.0,399.0,2026-03-22,UPI,Delivered,Mumbai,True
+ORD5009,C1279,Perfume,Beauty,1,1299.0,1299.0,2026-04-06,Credit Card,Delivered,Pune,True
+ORD5688,C1250,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-06-30,Unknown,Returned,Pune,True
+ORD5160,C1078,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-02-02,Unknown,Delivered,Mumbai,True
+ORD5285,C1254,Face Wash,Beauty,1,249.0,249.0,2026-04-25,Debit Card,Cancelled,Mumbai,True
+ORD5295,C1116,Hair Oil,Beauty,5,299.0,1495.0,2026-03-10,UPI,Unknown,Delhi,True
+ORD5616,C1294,Hair Oil,Beauty,1,299.0,299.0,2026-02-25,UPI,Returned,Kolkata,True
+ORD5824,C1091,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-03-21,Net Banking,Delivered,Nagpur,True
+ORD5625,C1244,Hoodie,Clothing,2,1199.0,2398.0,2026-04-26,Cash on Delivery,Delivered,Bengaluru,True
+ORD5277,C1174,LED Lamp,Home & Kitchen,1,599.0,599.0,2026-06-30,Cash on Delivery,Delivered,Hyderabad,True
+ORD5939,C1007,Novel Bestseller,Books,3,399.0,1197.0,2026-03-17,UPI,Delivered,Mumbai,True
+ORD5603,C1136,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-03-14,Debit Card,Cancelled,Bengaluru,True
+ORD5484,C1096,Kurta,Clothing,4,899.0,3596.0,2026-06-30,UPI,Delivered,Delhi,True
+ORD5182,C1222,Smart Watch,Electronics,1,3499.0,3499.0,2026-04-13,Cash on Delivery,Delivered,Pune,True
+ORD5827,C1151,LED Lamp,Home & Kitchen,4,599.0,2396.0,2026-02-13,UPI,Shipped,Chennai,True
+ORD5989,C1215,Hoodie,Clothing,1,1199.0,1199.0,2026-04-08,UPI,Delivered,Jaipur,True
+ORD5684,C1014,Hair Oil,Beauty,1,299.0,299.0,2026-05-21,Cash on Delivery,Delivered,Mumbai,True
+ORD5744,C1253,Moisturizer,Beauty,2,449.0,898.0,2026-03-20,UPI,Delivered,Nagpur,True
+ORD5036,C1153,Running Shoes,Clothing,3,2499.0,7497.0,2026-02-27,UPI,Delivered,Ahmedabad,True
+ORD5156,C1012,Python Basics,Books,2,599.0,1198.0,2026-06-26,Net Banking,Delivered,Kolkata,True
+ORD5002,C1101,Denim Jeans,Clothing,4,1299.0,5196.0,2026-05-10,Credit Card,Shipped,Bengaluru,True
+ORD5754,C1269,Data Science Handbook,Books,1,899.0,899.0,2026-02-21,Credit Card,Unknown,Bengaluru,True
+ORD5508,C1007,Hair Oil,Beauty,3,299.0,897.0,2026-04-06,UPI,Delivered,Mumbai,True
+ORD5497,C1292,Python Basics,Books,5,599.0,2995.0,2026-04-03,Debit Card,Delivered,Mumbai,True
+ORD5308,C1151,Python Basics,Books,1,599.0,599.0,2026-04-21,Credit Card,Delivered,Mumbai,True
+ORD5289,C1012,Notebook Pack,Books,3,199.0,597.0,Unknown,Unknown,Shipped,Kolkata,False
+ORD5560,C1136,Novel Bestseller,Books,3,399.0,1197.0,2026-02-23,Credit Card,Delivered,Bengaluru,True
+ORD5414,C1071,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-03-29,UPI,Delivered,Pune,True
+ORD5421,C1197,Mixer Grinder,Home & Kitchen,2,3199.0,6398.0,2026-05-16,Debit Card,Cancelled,Mumbai,True
+ORD5141,C1127,Running Shoes,Clothing,1,2499.0,2499.0,2026-03-04,Cash on Delivery,Delivered,Jaipur,True
+ORD5223,C1029,Face Wash,Beauty,2,249.0,498.0,2026-02-04,Debit Card,Delivered,Pune,True
+ORD5864,C1007,USB-C Cable,Electronics,2,299.0,598.0,2026-03-12,Credit Card,Delivered,Nagpur,True
+ORD5183,C1169,Moisturizer,Beauty,1,449.0,449.0,2026-04-15,UPI,Delivered,Bengaluru,True
+ORD5843,C1211,Bedsheet Set,Home & Kitchen,1,1099.0,1099.0,Unknown,Cash on Delivery,Returned,Delhi,False
+ORD5975,C1296,Perfume,Beauty,1,1299.0,1299.0,2026-03-19,Debit Card,Shipped,Ahmedabad,True
+ORD5955,C1177,Non-stick Pan,Home & Kitchen,3,799.0,2397.0,2026-05-22,Credit Card,Delivered,Nagpur,True
+ORD5672,C1190,Mixer Grinder,Home & Kitchen,5,3199.0,15995.0,2026-04-03,Debit Card,Delivered,Hyderabad,True
+ORD5848,C1294,Bedsheet Set,Home & Kitchen,2,1099.0,2198.0,2026-06-09,UPI,Delivered,Delhi,True
+ORD5511,C1071,Hoodie,Clothing,3,1199.0,3597.0,2026-04-09,UPI,Delivered,Delhi,True
+ORD5912,C1126,Data Science Handbook,Books,2,899.0,1798.0,2026-02-17,UPI,Delivered,Mumbai,True
+ORD5731,C1247,Moisturizer,Beauty,1,449.0,449.0,2026-03-28,Debit Card,Delivered,Mumbai,True
+ORD5611,C1223,Wireless Earbuds,Electronics,4,1499.0,5996.0,2026-03-10,Debit Card,Delivered,Ahmedabad,True
+ORD5892,C1183,Face Wash,Beauty,1,249.0,249.0,2026-06-30,UPI,Returned,Kolkata,True
+ORD5747,C1173,Water Bottle,Home & Kitchen,2,349.0,698.0,2026-02-23,Unknown,Shipped,Chennai,True
+ORD5979,C1133,Data Science Handbook,Books,1,899.0,899.0,2026-03-22,Credit Card,Delivered,Mumbai,True
+ORD5117,C1121,Novel Bestseller,Books,1,399.0,399.0,2026-03-21,Cash on Delivery,Pending,Mumbai,True
+ORD5853,C1175,Wireless Earbuds,Electronics,2,1499.0,2998.0,2026-03-16,UPI,Delivered,Nagpur,True
+ORD5001,C1100,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-02-19,UPI,Delivered,Bengaluru,True
+ORD5113,C1191,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-03,Unknown,Delivered,Mumbai,True
+ORD5992,C1155,Denim Jeans,Clothing,5,1299.0,6495.0,2026-03-27,UPI,Delivered,Delhi,True
+ORD5686,C1299,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-04-26,UPI,Delivered,Pune,True
+ORD5765,C1183,Data Science Handbook,Books,1,899.0,899.0,2026-03-17,UPI,Delivered,Nagpur,True
+ORD5165,C1112,Face Wash,Beauty,1,249.0,249.0,2026-05-08,UPI,Delivered,Hyderabad,True
+ORD5967,C1299,Hair Oil,Beauty,2,299.0,598.0,2026-03-25,Net Banking,Delivered,Delhi,True
+ORD5184,C1152,Notebook Pack,Books,1,199.0,199.0,2026-05-07,UPI,Delivered,Jaipur,True
+ORD5677,C1101,Hoodie,Clothing,3,1199.0,3597.0,2026-04-26,UPI,Delivered,Hyderabad,True
+ORD5372,C1078,Power Bank 10000mAh,Electronics,2,999.0,1998.0,2026-03-10,UPI,Delivered,Pune,True
+ORD5274,C1177,Moisturizer,Beauty,1,449.0,449.0,2026-05-06,UPI,Delivered,Chennai,True
+ORD5704,C1183,Face Wash,Beauty,2,249.0,498.0,2026-05-14,UPI,Delivered,Unknown,True
+ORD5000,C1187,Running Shoes,Clothing,3,2499.0,7497.0,2026-01-27,UPI,Delivered,Delhi,True
+ORD5566,C1139,LED Lamp,Home & Kitchen,1,599.0,599.0,Unknown,UPI,Delivered,Hyderabad,False
+ORD5887,C1218,Smart Watch,Electronics,2,3499.0,6998.0,2026-03-06,UPI,Returned,Kolkata,True
+ORD5540,C1136,Cotton T-Shirt,Clothing,2,499.0,998.0,2026-03-28,Cash on Delivery,Delivered,Pune,True
+ORD5500,C1216,Wireless Earbuds,Electronics,1,1499.0,1499.0,2026-03-03,UPI,Delivered,Ahmedabad,True
+ORD5718,C1035,Mixer Grinder,Home & Kitchen,3,3199.0,9597.0,2026-06-30,Cash on Delivery,Delivered,Nagpur,True
+ORD5383,C1275,Running Shoes,Clothing,1,2499.0,2499.0,2026-05-08,Net Banking,Delivered,Bengaluru,True
+ORD5405,C1205,Denim Jeans,Clothing,2,1299.0,2598.0,2026-06-05,Debit Card,Delivered,Mumbai,True
+ORD5561,C1006,Power Bank 10000mAh,Electronics,1,999.0,999.0,2026-06-30,Net Banking,Cancelled,Delhi,True
+ORD5862,C1133,USB-C Cable,Electronics,3,299.0,897.0,2026-04-21,Cash on Delivery,Shipped,Pune,True
+ORD5020,C1186,Face Wash,Beauty,5,249.0,1245.0,2026-03-18,Credit Card,Delivered,Ahmedabad,True
+ORD5805,C1256,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-05-19,UPI,Shipped,Delhi,True
+ORD5176,C1129,Perfume,Beauty,2,1299.0,2598.0,2026-03-15,Credit Card,Delivered,Mumbai,True
+ORD5335,C1077,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-04-02,UPI,Cancelled,Nagpur,True
+ORD5379,C1195,Face Wash,Beauty,1,249.0,249.0,2026-03-02,Debit Card,Delivered,Jaipur,True
+ORD5545,C1063,Perfume,Beauty,1,1299.0,1299.0,2026-04-10,Debit Card,Delivered,Mumbai,True
+ORD5171,C1237,Python Basics,Books,2,599.0,1198.0,2026-03-15,UPI,Cancelled,Ahmedabad,True
+ORD5519,C1254,Moisturizer,Beauty,1,449.0,449.0,2026-03-31,Debit Card,Delivered,Mumbai,True
+ORD5830,C1203,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-03-05,Credit Card,Shipped,Bengaluru,True
+ORD5152,C1030,Novel Bestseller,Books,3,399.0,1197.0,2026-06-16,UPI,Delivered,Ahmedabad,True
+ORD5618,C1007,Denim Jeans,Clothing,1,1299.0,1299.0,2026-05-24,Debit Card,Delivered,Nagpur,True
+ORD5413,C1028,Data Science Handbook,Books,1,899.0,899.0,2026-04-20,Cash on Delivery,Delivered,Ahmedabad,True
+ORD5609,C1085,LED Lamp,Home & Kitchen,4,599.0,2396.0,2026-03-29,UPI,Delivered,Kolkata,True
+ORD5622,C1106,Hair Oil,Beauty,1,299.0,299.0,2026-03-26,Debit Card,Delivered,Bengaluru,True
+ORD5872,C1235,Python Basics,Books,1,599.0,599.0,2026-03-27,Net Banking,Shipped,Delhi,True
+ORD5581,C1070,Denim Jeans,Clothing,3,1299.0,3897.0,Unknown,Debit Card,Delivered,Chennai,False
+ORD5858,C1156,Notebook Pack,Books,2,199.0,398.0,2026-04-10,UPI,Delivered,Pune,True
+ORD5947,C1136,Hair Oil,Beauty,2,299.0,598.0,2026-03-22,Credit Card,Delivered,Mumbai,True
+ORD5641,C1161,Non-stick Pan,Home & Kitchen,1,799.0,799.0,2026-03-23,UPI,Delivered,Ahmedabad,True
+ORD5316,C1255,USB-C Cable,Electronics,1,299.0,299.0,2026-04-13,UPI,Cancelled,Nagpur,True
+ORD5959,C1285,Hoodie,Clothing,3,1199.0,3597.0,2026-04-15,UPI,Unknown,Bengaluru,True
+ORD5258,C1235,Running Shoes,Clothing,5,2499.0,12495.0,2026-03-31,UPI,Unknown,Bengaluru,True
+ORD5834,C1076,Hair Oil,Beauty,1,299.0,299.0,Unknown,UPI,Delivered,Unknown,False
+ORD5662,C1076,Notebook Pack,Books,2,199.0,398.0,2026-03-08,UPI,Shipped,Bengaluru,True
+ORD5474,C1007,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-02-20,Net Banking,Delivered,Ahmedabad,True
+ORD5337,C1238,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-04-10,UPI,Shipped,Hyderabad,True
+ORD5538,C1054,Novel Bestseller,Books,1,399.0,399.0,2026-05-24,Credit Card,Delivered,Mumbai,True
+ORD5504,C1232,LED Lamp,Home & Kitchen,2,599.0,1198.0,2026-06-30,Credit Card,Delivered,Mumbai,True
+ORD5398,C1182,Cotton T-Shirt,Clothing,4,499.0,1996.0,2026-03-24,UPI,Delivered,Hyderabad,True
+ORD5423,C1164,Novel Bestseller,Books,1,399.0,399.0,2026-05-29,UPI,Shipped,Bengaluru,True
+ORD5605,C1070,Bluetooth Speaker,Electronics,1,2299.0,2299.0,2026-04-24,Debit Card,Delivered,Bengaluru,True
+ORD5940,C1264,Cotton T-Shirt,Clothing,1,499.0,499.0,2026-02-20,UPI,Delivered,Jaipur,True
+ORD5660,C1116,Bedsheet Set,Home & Kitchen,5,1099.0,5495.0,2026-03-19,UPI,Cancelled,Hyderabad,True
+ORD5480,C1153,Running Shoes,Clothing,3,2499.0,7497.0,2026-04-07,Credit Card,Delivered,Nagpur,True
+ORD5422,C1179,Moisturizer,Beauty,2,449.0,898.0,2026-04-11,UPI,Delivered,Hyderabad,True
+ORD5119,C1176,Non-stick Pan,Home & Kitchen,2,799.0,1598.0,2026-03-27,Credit Card,Cancelled,Mumbai,True
+ORD5917,C1050,Face Wash,Beauty,1,249.0,249.0,2026-06-30,Debit Card,Delivered,Mumbai,True
+ORD5875,C1222,Hoodie,Clothing,1,1199.0,1199.0,2026-05-10,Cash on Delivery,Delivered,Jaipur,True
+ORD5659,C1166,Novel Bestseller,Books,3,399.0,1197.0,2026-04-09,Debit Card,Cancelled,Mumbai,True
+ORD5789,C1040,Denim Jeans,Clothing,4,1299.0,5196.0,2026-04-20,Credit Card,Delivered,Mumbai,True
+ORD5256,C1112,Data Science Handbook,Books,2,899.0,1798.0,2026-05-17,UPI,Delivered,Mumbai,True
+ORD5952,C1235,Kurta,Clothing,2,899.0,1798.0,2026-04-20,UPI,Cancelled,Mumbai,True
